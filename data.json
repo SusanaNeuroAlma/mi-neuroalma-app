@@ -1,66 +1,66 @@
 {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Una reflexión sobre tu oficio, para leer sin prisa: en casi todas las clases de movimiento hay alguien que mira de reojo a la de al lado y piensa «ella llega más lejos que yo». Como formadora, puedes ayudar a cambiar esa mirada con frases sencillas, como «aquí no hay una postura correcta, hay la tuya de hoy» o «compárate solo con cómo llegaste al empezar». Hoy no tienes que hacer nada: solo piensa qué frase te gustaría que oyeran tus futuras alumnas.",
-            "tags": ["Oficio", "Cuando se comparan en clase"],
-            "aprendizaje": "Compararse es algo muy humano: el cerebro usa a los demás como referencia para saber cómo vamos. El problema llega cuando la comparación se fija en la apariencia, porque suele traer insatisfacción con el propio cuerpo. Devolver la atención a lo que cada una siente por dentro ayuda a que la clase vuelva a ser un lugar seguro.",
+            "idea": "Una curiosidad para un domingo tranquilo: cuando algo te preocupa, prueba a hablarte por tu nombre, como si se lo dijeras a una amiga. En lugar de «¿por qué estoy tan agobiada?», algo como «Susana, ¿qué necesitas ahora?». No hace falta hacerlo bien ni en voz alta: basta con notar qué cambia por dentro cuando te hablas desde un poquito más lejos.",
+            "tags": ["Bienestar", "Hablarte por tu nombre"],
+            "aprendizaje": "Los psicólogos llaman a esto «tomar distancia»: al hablarnos en tercera persona o con nuestro nombre, miramos lo que nos pasa un poco desde fuera. Algunos estudios han visto que así reaccionamos con menos intensidad ante lo que nos inquieta, y sin que cueste más esfuerzo mental. No es una varita mágica, pero es un gesto amable que puedes tener a mano estos días de paciencia.",
             "frase": {
-                "texto": "Llega a ser el que eres.",
-                "autor": "Píndaro, «Píticas» (II, 72), traducción libre"
+                "texto": "La cosa más grande del mundo es saber pertenecerse a uno mismo.",
+                "autor": "Michel de Montaigne, «Ensayos» (libro I, «De la soledad»), traducción libre"
             },
             "noticia": {
-                "titulo": "Instagram, insatisfacción corporal y autoestima (UAB Divulga, Universitat Autònoma de Barcelona)",
-                "resumen": "Un trabajo divulgado por la UAB encontró más insatisfacción con el propio cuerpo en quienes usaban Instagram más de tres horas al día, aunque no halló una relación clara con la autoestima general.",
-                "url": "https://ddd.uab.cat/pub/uabdivulga/uabdivulga_a2025m1/uabdivulga_a2025m1a4iSPA.pdf"
+                "titulo": "Estudio: hablar consigo mismo en tercera persona puede ayudarte a controlar las emociones (Official Press)",
+                "resumen": "Recoge una investigación de la Universidad Estatal de Michigan y la Universidad de Michigan según la cual reflexionar sobre los propios sentimientos en tercera persona reduce la reactividad emocional sin exigir más esfuerzo mental.",
+                "url": "https://officialpress.es/estudio-hablar-consigo-mismo-en-tercera-persona-puede-ayudarte-a-controlar-las-emociones/"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Comparte con tu comunidad una idea sobre cómo felicitar en clase: un «muy bien» general se olvida enseguida, pero describir lo que ves («he notado que hoy has respirado más despacio en el equilibrio») ayuda a la alumna a darse cuenta de lo que ha hecho y a repetirlo. El reconocimiento concreto enseña; el genérico solo anima un ratito.",
-            "tags": ["Contenido", "Felicitar con detalles"],
-            "guion": "GANCHO: \"¿Cuántas veces dices «muy bien» en una clase? Seguramente muchas más de las que crees.\"\n\nCUERPO: No tiene nada de malo, sale del cariño. Pero piensa en lo que recibe la alumna: un «muy bien» no le dice qué ha hecho bien. En cambio, si le dices «he visto que hoy has soltado la mandíbula al bajar», le estás dando un espejo. Se da cuenta de algo que quizá ni había notado y su cerebro lo guarda como un pequeño logro propio. Además, describir lo que ves evita poner etiquetas del tipo «tú eres la flexible del grupo», que a veces pesan más de lo que parece.\n\nCIERRE: Esta semana, prueba a cambiar un «muy bien» por una frase que empiece con «he notado que...». Y fíjate en la cara que pone quien la recibe.",
+            "idea": "Comparte con tu comunidad una reflexión sobre los neuromitos: frases sobre el cerebro que se repiten mucho en clases de movimiento pero que la ciencia no respalda, como «solo usamos el 10 % del cerebro» o «cada persona aprende solo de forma visual o auditiva». Como profesionales que hablan del cerebro, cuidar lo que decimos es una forma de respeto hacia las alumnas.",
+            "tags": ["Contenido", "Cuidado con los neuromitos"],
+            "guion": "GANCHO: \"¿Alguna vez has dicho en clase que solo usamos el 10 % del cerebro? Tranquila, no eres la única.\"\n\nCUERPO: Es una de esas frases que suenan bonitas y se repiten por todas partes, pero no es cierta: usamos todo el cerebro, aunque no todas las zonas a la vez. Lo mismo pasa con la idea de que unas personas son «de cerebro derecho» y otras «de cerebro izquierdo», o de que cada una aprende solo mirando o solo escuchando. A estas ideas se les llama neuromitos. Si queremos hablar del cerebro en nuestras clases, y es precioso hacerlo, merece la pena comprobar antes lo que contamos.\n\nCIERRE: La próxima vez que vayas a explicar algo del cerebro, pregúntate: «¿dónde lo he aprendido?». A veces, la respuesta más honesta es decir «esto aún se está investigando».",
             "referente": {
-                "nombre": "Alberto Soler",
-                "porque": "Psicólogo español y divulgador, coautor con Concepción Roger del libro «Niños sin etiquetas». Aunque escribe sobre todo para familias, te puede inspirar por cómo explica que hasta una sonrisa o un gesto serio influyen en el comportamiento, y por qué conviene describir lo que alguien hace en lugar de ponerle etiquetas."
+                "nombre": "Anna Forés",
+                "porque": "Pedagoga y profesora de la Universitat de Barcelona, cofundadora con David Bueno de la Cátedra de Neuroeducación UB-EDU1st y autora, entre otros, de «Neuromitos en educación». Te puede inspirar por cómo acerca la neuroeducación a personas de cualquier edad sin perder el rigor."
             },
-            "mensajeWhatsapp": "Buenos días! Una idea para vuestras clases: probad a cambiar algún «muy bien» por un «he notado que...». Cuando describimos lo que vemos, la alumna descubre lo que ha conseguido 🙂"
+            "mensajeWhatsapp": "Feliz domingo! Una pequeña reflexión: cuando hablemos del cerebro en clase, merece la pena comprobar lo que contamos. Frases como «solo usamos el 10 % del cerebro» son mitos, aunque suenen bien 🙂"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de pensar y escribir: prepara tu plan para el día en que no te encuentres bien para dar una sesión. Decide con cuánta antelación avisarías, por dónde (por ejemplo, el grupo de WhatsApp) y cómo propondrías la nueva fecha. Deja escrito el mensaje en una nota del móvil, en tono tranquilo y sin disculparte de más.",
-            "tags": ["Idea", "Si un día no puedes"],
-            "aprendizaje": "Tener decidido de antemano qué haces si hay que mover una sesión te quita mucha presión el día que pasa. Las alumnas lo entienden muy bien cuando el aviso llega pronto, es claro y viene con una propuesta de nueva fecha. Para ti, que estás cuidando tu salud, es además una forma de darte permiso.",
+            "idea": "Tarea de 10 minutos, solo de escribir: prepara tres preguntas muy cortas para hacer a las alumnas a mitad del programa, por ejemplo después de la sesión 3 o 4. Algo como «¿qué te está sirviendo más?», «¿qué te gustaría que cambiara?» y «¿cómo llegas a cada sesión?». Guárdalas en una nota; ya decidirás más adelante si las preguntas en directo o por escrito.",
+            "tags": ["Idea", "Preguntar a mitad de camino"],
+            "aprendizaje": "Preguntar solo al final sirve para la próxima edición, pero preguntar a mitad de camino te permite ajustar algo mientras el grupo todavía está contigo. Cuantas menos preguntas, más respuestas sinceras sueles recibir. Y compartir con el grupo qué vas a cambiar gracias a sus respuestas les hace sentirse escuchadas.",
             "recurso": {
-                "titulo": "Política de cancelación de los profesores: pautas y buenas prácticas (centro de ayuda de Preply, en español)",
-                "tipo": "artículo",
-                "porque": "Está pensado para profesores de clases online y recoge ideas como acordar primero la nueva fecha con el alumno antes de cambiarla y mostrar transparencia y respeto por su tiempo. Tómalo solo como inspiración: tus normas las decides tú.",
-                "url": "https://help.preply.com/es/articles/4178953-politica-de-cancelacion-de-los-profesores-pautas-y-buenas-practicas"
+                "titulo": "Guía para el feedback en educación superior (Cano, Pons y Lluch, Universitat de Barcelona, PDF en español)",
+                "tipo": "guía en PDF",
+                "porque": "Está pensada para la universidad, pero explica el feedback como una ayuda para acortar la distancia entre dónde está cada alumna y dónde quiere llegar. Te puede dar ideas para dar y pedir opiniones en tus sesiones; quédate solo con lo que te encaje.",
+                "url": "https://diposit.ub.edu/dspace/bitstream/2445/171126/1/Guia_feedback_Educacio_Superior_Cano_Pons_Lluch_CASTELLANO.pdf"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 15 minutos, solo de pensar: pregúntate si quieres ofrecer algún tipo de garantía en el programa, por ejemplo poder pedir la devolución si en los primeros días sienten que no es para ellas. No tienes que decidirlo hoy. Escribe en un papel qué te daría tranquilidad a ti y qué le daría confianza a ella, y déjalo reposar.",
-            "tags": ["Idea", "Pensar en una garantía"],
-            "aprendizaje": "Cuando se compra algo por internet no se puede probar antes, y una garantía clara y sencilla quita miedo a decir que sí. Lo importante es que diga qué cubre, durante cuánto tiempo y cómo se pide, sin condiciones complicadas. Recuerda que, además, en las compras a distancia existe un derecho legal de desistimiento que conviene consultar.",
+            "idea": "Tarea de 10 minutos, solo de pensar: apunta en un papel tres franjas horarias posibles para la sesión semanal en directo (por ejemplo, una por la mañana, una a mediodía y una por la noche) y piensa cuál encaja mejor con tu energía. Después escribe la pregunta de una encuesta muy corta que podrías enviar más adelante a las interesadas. No hace falta enviarla ni decidir nada hoy.",
+            "tags": ["Idea", "Elegir el horario"],
+            "aprendizaje": "Las mujeres a las que te diriges tienen agendas muy llenas, y el horario puede ser lo que decida si se apuntan o no. Preguntar antes con una encuesta sencilla de dos o tres opciones te da información real y, de paso, las hace sentir parte del programa. Eso sí: el horario también tiene que cuidarte a ti.",
             "recurso": {
-                "titulo": "Garantía de devolución del dinero: ¿necesita una? (Termly, en español)",
+                "titulo": "Novedades en los chats de grupo: encuestas mejoradas y más (blog oficial de WhatsApp, en español)",
                 "tipo": "artículo",
-                "porque": "Explica qué suele incluir una garantía de devolución: a qué se aplica, el plazo y el proceso para pedirla. Te sirve para pensar si te encaja y cómo la explicarías con tus palabras; para la parte legal, mejor consultar con alguien de confianza.",
-                "url": "https://termly.io/es/recursos/articulos/garantia-de-reembolso/"
+                "porque": "Es el anuncio oficial de WhatsApp sobre las mejoras en las encuestas de los chats de grupo. Te sirve para ver qué opciones tienes si algún día quieres preguntar el horario a un grupo de interesadas sin tener que ir una por una.",
+                "url": "https://blog.whatsapp.com/your-group-chats-upgraded-introducing-better-polls-all-and-more?lang=es"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo corto sobre el permiso de no contestar al momento: el móvil vibra y sentimos que hay que responder ya, aunque estemos comiendo, conduciendo o por fin sentadas. Propón una micropausa antes de contestar: respirar, preguntarse «¿esto es urgente de verdad?» y, si no lo es, dejarlo para luego sin culpa.",
-            "tags": ["Contenido", "Puede esperar"],
-            "guion": "GANCHO: \"Amiga mía, ese mensaje que te acaba de llegar... ¿de verdad es más urgente que tú?\"\n\nCUERPO: Suena el móvil y tu cuerpo reacciona como si sonara una alarma: se te acelera algo por dentro y sientes que tienes que contestar ya. Pero casi nada es tan urgente. Prueba esto: cuando vibre, haz una respiración lenta, soltando el aire más despacio de lo que lo tomaste. Luego pregúntate: «¿esto es para ahora o puede esperar?». Si puede esperar, deja que espere. No eres un servicio de atención al cliente de veinticuatro horas.\n\nCIERRE: Frase para guardar: contestar más tarde también es una forma de cuidarte. Un abrazo con oxígeno.",
+            "idea": "Un vídeo corto sobre una micropausa que ya haces varias veces al día sin darte cuenta: lavarte las manos. Propón convertir esos veinte segundos en un momento de calma: notar la temperatura del agua, soltar el aire despacio y volver al día un poquito más entera.",
+            "tags": ["Contenido", "La micropausa del agua"],
+            "guion": "GANCHO: \"¿Sabes cuántas veces al día tienes una pausa de calma delante de las narices? Cada vez que abres el grifo.\"\n\nCUERPO: Te lavas las manos entre la lavadora, la llamada y la cena, y lo haces en modo piloto automático, pensando en lo siguiente. Prueba esto: la próxima vez, quédate solo con el agua. Nota si está fría o templada, cómo resbala el jabón, cómo se mueven tus dedos. Mientras tanto, suelta el aire despacito, más lento de lo que lo tomaste. Son veinte segundos, no te piden ningún hueco nuevo en la agenda: ya estaban ahí, solo los estás recuperando para ti.\n\nCIERRE: Frase para guardar: no necesitas más tiempo para cuidarte, necesitas mirar de otra forma el que ya tienes. Un abrazo con oxígeno.",
             "referente": {
-                "nombre": "María Esclapez",
-                "porque": "Psicóloga y sexóloga española, autora de libros como «Me quiero, te quiero» o «Tú eres tu lugar seguro». Te puede inspirar por cómo habla de cuidarse y de las relaciones con un lenguaje muy directo y cercano, ideal para un público de mujeres que se olvidan de sí mismas."
+                "nombre": "Walter Riso",
+                "porque": "Psicólogo y escritor de origen colombiano e italiano, autor de libros muy leídos en español como «Enamórate de ti» o «Amar o depender». Te puede inspirar por cómo habla del amor propio con un lenguaje sencillo, muy cercano a lo que viven las mujeres que se olvidan de sí mismas."
             },
-            "mensajeWhatsapp": "Hoy te regalo un permiso: no tienes que contestar todos los mensajes al momento. Respira, pregúntate si es urgente y, si no lo es, deja que espere 🌿"
+            "mensajeWhatsapp": "Una idea para hoy: la próxima vez que te laves las manos, quédate solo con el agua y suelta el aire despacio. Veinte segundos que ya eran tuyos 🌿"
         }
     }
 }

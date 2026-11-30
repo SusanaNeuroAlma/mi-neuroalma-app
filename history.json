@@ -5669,6 +5669,72 @@
             "mensajeWhatsapp": "Hoy te regalo un permiso: no tienes que contestar todos los mensajes al momento. Respira, pregúntate si es urgente y, si no lo es, deja que espere 🌿"
         }
     }
+},
+{
+    "date": "2026-11-29",
+    "zones": {
+        "desarrollo": {
+            "title": "Desarrollo personal",
+            "idea": "Una curiosidad para un domingo tranquilo: cuando algo te preocupa, prueba a hablarte por tu nombre, como si se lo dijeras a una amiga. En lugar de «¿por qué estoy tan agobiada?», algo como «Susana, ¿qué necesitas ahora?». No hace falta hacerlo bien ni en voz alta: basta con notar qué cambia por dentro cuando te hablas desde un poquito más lejos.",
+            "tags": ["Bienestar", "Hablarte por tu nombre"],
+            "aprendizaje": "Los psicólogos llaman a esto «tomar distancia»: al hablarnos en tercera persona o con nuestro nombre, miramos lo que nos pasa un poco desde fuera. Algunos estudios han visto que así reaccionamos con menos intensidad ante lo que nos inquieta, y sin que cueste más esfuerzo mental. No es una varita mágica, pero es un gesto amable que puedes tener a mano estos días de paciencia.",
+            "frase": {
+                "texto": "La cosa más grande del mundo es saber pertenecerse a uno mismo.",
+                "autor": "Michel de Montaigne, «Ensayos» (libro I, «De la soledad»), traducción libre"
+            },
+            "noticia": {
+                "titulo": "Estudio: hablar consigo mismo en tercera persona puede ayudarte a controlar las emociones (Official Press)",
+                "resumen": "Recoge una investigación de la Universidad Estatal de Michigan y la Universidad de Michigan según la cual reflexionar sobre los propios sentimientos en tercera persona reduce la reactividad emocional sin exigir más esfuerzo mental.",
+                "url": "https://officialpress.es/estudio-hablar-consigo-mismo-en-tercera-persona-puede-ayudarte-a-controlar-las-emociones/"
+            }
+        },
+        "marca": {
+            "title": "Marca personal",
+            "idea": "Comparte con tu comunidad una reflexión sobre los neuromitos: frases sobre el cerebro que se repiten mucho en clases de movimiento pero que la ciencia no respalda, como «solo usamos el 10 % del cerebro» o «cada persona aprende solo de forma visual o auditiva». Como profesionales que hablan del cerebro, cuidar lo que decimos es una forma de respeto hacia las alumnas.",
+            "tags": ["Contenido", "Cuidado con los neuromitos"],
+            "guion": "GANCHO: \"¿Alguna vez has dicho en clase que solo usamos el 10 % del cerebro? Tranquila, no eres la única.\"\n\nCUERPO: Es una de esas frases que suenan bonitas y se repiten por todas partes, pero no es cierta: usamos todo el cerebro, aunque no todas las zonas a la vez. Lo mismo pasa con la idea de que unas personas son «de cerebro derecho» y otras «de cerebro izquierdo», o de que cada una aprende solo mirando o solo escuchando. A estas ideas se les llama neuromitos. Si queremos hablar del cerebro en nuestras clases, y es precioso hacerlo, merece la pena comprobar antes lo que contamos.\n\nCIERRE: La próxima vez que vayas a explicar algo del cerebro, pregúntate: «¿dónde lo he aprendido?». A veces, la respuesta más honesta es decir «esto aún se está investigando».",
+            "referente": {
+                "nombre": "Anna Forés",
+                "porque": "Pedagoga y profesora de la Universitat de Barcelona, cofundadora con David Bueno de la Cátedra de Neuroeducación UB-EDU1st y autora, entre otros, de «Neuromitos en educación». Te puede inspirar por cómo acerca la neuroeducación a personas de cualquier edad sin perder el rigor."
+            },
+            "mensajeWhatsapp": "Feliz domingo! Una pequeña reflexión: cuando hablemos del cerebro en clase, merece la pena comprobar lo que contamos. Frases como «solo usamos el 10 % del cerebro» son mitos, aunque suenen bien 🙂"
+        },
+        "neuroalma": {
+            "title": "Neuroalma",
+            "idea": "Tarea de 10 minutos, solo de escribir: prepara tres preguntas muy cortas para hacer a las alumnas a mitad del programa, por ejemplo después de la sesión 3 o 4. Algo como «¿qué te está sirviendo más?», «¿qué te gustaría que cambiara?» y «¿cómo llegas a cada sesión?». Guárdalas en una nota; ya decidirás más adelante si las preguntas en directo o por escrito.",
+            "tags": ["Idea", "Preguntar a mitad de camino"],
+            "aprendizaje": "Preguntar solo al final sirve para la próxima edición, pero preguntar a mitad de camino te permite ajustar algo mientras el grupo todavía está contigo. Cuantas menos preguntas, más respuestas sinceras sueles recibir. Y compartir con el grupo qué vas a cambiar gracias a sus respuestas les hace sentirse escuchadas.",
+            "recurso": {
+                "titulo": "Guía para el feedback en educación superior (Cano, Pons y Lluch, Universitat de Barcelona, PDF en español)",
+                "tipo": "guía en PDF",
+                "porque": "Está pensada para la universidad, pero explica el feedback como una ayuda para acortar la distancia entre dónde está cada alumna y dónde quiere llegar. Te puede dar ideas para dar y pedir opiniones en tus sesiones; quédate solo con lo que te encaje.",
+                "url": "https://diposit.ub.edu/dspace/bitstream/2445/171126/1/Guia_feedback_Educacio_Superior_Cano_Pons_Lluch_CASTELLANO.pdf"
+            }
+        },
+        "respira": {
+            "title": "Respira Mujer",
+            "idea": "Tarea de 10 minutos, solo de pensar: apunta en un papel tres franjas horarias posibles para la sesión semanal en directo (por ejemplo, una por la mañana, una a mediodía y una por la noche) y piensa cuál encaja mejor con tu energía. Después escribe la pregunta de una encuesta muy corta que podrías enviar más adelante a las interesadas. No hace falta enviarla ni decidir nada hoy.",
+            "tags": ["Idea", "Elegir el horario"],
+            "aprendizaje": "Las mujeres a las que te diriges tienen agendas muy llenas, y el horario puede ser lo que decida si se apuntan o no. Preguntar antes con una encuesta sencilla de dos o tres opciones te da información real y, de paso, las hace sentir parte del programa. Eso sí: el horario también tiene que cuidarte a ti.",
+            "recurso": {
+                "titulo": "Novedades en los chats de grupo: encuestas mejoradas y más (blog oficial de WhatsApp, en español)",
+                "tipo": "artículo",
+                "porque": "Es el anuncio oficial de WhatsApp sobre las mejoras en las encuestas de los chats de grupo. Te sirve para ver qué opciones tienes si algún día quieres preguntar el horario a un grupo de interesadas sin tener que ir una por una.",
+                "url": "https://blog.whatsapp.com/your-group-chats-upgraded-introducing-better-polls-all-and-more?lang=es"
+            }
+        },
+        "respiramarca": {
+            "title": "Marca personal Respira Mujer",
+            "idea": "Un vídeo corto sobre una micropausa que ya haces varias veces al día sin darte cuenta: lavarte las manos. Propón convertir esos veinte segundos en un momento de calma: notar la temperatura del agua, soltar el aire despacio y volver al día un poquito más entera.",
+            "tags": ["Contenido", "La micropausa del agua"],
+            "guion": "GANCHO: \"¿Sabes cuántas veces al día tienes una pausa de calma delante de las narices? Cada vez que abres el grifo.\"\n\nCUERPO: Te lavas las manos entre la lavadora, la llamada y la cena, y lo haces en modo piloto automático, pensando en lo siguiente. Prueba esto: la próxima vez, quédate solo con el agua. Nota si está fría o templada, cómo resbala el jabón, cómo se mueven tus dedos. Mientras tanto, suelta el aire despacito, más lento de lo que lo tomaste. Son veinte segundos, no te piden ningún hueco nuevo en la agenda: ya estaban ahí, solo los estás recuperando para ti.\n\nCIERRE: Frase para guardar: no necesitas más tiempo para cuidarte, necesitas mirar de otra forma el que ya tienes. Un abrazo con oxígeno.",
+            "referente": {
+                "nombre": "Walter Riso",
+                "porque": "Psicólogo y escritor de origen colombiano e italiano, autor de libros muy leídos en español como «Enamórate de ti» o «Amar o depender». Te puede inspirar por cómo habla del amor propio con un lenguaje sencillo, muy cercano a lo que viven las mujeres que se olvidan de sí mismas."
+            },
+            "mensajeWhatsapp": "Una idea para hoy: la próxima vez que te laves las manos, quédate solo con el agua y suelta el aire despacio. Veinte segundos que ya eran tuyos 🌿"
+        }
+    }
 }
 
 ]

@@ -5735,6 +5735,71 @@
             "mensajeWhatsapp": "Una idea para hoy: la próxima vez que te laves las manos, quédate solo con el agua y suelta el aire despacio. Veinte segundos que ya eran tuyos 🌿"
         }
     }
+},
+{
+    "date": "2026-11-30",
+    "zones": {
+        "desarrollo": {
+            "title": "Desarrollo personal",
+            "idea": "Una idea para tu oficio, sin prisa: la clase no empieza con la primera postura, empieza cuando recibes a cada persona. Un «hola, Carmen, qué alegría verte» dicho mirando a los ojos puede hacer más por el grupo que la secuencia mejor preparada. Hoy solo te propongo recordar cómo te gustaba que te recibieran a ti cuando ibas a una clase.",
+            "tags": ["Oficio", "Recibir a cada alumna"],
+            "aprendizaje": "Sentirse vista al llegar da una sensación de pertenencia y de seguridad, y desde ahí es más fácil soltarse y aprender. No hace falta un gran ritual: el nombre, una sonrisa y un pequeño gesto bastan. Y cuando vuelvas a dar clase, ese momento de bienvenida también te ayuda a ti a llegar del todo.",
+            "frase": {
+                "texto": "El tiempo que has dedicado a tu rosa es lo que hace que tu rosa sea tan importante.",
+                "autor": "Antoine de Saint-Exupéry, «El principito» (capítulo XXI), traducción libre"
+            },
+            "noticia": {
+                "titulo": "Saludar a cada alumno en la puerta, según un estudio (columna de León Trahtemberg en Lampadia, en español)",
+                "resumen": "La columna recoge un estudio en el que el profesorado empezaba las clases saludando a cada alumno por su nombre en la puerta; según el texto, el compromiso con las clases subió en torno a un 20 % y el mal comportamiento bajó cerca de un 9 %.",
+                "url": "https://lampadia.com/?p=7379"
+            }
+        },
+        "marca": {
+            "title": "Marca personal",
+            "idea": "Comparte con tu comunidad un libro que haya cambiado tu forma de enseñar o de entender el cuerpo, y cuenta en dos o tres frases qué te enseñó. Después, pregúntales cuál es el suyo. Es una forma sencilla de dar valor, mostrar de dónde viene tu manera de trabajar y abrir conversación sin pedir nada.",
+            "tags": ["Contenido", "El libro que te cambió"],
+            "guion": "GANCHO: \"Hay libros que lees y olvidas, y libros que te cambian la forma de dar clase. Te cuento el mío.\"\n\nCUERPO: Di el título y en qué momento de tu vida llegó a tus manos. Cuenta una sola idea que se te quedó grabada y cómo se nota hoy en tu manera de acompañar: en cómo hablas, en cómo miras al grupo o en lo que ya no haces. No hace falta resumir el libro entero; basta con lo que te tocó a ti.\n\nCIERRE: Y ahora te toca a ti: ¿qué libro te cambió la forma de enseñar o de moverte? Te leo, que siempre me apunto títulos nuevos.",
+            "referente": {
+                "nombre": "Xuan Lan",
+                "porque": "Profesora de yoga y creadora de contenido en español, con un canal de YouTube muy seguido. Te puede inspirar por cómo comparte su práctica y sus recomendaciones con naturalidad y cercanía, sin pose de experta inalcanzable."
+            },
+            "mensajeWhatsapp": "Buenos días! Una pregunta para empezar la semana: ¿qué libro ha cambiado tu forma de enseñar o de entender el cuerpo? Me encantará leer vuestros títulos 📚"
+        },
+        "neuroalma": {
+            "title": "Neuroalma",
+            "idea": "Tarea de 10 minutos, de las tranquilas: crea en Google Drive (o donde guardes tus cosas) una carpeta llamada «Neuroalma» y dentro tres carpetas vacías, por ejemplo «Sesiones», «Alumnas» e «Ideas sueltas». No hace falta mover nada hoy: solo dejar preparado el sitio donde irá cayendo todo.",
+            "tags": ["Idea", "Un sitio para cada cosa"],
+            "aprendizaje": "Gestionar una academia online es también gestionar muchos archivos, y buscar un documento perdido gasta una energía que ahora te conviene guardar. Una estructura sencilla, con pocas carpetas y nombres claros, se mantiene mejor que una perfecta. Siempre puedes ajustarla a medida que crece el proyecto.",
+            "recurso": {
+                "titulo": "Organizar tus archivos en Google Drive (Ayuda oficial de Google Drive, en español)",
+                "tipo": "guía de ayuda",
+                "porque": "Explica paso a paso cómo crear carpetas, mover archivos dentro de ellas y usar colores, tanto desde el ordenador como desde el móvil. Y recomienda empezar con una estructura sencilla e ir ajustándola.",
+                "url": "https://support.google.com/drive/answer/2375091?hl=es"
+            }
+        },
+        "respira": {
+            "title": "Respira Mujer",
+            "idea": "Tarea de 15 minutos, solo de escribir: redacta un borrador del mensaje que verá una mujer justo después de apuntarse a Respira Mujer. Que tenga tres partes: un «gracias, qué alegría tenerte aquí», cómo va a acceder a la masterclass y cuál es su primer pasito. Guárdalo en una nota; no hace falta montarlo en la plataforma todavía.",
+            "tags": ["Idea", "Lo primero que leen"],
+            "aprendizaje": "El momento justo después de pagar es delicado: la persona acaba de confiar en ti y quiere saber que todo ha ido bien y qué hacer ahora. Si ese mensaje es claro y cálido, se quitan dudas y empieza la relación con buen pie. Primero la confirmación y el acceso; lo demás, si acaso, después.",
+            "recurso": {
+                "titulo": "Página de agradecimiento: qué es y cómo hacerla (blog de Shopify, en español)",
+                "tipo": "artículo",
+                "porque": "Está pensado para tiendas online, pero explica bien para qué sirve el mensaje de después de la compra: confirmar que todo ha ido bien y orientar sobre los siguientes pasos, por ejemplo cómo se accede a lo comprado.",
+                "url": "https://www.shopify.com/es/blog/pagina-de-agradecimiento"
+            }
+        },
+        "respiramarca": {
+            "title": "Marca personal Respira Mujer",
+            "idea": "Mañana empieza diciembre, el mes de las comidas, los regalos, las listas y el «a ver cómo llegamos a todo». Un vídeo corto para dar permiso a vivirlo sin carrera: elegir una sola cosa que este año no vas a hacer, y regalarte ese hueco.",
+            "tags": ["Contenido", "Diciembre sin carrera"],
+            "guion": "GANCHO: \"Mañana empieza diciembre y tu cabeza ya va por el 6 de enero. Para un segundo, amiga mía.\"\n\nCUERPO: Diciembre llega con una lista que no se acaba: cenas, regalos, felicitaciones, la casa perfecta, el disfraz del festival. Y tú, como siempre, sosteniéndolo todo. Te propongo un regalo distinto: elige una sola cosa de esa lista que este año no vas a hacer, o que vas a hacer en versión sencilla. No pasa nada si los polvorones son comprados. Ese hueco que te queda es tuyo: para respirar, para sentarte, para mirar las luces sin correr.\n\nCIERRE: Frase para guardar: este año, el regalo también eres tú. Cuéntame en comentarios qué vas a tachar de tu lista. Un abrazo con oxígeno.",
+            "referente": {
+                "nombre": "Marián Rojas Estapé",
+                "porque": "Psiquiatra española y autora de «Cómo hacer que te pasen cosas buenas», un libro muy leído en el que explica de forma sencilla cómo las emociones afectan al cuerpo y habla del cortisol. Te puede inspirar por cómo acerca conceptos del sistema nervioso a un público amplio, con un lenguaje cercano."
+            },
+            "mensajeWhatsapp": "Mañana empieza diciembre. Antes de que llegue la lista infinita, elige una cosa que este año no vas a hacer, y regálate ese hueco a ti ✨"
+        }
+    }
 }
-
 ]

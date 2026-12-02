@@ -5802,4 +5802,72 @@
         }
     }
 }
+,
+    {
+        "date": "2026-12-01",
+        "zones": {
+            "desarrollo": {
+                "title": "Desarrollo personal",
+                "idea": "Una curiosidad para ti, de las que dan permiso: dormir un rato no es tiempo perdido. Mientras descansas, tu cerebro sigue trabajando a su manera, ordenando lo vivido y haciendo hueco para lo nuevo. Hoy, si el cuerpo te pide parar, no lo vivas como una derrota: es parte de la recuperación.",
+                "tags": ["Bienestar", "El descanso también trabaja"],
+                "aprendizaje": "En las etapas de recuperación es fácil medir el día por lo que has hecho, y olvidar que descansar también suma. El cerebro aprovecha el sueño para afianzar recuerdos y recargarse, así que cada pausa es una inversión, no un retraso. Ser paciente con tu ritmo de ahora es también cuidarte.",
+                "frase": {
+                    "texto": "Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora.",
+                    "autor": "Eclesiastés 3:1 (traducción Reina-Valera 1960)"
+                },
+                "noticia": {
+                    "titulo": "¿Vale la pena tomarse una siesta? Lo que revela un estudio sobre el impacto en el cerebro (Última Hora, en español)",
+                    "resumen": "Un estudio de equipos de Suiza y Alemania con 20 adultos jóvenes comparó una siesta de unos 45 minutos con seguir despiertos. Según la noticia, después de la siesta las conexiones entre neuronas se «aflojaban» un poco, lo que apunta a un efecto reparador, y el cerebro estaba mejor preparado para aprender cosas nuevas.",
+                    "url": "https://www.ultimahora.com/vale-la-pena-tomarse-una-siesta-lo-que-revela-un-estudio-sobre-el-impacto-en-el-cerebro"
+                }
+            },
+            "marca": {
+                "title": "Marca personal",
+                "idea": "Comparte con tu comunidad una idea que a los profesionales del movimiento nos viene muy bien recordar: lo que se aprende en una clase se termina de asentar después, en el descanso. Es una forma sencilla de unir cerebro y práctica, y de quitar culpa a quien siente que «no avanza» si no practica todos los días.",
+                "tags": ["Contenido", "Descansar también es aprender"],
+                "guion": "GANCHO: \"¿Y si te dijera que una parte de lo que aprendes en clase se termina de aprender cuando duermes?\"\n\nCUERPO: Cuando aprendemos algo nuevo, una postura, una forma de respirar, una secuencia, el cerebro no lo guarda del todo en ese momento. Una parte del trabajo ocurre después, en el descanso y en el sueño, cuando se ordena lo vivido. Por eso a veces una alumna vuelve a la semana siguiente y algo «le sale solo». No es magia: es que su cerebro ha seguido trabajando mientras ella descansaba. Y esto también vale para ti cuando te formas.\n\nCIERRE: Así que la próxima vez que pienses que no avanzas porque has parado, recuerda que el descanso también forma parte del aprendizaje. ¿Te ha pasado alguna vez eso de que algo te sale «de repente»?",
+                "referente": {
+                    "nombre": "Ignacio Morgado",
+                    "porque": "Catedrático emérito de Psicobiología en la Universidad Autónoma de Barcelona y divulgador, autor de libros como «Aprender, recordar y olvidar». Te puede inspirar por cómo explica en un lenguaje claro qué pasa en el cerebro cuando aprendemos y el papel que tiene el sueño en ello."
+                },
+                "mensajeWhatsapp": "Buenos días! Un recordatorio para este martes: lo que aprendes no solo se queda en la práctica, también se asienta cuando descansas. Así que parar también cuenta 🌙"
+            },
+            "neuroalma": {
+                "title": "Neuroalma",
+                "idea": "Tarea de 10 minutos, solo de pensar y apuntar: escribe en una nota a qué horas del día sueles tener más energía y a cuáles menos. Con eso a la vista, marca en qué franja te gustaría que fueran, algún día, las sesiones en directo de Neuroalma. Sin fechas ni compromisos: solo conocer tu ritmo.",
+                "tags": ["Idea", "Tu energía manda"],
+                "aprendizaje": "Cuando una academia online depende de ti, tu energía es su recurso más valioso. Organizar el trabajo según los momentos en los que estás mejor, y no solo según el reloj, hace que el proyecto sea sostenible. Diseñar Neuroalma a tu medida no es un capricho: es lo que permitirá que dure.",
+                "recurso": {
+                    "titulo": "Gestión de la energía frente a gestión del tiempo (Mailchimp, en español)",
+                    "tipo": "artículo",
+                    "porque": "Propone organizarte según tu energía y no solo según el tiempo, y sugiere apuntar tus niveles de energía para descubrir qué te carga y qué te agota.",
+                    "url": "https://mailchimp.com/es/andco/resources/energy-management-vs-time-management/"
+                }
+            },
+            "respira": {
+                "title": "Respira Mujer",
+                "idea": "Tarea de 15 minutos, solo de escribir: haz una lista del 1 al 8 (las ocho semanas de los dos meses de acompañamiento) y, al lado de cada número, apunta en dos o tres palabras de qué te gustaría hablar en la sesión en directo de esa semana. No tiene que ser definitivo; es un primer borrador para ver el camino entero.",
+                "tags": ["Idea", "Un tema por semana"],
+                "aprendizaje": "Cuando un programa tiene sesiones en directo, ponerle un tema a cada semana da tranquilidad a las dos partes: tú sabes qué preparar y ellas sienten que hay un camino. Lo ideal es que cada semana se apoye en la anterior, empezando por lo más sencillo. Y siempre puedes dejar alguna sesión abierta para sus dudas.",
+                "recurso": {
+                    "titulo": "Plan de 8 semanas de terapia de grupo (plantilla de Carepatron, en español)",
+                    "tipo": "plantilla",
+                    "porque": "Está pensada para terapeutas, y Respira Mujer no es terapia, pero te puede servir como idea de cómo se reparte un programa de grupo en ocho semanas, justo la duración de tu acompañamiento.",
+                    "url": "https://www.carepatron.com/es/templates/8-week-group-counseling-plan/"
+                }
+            },
+            "respiramarca": {
+                "title": "Marca personal Respira Mujer",
+                "idea": "En estas fechas hay muchas mujeres que comen de pie, a trozos, mientras recogen, sirven o contestan mensajes. Un vídeo corto para invitarlas a algo pequeñito: sentarse a comer, aunque sea cinco minutos, y convertir ese rato en una micropausa.",
+                "tags": ["Contenido", "Comer sentada"],
+                "guion": "GANCHO: \"¿Cuándo fue la última vez que comiste sentada, sin levantarte tres veces? Te espero.\"\n\nCUERPO: Comer de pie, de pie y con el móvil, de pie y vigilando la sartén. Picar las sobras de los demás y llamarlo almuerzo. Si te suena, no es que seas un desastre, amiga mía: es que llevas el botón rojo puesto hasta para comer. Hoy te propongo un gesto mínimo: siéntate. Pon el plato en la mesa, apoya los pies en el suelo y haz una respiración lenta antes del primer bocado. Cinco minutos. Nadie se va a morir de hambre ni la casa se va a caer porque tú comas sentada.\n\nCIERRE: Frase para guardar: comer sentada también es cuidarte. Cuéntame si hoy lo consigues. Un abrazo con oxígeno.",
+                "referente": {
+                    "nombre": "Paola Roig",
+                    "porque": "Psicóloga nacida en Barcelona y divulgadora en redes, que habla de la presión que viven muchas madres y de la importancia de poner los cuidados en el centro. Te puede inspirar por cómo conecta con mujeres que sostienen a todos, con un lenguaje cercano."
+                },
+                "mensajeWhatsapp": "Hoy un reto pequeñito: come sentada, aunque sean cinco minutos. Plato en la mesa, una respiración lenta y el primer bocado para ti 🍽️"
+            }
+        }
+    }
+
 ]

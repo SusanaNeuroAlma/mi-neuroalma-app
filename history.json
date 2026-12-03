@@ -5868,6 +5868,71 @@
                 "mensajeWhatsapp": "Hoy un reto pequeñito: come sentada, aunque sean cinco minutos. Plato en la mesa, una respiración lenta y el primer bocado para ti 🍽️"
             }
         }
+    },
+{
+    "date": "2026-12-02",
+    "zones": {
+        "desarrollo": {
+            "title": "Desarrollo personal",
+            "idea": "Una idea de tu oficio para pensar sin prisa: en una clase de movimiento consciente, tu voz es casi otra postura más. Cuando hablas despacio, con pausas y un volumen tranquilo, el grupo suele bajar el ritmo contigo, aunque nadie se lo pida. Hoy, solo como juego, fíjate en cómo suena tu voz cuando estás en calma.",
+            "tags": ["Oficio", "Tu voz también guía"],
+            "aprendizaje": "Las personas reaccionamos muy rápido al tono de quien nos habla: una voz alta o con prisa nos pone en alerta, y una voz serena nos invita a soltar. Por eso, en clase, no solo importa qué dices, sino cómo lo dices y cuánto silencio dejas entre una indicación y otra. Menos palabras, dichas con calma, suelen llegar más hondo.",
+            "frase": {
+                "texto": "Lo bueno, si breve, dos veces bueno.",
+                "autor": "Baltasar Gracián, «Oráculo manual y arte de prudencia» (aforismo 105)"
+            },
+            "noticia": {
+                "titulo": "Qué dice la psicología de las personas que gritan al hablar (¡Hola!, junio de 2026, en español)",
+                "resumen": "El artículo explica que el cerebro reacciona rápido a las voces elevadas por un mecanismo antiguo de detección de amenazas, y que incluso una crítica difícil puede aceptarse mucho mejor si se dice con calma.",
+                "url": "https://www.hola.com/estar-bien/20260616907655/que-dice-psicologia-personas-gritan-al-hablar-error-pensar-agresividad/"
+            }
+        },
+        "marca": {
+            "title": "Marca personal",
+            "idea": "Abre en tu comunidad una conversación muy de oficio: ¿música en clase, sí o no? No hay una respuesta única, y precisamente por eso da para compartir experiencias. Puedes contar qué te ha funcionado a ti y preguntar qué hacen ellos.",
+            "tags": ["Contenido", "¿Música en clase?"],
+            "guion": "GANCHO: \"¿Pones música en tus clases o prefieres el silencio? Te cuento por qué no es una pregunta tan sencilla.\"\n\nCUERPO: La música puede ayudar mucho: crea ambiente, tapa ruidos de fuera y acompaña la relajación final. Pero también puede despistar, sobre todo si tiene letra, si cambia de volumen de golpe o si compite con tu voz. Algo que funciona bien es elegirla según lo que quieres trabajar en esa clase: algo muy suave si buscas calma, o nada en los momentos en los que quieres que el grupo escuche su respiración. Y no olvides que hay alumnos a los que el silencio les sienta de maravilla.\n\nCIERRE: Al final, la música es una herramienta más, no una obligación. ¿Tú qué prefieres, música o silencio? Te leo.",
+            "referente": {
+                "nombre": "Jordi A. Jauset",
+                "porque": "Divulgador sobre la relación entre música y cerebro y autor de libros como «Neuromúsica: cerebro, ciencia y arte» (Plataforma Editorial). Ya apareció hace un par de meses, pero encaja de lleno con el tema de hoy: te puede ayudar a entender por qué la música influye tanto en cómo nos sentimos en clase."
+            },
+            "mensajeWhatsapp": "¡Feliz miércoles! Una pregunta para quien guía grupos: ¿en tus clases pones música o prefieres el silencio? Me encantará leer cómo lo hacéis cada uno 🎶"
+        },
+        "neuroalma": {
+            "title": "Neuroalma",
+            "idea": "Tarea de 10 minutos, solo de pensar y apuntar: escribe los nombres de cinco a diez personas de tu entorno a las que, el día que Neuroalma esté lista, te gustaría contárselo primero. Compañeras de formación, antiguas alumnas que hoy dan clase, gente de tu comunidad de WhatsApp. No tienes que escribirles nada: solo saber quiénes son.",
+            "tags": ["Idea", "Tu gente cercana"],
+            "aprendizaje": "En marketing se habla de público «frío», «tibio» y «caliente»: el caliente es el que ya te conoce y confía en ti. En una academia pequeña, los primeros alumnos casi siempre salen de ahí, no de desconocidos. Cuidar a esas personas con calma, sin venderles nada todavía, es la mejor preparación para un lanzamiento.",
+            "recurso": {
+                "titulo": "Qué es un contacto tibio (glosario de SendPulse, en español)",
+                "tipo": "artículo",
+                "porque": "Explica de forma breve que en marketing se distinguen tres tipos de contactos (fríos, tibios y calientes) según lo cerca que están de interesarse por lo que ofreces. Te sirve para entender por qué tu lista de hoy es tan valiosa.",
+                "url": "https://sendpulse.com/latam/support/glossary/warm-lead"
+            }
+        },
+        "respira": {
+            "title": "Respira Mujer",
+            "idea": "Tarea de 15 minutos, solo de escribir: imagina una tarjeta pequeña que tus alumnas pudieran imprimir y pegar en la nevera o en el espejo, con lo esencial del botón mágico. Apunta en un papel qué pondrías en ella: los pasos, una frase corta tuya y poco más. Diseñarla será otro día.",
+            "tags": ["Idea", "Una tarjeta para la nevera"],
+            "aprendizaje": "En un curso pequeño, un detalle práctico que se puede tocar y ver a diario ayuda a que las alumnas usen lo aprendido, y no solo lo escuchen una vez. Cuanto más sencillo, mejor: una herramienta, unos pocos pasos y una frase que se recuerde. Además, es un regalo fácil de ofrecer como extra.",
+            "recurso": {
+                "titulo": "Plantillas de tarjetas didácticas (Adobe Express, en español)",
+                "tipo": "herramienta",
+                "porque": "Tiene plantillas gratuitas y editables de tarjetas pensadas para imprimir, que se pueden descargar en PDF, JPG o PNG. Una alternativa a Canva para cuando quieras darle forma a tu tarjeta; revisa antes si la plantilla que elijas es gratuita.",
+                "url": "https://www.adobe.com/es/express/templates/flashcard"
+            }
+        },
+        "respiramarca": {
+            "title": "Marca personal Respira Mujer",
+            "idea": "Un vídeo corto sobre ese momento justo antes de entrar en casa: en el coche, en el portal o en el ascensor. Invitar a las mujeres a usarlo como una micropausa de un minuto, para no llevar a casa todo el día de golpe.",
+            "tags": ["Contenido", "El minuto del portal"],
+            "guion": "GANCHO: \"¿Te ha pasado eso de entrar en casa y explotar por una tontería? Spoiler: no era por los calcetines tirados.\"\n\nCUERPO: Muchas veces cruzamos la puerta con el trabajo, el atasco, la llamada pendiente y la lista de la compra todavía encima, como un saco invisible. Y claro, a la primera cosa que se tuerce, saltamos. Te propongo algo pequeñito: antes de entrar, en el coche, en el portal o en el ascensor, regálate un minuto. Pies en el suelo, una respiración lenta, soltando el aire más despacio de lo que lo tomas, y una frase para ti: «ahora llego a casa». No arregla el día, pero te ayuda a cambiar de escena.\n\nCIERRE: Frase para guardar: antes de abrir la puerta de casa, ábrete un minuto a ti. ¿Dónde sería tu minuto: coche, portal o ascensor? Un abrazo con oxígeno.",
+            "referente": {
+                "nombre": "Isabel Serrano-Rosa",
+                "porque": "Psicóloga sanitaria y psicoterapeuta, autora de «Yo, mí, me, conmigo» (Anaya), sobre volver a conectar con una misma en un mundo muy acelerado. Te puede inspirar porque propone pausas sencillas y respiración para equilibrar ritmos de vida agotadores, muy en la línea de Respira Mujer."
+            },
+            "mensajeWhatsapp": "Un pequeño reto para hoy: antes de entrar en casa, quédate un minuto en el coche o en el portal. Una respiración lenta y una frase para ti: «ahora llego». Luego, la puerta 🗝️"
+        }
     }
-
+}
 ]

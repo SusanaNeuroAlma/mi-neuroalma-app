@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Una idea de tu oficio para pensar sin prisa: en una clase de movimiento consciente, tu voz es casi otra postura más. Cuando hablas despacio, con pausas y un volumen tranquilo, el grupo suele bajar el ritmo contigo, aunque nadie se lo pida. Hoy, solo como juego, fíjate en cómo suena tu voz cuando estás en calma.",
-            "tags": ["Oficio", "Tu voz también guía"],
-            "aprendizaje": "Las personas reaccionamos muy rápido al tono de quien nos habla: una voz alta o con prisa nos pone en alerta, y una voz serena nos invita a soltar. Por eso, en clase, no solo importa qué dices, sino cómo lo dices y cuánto silencio dejas entre una indicación y otra. Menos palabras, dichas con calma, suelen llegar más hondo.",
+            "idea": "Una curiosidad para ti, en estos días de recuperación: aburrirse un poco no es perder el tiempo. Cuando no tienes nada que hacer y no coges el móvil, tu cerebro aprovecha para ordenar, recordar e imaginar. Hoy, si te pilla un rato vacío, prueba a dejarlo vacío unos minutos, sin llenarlo con nada.",
+            "tags": ["Bienestar", "Aburrirse un poco"],
+            "aprendizaje": "Cuando no estamos concentradas en una tarea, se activa en el cerebro una especie de «modo divagar» que tiene mucho que ver con la imaginación y las ideas nuevas. Por eso a veces las mejores ocurrencias llegan en la ducha o mirando por la ventana. En una etapa en la que no puedes hacer tanto como antes, ese rato tranquilo también es útil.",
             "frase": {
-                "texto": "Lo bueno, si breve, dos veces bueno.",
-                "autor": "Baltasar Gracián, «Oráculo manual y arte de prudencia» (aforismo 105)"
+                "texto": "Una generación que no soporta el aburrimiento será una generación de escaso valor.",
+                "autor": "Bertrand Russell, «La conquista de la felicidad» (1930), capítulo «Aburrimiento y excitación», traducción libre"
             },
             "noticia": {
-                "titulo": "Qué dice la psicología de las personas que gritan al hablar (¡Hola!, junio de 2026, en español)",
-                "resumen": "El artículo explica que el cerebro reacciona rápido a las voces elevadas por un mecanismo antiguo de detección de amenazas, y que incluso una crítica difícil puede aceptarse mucho mejor si se dice con calma.",
-                "url": "https://www.hola.com/estar-bien/20260616907655/que-dice-psicologia-personas-gritan-al-hablar-error-pensar-agresividad/"
+                "titulo": "Por qué el aburrimiento puede mejorar el bienestar y estimular la creatividad (El Imparcial, noviembre de 2025, en español)",
+                "resumen": "Un artículo de divulgación sobre la idea de que aburrirse de vez en cuando, lejos de ser malo, puede ayudar al bienestar y a que surjan ideas nuevas.",
+                "url": "https://www.elimparcial.com/estilos/2025/11/20/por-que-el-aburrimiento-puede-mejorar-el-bienestar-y-estimular-la-creatividad/"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Abre en tu comunidad una conversación muy de oficio: ¿música en clase, sí o no? No hay una respuesta única, y precisamente por eso da para compartir experiencias. Puedes contar qué te ha funcionado a ti y preguntar qué hacen ellos.",
-            "tags": ["Contenido", "¿Música en clase?"],
-            "guion": "GANCHO: \"¿Pones música en tus clases o prefieres el silencio? Te cuento por qué no es una pregunta tan sencilla.\"\n\nCUERPO: La música puede ayudar mucho: crea ambiente, tapa ruidos de fuera y acompaña la relajación final. Pero también puede despistar, sobre todo si tiene letra, si cambia de volumen de golpe o si compite con tu voz. Algo que funciona bien es elegirla según lo que quieres trabajar en esa clase: algo muy suave si buscas calma, o nada en los momentos en los que quieres que el grupo escuche su respiración. Y no olvides que hay alumnos a los que el silencio les sienta de maravilla.\n\nCIERRE: Al final, la música es una herramienta más, no una obligación. ¿Tú qué prefieres, música o silencio? Te leo.",
+            "idea": "Llega el frío y con él una pregunta muy práctica de oficio: ¿cómo cuidas a tu grupo en las clases de invierno? Mantas, calcetines, el momento de la relajación final, la temperatura de la sala. Comparte tus trucos y pregunta por los de los demás.",
+            "tags": ["Contenido", "Clases en invierno"],
+            "guion": "GANCHO: \"Si en invierno tus alumnos se quedan helados en la relajación final, este vídeo es para ti.\"\n\nCUERPO: Con el frío, el cuerpo tarda más en soltarse, y en los momentos quietos de la clase se nota muchísimo. Algunas ideas sencillas: avisar al principio de que traigan una capa más y calcetines, tener a mano alguna manta para la relajación, dejar que se tapen antes de tumbarse y no esperar a que ya tengan frío. Y si la sala es fresca, empezar con un poco más de movimiento suave antes de las partes más tranquilas. Un cuerpo calentito confía y se relaja mucho mejor.\n\nCIERRE: ¿Cuál es tu truco para las clases de invierno? Cuéntamelo, que siempre se aprende algo nuevo.",
             "referente": {
-                "nombre": "Jordi A. Jauset",
-                "porque": "Divulgador sobre la relación entre música y cerebro y autor de libros como «Neuromúsica: cerebro, ciencia y arte» (Plataforma Editorial). Ya apareció hace un par de meses, pero encaja de lleno con el tema de hoy: te puede ayudar a entender por qué la música influye tanto en cómo nos sentimos en clase."
+                "nombre": "Ramiro Calle",
+                "porque": "Uno de los pioneros del yoga en España, profesor desde hace décadas y autor de muchísimos libros sobre yoga y meditación. Te puede inspirar como ejemplo de alguien que ha acompañado grupos durante toda una vida con sencillez y cercanía."
             },
-            "mensajeWhatsapp": "¡Feliz miércoles! Una pregunta para quien guía grupos: ¿en tus clases pones música o prefieres el silencio? Me encantará leer cómo lo hacéis cada uno 🎶"
+            "mensajeWhatsapp": "¡Buenos días! Ahora que aprieta el frío, una pregunta para quien guía grupos: ¿qué hacéis para que vuestros alumnos estén a gusto en las clases de invierno? Me encantará leer vuestros trucos 🧣"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de pensar y apuntar: escribe los nombres de cinco a diez personas de tu entorno a las que, el día que Neuroalma esté lista, te gustaría contárselo primero. Compañeras de formación, antiguas alumnas que hoy dan clase, gente de tu comunidad de WhatsApp. No tienes que escribirles nada: solo saber quiénes son.",
-            "tags": ["Idea", "Tu gente cercana"],
-            "aprendizaje": "En marketing se habla de público «frío», «tibio» y «caliente»: el caliente es el que ya te conoce y confía en ti. En una academia pequeña, los primeros alumnos casi siempre salen de ahí, no de desconocidos. Cuidar a esas personas con calma, sin venderles nada todavía, es la mejor preparación para un lanzamiento.",
+            "idea": "Tarea de 10 minutos, solo de pensar: imagina que acaba la séptima sesión de Neuroalma. ¿Qué te gustaría que pasara después con ese grupo? Apunta dos o tres ideas sueltas, por ejemplo un mensaje de despedida, una encuesta corta o un reencuentro meses después. No hay que decidir nada hoy.",
+            "tags": ["Idea", "Después de la última sesión"],
+            "aprendizaje": "En una academia pequeña, las personas que ya han pasado por tu formación son tu mejor apoyo: dan su opinión, te recomiendan y muchas veces vuelven. Pensar desde el principio cómo despedirte y cómo mantener el contacto, sin agobiar, hace que el final del curso no sea un adiós, sino un «seguimos cerca».",
             "recurso": {
-                "titulo": "Qué es un contacto tibio (glosario de SendPulse, en español)",
+                "titulo": "6 consejos para mejorar la atención hacia el alumno de un poscurso online y fidelizarlo (blog de Hotmart, en español)",
                 "tipo": "artículo",
-                "porque": "Explica de forma breve que en marketing se distinguen tres tipos de contactos (fríos, tibios y calientes) según lo cerca que están de interesarse por lo que ofreces. Te sirve para entender por qué tu lista de hoy es tan valiosa.",
-                "url": "https://sendpulse.com/latam/support/glossary/warm-lead"
+                "porque": "Da ideas sencillas para cuidar a los alumnos cuando ya han terminado un curso, como pedirles su opinión con un formulario al acabar u ofrecerles algo especial solo para antiguos alumnos. Te sirve para tu lluvia de ideas de hoy.",
+                "url": "https://hotmart.com/es/blog/mejorar-la-atencion-hacia-el-alumno"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 15 minutos, solo de escribir: imagina una tarjeta pequeña que tus alumnas pudieran imprimir y pegar en la nevera o en el espejo, con lo esencial del botón mágico. Apunta en un papel qué pondrías en ella: los pasos, una frase corta tuya y poco más. Diseñarla será otro día.",
-            "tags": ["Idea", "Una tarjeta para la nevera"],
-            "aprendizaje": "En un curso pequeño, un detalle práctico que se puede tocar y ver a diario ayuda a que las alumnas usen lo aprendido, y no solo lo escuchen una vez. Cuanto más sencillo, mejor: una herramienta, unos pocos pasos y una frase que se recuerde. Además, es un regalo fácil de ofrecer como extra.",
+            "idea": "Tarea de 15 minutos, solo de pensar y apuntar: en el programa de dos meses, ¿prefieres que las alumnas tengan todos los vídeos de la masterclass desde el primer día, o que se vayan abriendo poco a poco, semana a semana, al ritmo de las sesiones en directo? Escribe en un papel una ventaja y un inconveniente de cada opción. Decidirlo será otro día.",
+            "tags": ["Idea", "Todo de golpe o poco a poco"],
+            "aprendizaje": "A liberar las lecciones de un curso poco a poco se le llama «contenido por goteo». Ayuda a que todo el grupo avance a un ritmo parecido y a que nadie se agobie con demasiado material de golpe, algo que encaja muy bien con mujeres que ya van saturadas. A cambio, hay quien prefiere tenerlo todo y verlo a su aire, así que conviene pensar qué le sienta mejor a tu alumna.",
             "recurso": {
-                "titulo": "Plantillas de tarjetas didácticas (Adobe Express, en español)",
-                "tipo": "herramienta",
-                "porque": "Tiene plantillas gratuitas y editables de tarjetas pensadas para imprimir, que se pueden descargar en PDF, JPG o PNG. Una alternativa a Canva para cuando quieras darle forma a tu tarjeta; revisa antes si la plantilla que elijas es gratuita.",
-                "url": "https://www.adobe.com/es/express/templates/flashcard"
+                "titulo": "Programar y liberar contenido gradualmente en los cursos (centro de ayuda de Kajabi, en español)",
+                "tipo": "artículo",
+                "porque": "Explica cómo funciona eso de que las lecciones se vayan desbloqueando unos días después de la compra o en una fecha concreta. Es de otra plataforma, no de la tuya, pero sirve para entender bien la idea antes de decidir; si te encaja, puedes preguntar si tu academia permite algo parecido.",
+                "url": "https://help.kajabi.com/es/articles/17174546-programar-y-liberar-contenido-gradualmente-en-los-cursos"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo corto sobre ese momento justo antes de entrar en casa: en el coche, en el portal o en el ascensor. Invitar a las mujeres a usarlo como una micropausa de un minuto, para no llevar a casa todo el día de golpe.",
-            "tags": ["Contenido", "El minuto del portal"],
-            "guion": "GANCHO: \"¿Te ha pasado eso de entrar en casa y explotar por una tontería? Spoiler: no era por los calcetines tirados.\"\n\nCUERPO: Muchas veces cruzamos la puerta con el trabajo, el atasco, la llamada pendiente y la lista de la compra todavía encima, como un saco invisible. Y claro, a la primera cosa que se tuerce, saltamos. Te propongo algo pequeñito: antes de entrar, en el coche, en el portal o en el ascensor, regálate un minuto. Pies en el suelo, una respiración lenta, soltando el aire más despacio de lo que lo tomas, y una frase para ti: «ahora llego a casa». No arregla el día, pero te ayuda a cambiar de escena.\n\nCIERRE: Frase para guardar: antes de abrir la puerta de casa, ábrete un minuto a ti. ¿Dónde sería tu minuto: coche, portal o ascensor? Un abrazo con oxígeno.",
+            "idea": "Un vídeo corto sobre una tensión que muchas mujeres llevan sin darse cuenta: la mandíbula apretada. Invitar a notarla en mitad del día y a soltarla con una micropausa de diez segundos.",
+            "tags": ["Contenido", "La mandíbula apretada"],
+            "guion": "GANCHO: \"Haz una cosa ahora mismo: fíjate en tu mandíbula. ¿Está apretada? Pues no eres la única.\"\n\nCUERPO: Cuando vamos con prisa y con mil cosas en la cabeza, muchas veces apretamos los dientes sin enterarnos: conduciendo, contestando mensajes, haciendo la cena. Es una de esas señales pequeñitas de que estamos en modo alerta. Te propongo una micropausa de diez segundos: separa un poquito los dientes, deja la lengua descansar, suelta el aire despacio por la boca, como un suspiro, y nota cómo la cara se afloja. No hace falta nada más. Puedes repetirla cada vez que te pilles apretando.\n\nCIERRE: Frase para guardar: si sueltas la mandíbula, algo de ti también se suelta. ¿Cuántas veces te pillarás hoy? Un abrazo con oxígeno.",
             "referente": {
-                "nombre": "Isabel Serrano-Rosa",
-                "porque": "Psicóloga sanitaria y psicoterapeuta, autora de «Yo, mí, me, conmigo» (Anaya), sobre volver a conectar con una misma en un mundo muy acelerado. Te puede inspirar porque propone pausas sencillas y respiración para equilibrar ritmos de vida agotadores, muy en la línea de Respira Mujer."
+                "nombre": "Rafael Santandreu",
+                "porque": "Psicólogo y autor de libros muy leídos como «El arte de no amargarse la vida». Te puede inspirar por su forma clara y con sentido del humor de hablar de cómo dejar de tomarse todo tan a pecho, muy en la línea del tono de Respira Mujer."
             },
-            "mensajeWhatsapp": "Un pequeño reto para hoy: antes de entrar en casa, quédate un minuto en el coche o en el portal. Una respiración lenta y una frase para ti: «ahora llego». Luego, la puerta 🗝️"
+            "mensajeWhatsapp": "Una pregunta rápida: ¿cómo está tu mandíbula ahora mismo? Si está apretada, separa un poco los dientes y suelta el aire despacio, como un suspiro. Diez segundos para ti 🌿"
         }
     }
 }

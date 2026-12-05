@@ -6001,5 +6001,67 @@
             "mensajeWhatsapp": "Una pregunta rápida: ¿cómo está tu mandíbula ahora mismo? Si está apretada, separa un poco los dientes y suelta el aire despacio, como un suspiro. Diez segundos para ti 🌿"
         }
     }
-}
+},
+    {
+        "date": "2026-12-04",
+        "zones": {
+            "desarrollo": {
+                "title": "Desarrollo personal",
+                "idea": "Una idea para tu oficio, para pensarla con calma: a veces una buena pregunta enseña más que la mejor explicación. En lugar de decir «ahora nota la espalda larga», puedes preguntar «¿qué notas en tu espalda ahora mismo?». Así la alumna deja de buscar la respuesta correcta y empieza a escucharse a sí misma.",
+                "tags": ["Oficio", "Preguntar en vez de explicar"],
+                "aprendizaje": "Cuando alguien busca su propia respuesta, su atención se vuelve hacia dentro, y lo que descubre por sí misma suele recordarlo mejor que lo que le contaron. Además, en este tipo de preguntas no hay respuestas malas: «no noto nada» también vale. Si te apetece, apunta hoy dos o tres preguntas abiertas que te gustaría usar cuando vuelvas a dar clase, sin ninguna prisa.",
+                "frase": {
+                    "texto": "Juzga a un hombre por sus preguntas más que por sus respuestas.",
+                    "autor": "Pierre-Marc-Gaston, duque de Lévis, «Máximas y reflexiones» (1808), traducción libre (a menudo se atribuye por error a Voltaire)"
+                }
+            },
+            "marca": {
+                "title": "Marca personal",
+                "idea": "Una situación que toda profe ha vivido: la alumna que entra cuando la clase ya ha empezado. Puedes compartir ideas sencillas para recibirla sin cortar el ambiente del grupo y sin que se sienta mal, y preguntar a tu comunidad cómo lo hacen.",
+                "tags": ["Contenido", "Cuando alguien llega tarde"],
+                "guion": "GANCHO: \"¿Qué haces cuando alguien entra tarde a tu clase y todo el grupo ya está en silencio?\"\n\nCUERPO: Pasa en todas las clases, y cómo lo recibimos marca la diferencia. Algunas ideas: dejar siempre un hueco libre cerca de la puerta para que pueda colocarse sin cruzar la sala; recibirla con una mirada o un gesto amable en lugar de parar la clase; dar una indicación que sirva a todo el grupo, como «quien acaba de llegar, empieza simplemente respirando»; y si se repite mucho, hablarlo después, a solas y con cariño. A veces llegar tarde es la única manera en que esa persona ha conseguido venir.\n\nCIERRE: ¿Y tú cómo lo haces? Cuéntamelo, que de estos pequeños trucos aprendemos todas.",
+                "referente": {
+                    "nombre": "Gregorio Luri",
+                    "porque": "Filósofo y pedagogo español, autor de libros como «La escuela no es un parque de atracciones». Te puede dar otra mirada, a veces provocadora, sobre el valor de las normas, los hábitos y el esfuerzo en cualquier espacio donde se aprende, también en una clase de movimiento."
+                },
+                "mensajeWhatsapp": "¡Hola! Una pregunta de oficio para quien guía grupos: cuando alguien llega tarde a vuestra clase, ¿qué hacéis para recibirle sin cortar el ambiente? Me encanta aprender de vuestros trucos 🌱"
+            },
+            "neuroalma": {
+                "title": "Neuroalma",
+                "idea": "Tarea de 10 minutos, solo de escribir: ¿cómo dirías el precio de Neuroalma si alguien te lo preguntara hoy? Escribe una o dos frases sencillas que digan qué incluye y cuánto cuesta, sin pedir perdón ni justificarte. Luego léelas en voz baja un par de veces. No tienes que usarlas todavía.",
+                "tags": ["Idea", "Tu precio en voz alta"],
+                "aprendizaje": "A muchas formadoras les cuesta decir su precio y acaban dando explicaciones de más, o incluso rebajándolo antes de que nadie lo pida. Ayuda centrarse en lo que la persona se lleva, lo que cambia en sus clases y en ella, más que en las horas que tú trabajas, y practicar la frase hasta que salga con naturalidad.",
+                "recurso": {
+                    "titulo": "Cuánto deberías cobrar y cómo sentirte cómodo con tu precio (Emprendedor.com, en español)",
+                    "tipo": "artículo",
+                    "porque": "Propone cambiar la pregunta de «cuánto cobro» por «qué le cuesta a la otra persona no resolver lo que le pasa», y anima a ensayar el precio hasta decirlo con tranquilidad. Encaja justo con la tarea de hoy.",
+                    "url": "https://emprendedor.com/cuanto-deberias-cobrar-y-como-sentirte-comodo-con-tu-precio/"
+                }
+            },
+            "respira": {
+                "title": "Respira Mujer",
+                "idea": "Tarea de 15 minutos, con papel y boli: haz una lista con todo lo que entraría en el programa de dos meses (la masterclass, las sesiones en directo, los regalos y los extras). Después mírala con los ojos de una mujer saturada y marca lo que de verdad le ayudaría y lo que quizá le sobraría. Decidirlo será otro día.",
+                "tags": ["Idea", "Lo que incluye, sin agobiar"],
+                "aprendizaje": "En las ofertas de cursos se suelen añadir regalos o bonus para animar a decidirse. Suelen funcionar mejor pocos y muy relacionados con lo principal que una lista larga: para alguien que ya va con mil tareas, demasiado material puede sonar a más deberes en lugar de a alivio.",
+                "recurso": {
+                    "titulo": "Promoción: aprende a sacar partido a los descuentos y ofertas (blog de Hotmart, en español)",
+                    "tipo": "artículo",
+                    "porque": "Habla de las promociones de tiempo limitado, como descuentos o regalos exclusivos durante un periodo corto. Te puede ayudar a pensar cómo encajar el regalo para las primeras inscritas sin complicarte.",
+                    "url": "https://hotmart.com/es/blog/promociones"
+                }
+            },
+            "respiramarca": {
+                "title": "Marca personal Respira Mujer",
+                "idea": "Un vídeo sobre esa vocecita que nunca descansa: «debería haber hecho más», «debería estar mejor», «debería llegar a todo». Invitar a pillar un «debería» al vuelo y cambiarlo por algo más amable.",
+                "tags": ["Contenido", "Los deberías"],
+                "guion": "GANCHO: \"¿Cuántas veces has dicho hoy «debería»? Si has perdido la cuenta, quédate.\"\n\nCUERPO: Debería ir al gimnasio, debería contestar ese mensaje, debería tener la casa recogida, debería estar más tranquila... Cada «debería» es una piedrecita más en ese saco invisible que llevas a la espalda. Y casi nunca nos paramos a mirar si son nuestros o si los hemos ido recogiendo por el camino. Te propongo un juego para hoy: cuando te pilles diciendo «debería», para un segundo, suelta el aire despacio y cámbialo por «hoy puedo» o «me gustaría». Por ejemplo: «hoy puedo contestar ese mensaje mañana». No es dejar de cuidar las cosas, amiga mía, es dejar de castigarte por ellas.\n\nCIERRE: Frase para guardar: menos «debería» y más «hoy puedo». ¿Cuál es el «debería» que más se te repite? Cuéntamelo, que seguro que no eres la única.",
+                "referente": {
+                    "nombre": "Júlia Martí",
+                    "porque": "Psicóloga sanitaria y psicoterapeuta, autora del libro «Mujeres que se exigen demasiado», sobre la autoexigencia y el perfeccionismo. Te puede inspirar por cómo habla de desmontar el mito de la mujer perfecta, muy en la línea de Respira Mujer."
+                },
+                "mensajeWhatsapp": "Un pequeño juego para hoy: cada vez que te pilles diciendo «debería», cámbialo por «hoy puedo». A ver qué se afloja por dentro 🌿"
+            }
+        }
+    }
+
 ]

@@ -1,61 +1,66 @@
 {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Una idea para tu oficio, para pensarla con calma: a veces una buena pregunta enseña más que la mejor explicación. En lugar de decir «ahora nota la espalda larga», puedes preguntar «¿qué notas en tu espalda ahora mismo?». Así la alumna deja de buscar la respuesta correcta y empieza a escucharse a sí misma.",
-            "tags": ["Oficio", "Preguntar en vez de explicar"],
-            "aprendizaje": "Cuando alguien busca su propia respuesta, su atención se vuelve hacia dentro, y lo que descubre por sí misma suele recordarlo mejor que lo que le contaron. Además, en este tipo de preguntas no hay respuestas malas: «no noto nada» también vale. Si te apetece, apunta hoy dos o tres preguntas abiertas que te gustaría usar cuando vuelvas a dar clase, sin ninguna prisa.",
+            "idea": "Una curiosidad sobre ti, para un sábado tranquilo: a tu cerebro le cuesta más «no saber» que una mala noticia. Cuando algo está en el aire, como cuánto tardará tu cuerpo en sentirse mejor, el sistema de alarma se queda medio encendido, por si acaso. No es que lo estés haciendo mal: es tu cerebro intentando protegerte.",
+            "tags": ["Bienestar", "Vivir con el «no sé»"],
+            "aprendizaje": "Ayuda mucho separar lo que no depende de ti (cuándo llegará la mejoría) de lo pequeño que sí puedes elegir hoy: descansar, una conversación agradable, un rato de sol. Si te apetece, escribe en un papel dos columnas, «esto no lo sé» y «esto sí lo puedo cuidar hoy», sin prisa y sin buscar soluciones.",
             "frase": {
-                "texto": "Juzga a un hombre por sus preguntas más que por sus respuestas.",
-                "autor": "Pierre-Marc-Gaston, duque de Lévis, «Máximas y reflexiones» (1808), traducción libre (a menudo se atribuye por error a Voltaire)"
+                "texto": "El mayor obstáculo para vivir es la espera, que depende del mañana y pierde el hoy.",
+                "autor": "Séneca, «Sobre la brevedad de la vida» (9, 1), traducción libre"
+            },
+            "noticia": {
+                "titulo": "¿Por qué la incertidumbre te pone en alerta? La ciencia revela lo que sucede en tu mente y tu cuerpo (Excélsior, en español)",
+                "resumen": "Explica que el cerebro tiende a interpretar la incertidumbre como una posible amenaza y activa sus circuitos de alerta, y menciona un estudio publicado en la revista Nature Communications que encontró una especie de «huella» en el cerebro ligada a esa espera ansiosa.",
+                "url": "https://www.excelsior.com.mx/salud/por-que-cerebro-interpreta-incertidumbre-como-amenaza"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Una situación que toda profe ha vivido: la alumna que entra cuando la clase ya ha empezado. Puedes compartir ideas sencillas para recibirla sin cortar el ambiente del grupo y sin que se sienta mal, y preguntar a tu comunidad cómo lo hacen.",
-            "tags": ["Contenido", "Cuando alguien llega tarde"],
-            "guion": "GANCHO: \"¿Qué haces cuando alguien entra tarde a tu clase y todo el grupo ya está en silencio?\"\n\nCUERPO: Pasa en todas las clases, y cómo lo recibimos marca la diferencia. Algunas ideas: dejar siempre un hueco libre cerca de la puerta para que pueda colocarse sin cruzar la sala; recibirla con una mirada o un gesto amable en lugar de parar la clase; dar una indicación que sirva a todo el grupo, como «quien acaba de llegar, empieza simplemente respirando»; y si se repite mucho, hablarlo después, a solas y con cariño. A veces llegar tarde es la única manera en que esa persona ha conseguido venir.\n\nCIERRE: ¿Y tú cómo lo haces? Cuéntamelo, que de estos pequeños trucos aprendemos todas.",
+            "idea": "Un tema de oficio que da para conversar: ¿pedimos a todo el grupo que cierre los ojos? Para algunas personas cerrar los ojos en un grupo no es relajante, sino incómodo. Puedes compartir cómo ofrecerlo como invitación, con alternativas, para que nadie se sienta obligado.",
+            "tags": ["Contenido", "Ojos cerrados, solo si apetece"],
+            "guion": "GANCHO: \"«Cierra los ojos.» Tres palabras que a algunas de tus alumnas les ponen más nerviosas que tranquilas.\"\n\nCUERPO: Para mucha gente cerrar los ojos es descansar. Pero para otras, en una sala con personas que no conocen, es sentirse vulnerables, y su cuerpo se queda en guardia justo cuando queremos que se suelte. Por eso me gusta ofrecerlo como una invitación: «puedes cerrar los ojos o, si lo prefieres, dejar la mirada suave en un punto del suelo». Con esa pequeña frase, cada persona elige lo que le hace sentir segura, y nadie tiene que fingir que está relajada.\n\nCIERRE: ¿Tú cómo lo dices en tus clases? Te leo, que en los pequeños detalles está la diferencia.",
             "referente": {
-                "nombre": "Gregorio Luri",
-                "porque": "Filósofo y pedagogo español, autor de libros como «La escuela no es un parque de atracciones». Te puede dar otra mirada, a veces provocadora, sobre el valor de las normas, los hábitos y el esfuerzo en cualquier espacio donde se aprende, también en una clase de movimiento."
+                "nombre": "Javier García Campayo",
+                "porque": "Psiquiatra español e investigador en mindfulness, coautor de «Educación Mindfulness: el cultivo de la consciencia y la atención para profesores y alumnos» (Alianza). Te puede inspirar por su forma de unir práctica de atención, ciencia y enseñanza a grupos."
             },
-            "mensajeWhatsapp": "¡Hola! Una pregunta de oficio para quien guía grupos: cuando alguien llega tarde a vuestra clase, ¿qué hacéis para recibirle sin cortar el ambiente? Me encanta aprender de vuestros trucos 🌱"
+            "mensajeWhatsapp": "¡Hola! Una pregunta de oficio para el fin de semana: cuando guiáis una relajación, ¿pedís cerrar los ojos o dais la opción de dejar la mirada suave en el suelo? Me encantará leer cómo lo hacéis 🌱"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de escribir: ¿cómo dirías el precio de Neuroalma si alguien te lo preguntara hoy? Escribe una o dos frases sencillas que digan qué incluye y cuánto cuesta, sin pedir perdón ni justificarte. Luego léelas en voz baja un par de veces. No tienes que usarlas todavía.",
-            "tags": ["Idea", "Tu precio en voz alta"],
-            "aprendizaje": "A muchas formadoras les cuesta decir su precio y acaban dando explicaciones de más, o incluso rebajándolo antes de que nadie lo pida. Ayuda centrarse en lo que la persona se lleva, lo que cambia en sus clases y en ella, más que en las horas que tú trabajas, y practicar la frase hasta que salga con naturalidad.",
+            "idea": "Tarea de 10 minutos, solo de escribir: un primer borrador del mensaje de bienvenida que recibirá quien se apunte a Neuroalma. Tres o cuatro frases: que te alegras de tenerla, qué va a pasar ahora y cuándo será la primera sesión (puedes dejar la fecha en blanco). Guárdalo; ya lo pulirás.",
+            "tags": ["Idea", "Tu mensaje de bienvenida"],
+            "aprendizaje": "El momento justo después de apuntarse es delicado: la persona acaba de pagar y necesita sentir que ha hecho bien. Un mensaje de bienvenida cálido, que diga con claridad qué viene después y con qué frecuencia vas a escribir, quita dudas y crea confianza desde el primer día.",
             "recurso": {
-                "titulo": "Cuánto deberías cobrar y cómo sentirte cómodo con tu precio (Emprendedor.com, en español)",
+                "titulo": "Serie de correos electrónicos de entrega de cursos en línea (receta de ActiveCampaign, en español)",
                 "tipo": "artículo",
-                "porque": "Propone cambiar la pregunta de «cuánto cobro» por «qué le cuesta a la otra persona no resolver lo que le pasa», y anima a ensayar el precio hasta decirlo con tranquilidad. Encaja justo con la tarea de hoy.",
-                "url": "https://emprendedor.com/cuanto-deberias-cobrar-y-como-sentirte-comodo-con-tu-precio/"
+                "porque": "Propone que el correo de bienvenida incluya una descripción general del curso y explique qué esperar, por ejemplo con qué frecuencia vas a escribir. Te sirve como guion sencillo para tu borrador.",
+                "url": "https://www.activecampaign.com/recipes/serie-de-correos-electrnicos-de-entrega-de-cursos-en-lnea-receta-de-automatizacin"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 15 minutos, con papel y boli: haz una lista con todo lo que entraría en el programa de dos meses (la masterclass, las sesiones en directo, los regalos y los extras). Después mírala con los ojos de una mujer saturada y marca lo que de verdad le ayudaría y lo que quizá le sobraría. Decidirlo será otro día.",
-            "tags": ["Idea", "Lo que incluye, sin agobiar"],
-            "aprendizaje": "En las ofertas de cursos se suelen añadir regalos o bonus para animar a decidirse. Suelen funcionar mejor pocos y muy relacionados con lo principal que una lista larga: para alguien que ya va con mil tareas, demasiado material puede sonar a más deberes en lugar de a alivio.",
+            "idea": "Tarea de 15 minutos, solo de jugar con palabras: apunta entre cinco y diez posibles nombres para el programa de dos meses, sin juzgarlos. Pueden salir de tus herramientas (el botón mágico, el hilo dorado, la revolución suave) o de la idea de volver a ti. Hoy no hay que elegir ninguno.",
+            "tags": ["Idea", "Nombres para el programa"],
+            "aprendizaje": "Suele funcionar mejor un nombre claro que uno demasiado ingenioso: que la mujer a la que va dirigido entienda en un segundo para qué es y qué se lleva. Un truco habitual es combinar un nombre corto con una frase que explique la promesa, y después preguntar a dos o tres personas de tu público cuál les dice más.",
             "recurso": {
-                "titulo": "Promoción: aprende a sacar partido a los descuentos y ofertas (blog de Hotmart, en español)",
+                "titulo": "How to name your online course (blog de Teachable, en inglés)",
                 "tipo": "artículo",
-                "porque": "Habla de las promociones de tiempo limitado, como descuentos o regalos exclusivos durante un periodo corto. Te puede ayudar a pensar cómo encajar el regalo para las primeras inscritas sin complicarte.",
-                "url": "https://hotmart.com/es/blog/promociones"
+                "porque": "Está en inglés, te lo aviso. Explica un proceso en tres pasos para ponerle nombre a un curso online; si te apetece, puedes leerlo con el traductor del navegador cuando vayas a elegir entre tus ideas.",
+                "url": "https://teachable.com/blog/course-name"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo sobre esa vocecita que nunca descansa: «debería haber hecho más», «debería estar mejor», «debería llegar a todo». Invitar a pillar un «debería» al vuelo y cambiarlo por algo más amable.",
-            "tags": ["Contenido", "Los deberías"],
-            "guion": "GANCHO: \"¿Cuántas veces has dicho hoy «debería»? Si has perdido la cuenta, quédate.\"\n\nCUERPO: Debería ir al gimnasio, debería contestar ese mensaje, debería tener la casa recogida, debería estar más tranquila... Cada «debería» es una piedrecita más en ese saco invisible que llevas a la espalda. Y casi nunca nos paramos a mirar si son nuestros o si los hemos ido recogiendo por el camino. Te propongo un juego para hoy: cuando te pilles diciendo «debería», para un segundo, suelta el aire despacio y cámbialo por «hoy puedo» o «me gustaría». Por ejemplo: «hoy puedo contestar ese mensaje mañana». No es dejar de cuidar las cosas, amiga mía, es dejar de castigarte por ellas.\n\nCIERRE: Frase para guardar: menos «debería» y más «hoy puedo». ¿Cuál es el «debería» que más se te repite? Cuéntamelo, que seguro que no eres la única.",
+            "idea": "Un vídeo sobre el primer gesto del día: abrir los ojos y, antes de nada, coger el móvil. Proponer regalarse un minuto de respiración antes de dejar que el mundo entre a tropel por la pantalla.",
+            "tags": ["Contenido", "Un minuto antes del móvil"],
+            "guion": "GANCHO: \"¿Qué es lo primero que tocas cada mañana? Si la respuesta es el móvil, esto es para ti.\"\n\nCUERPO: Abres un ojo y ya estás leyendo mensajes, el grupo del cole, las noticias, el correo del trabajo. Y sin haber puesto un pie en el suelo, tu cuerpo ya está en modo botón rojo, como si llegaras tarde a algo. Te propongo un pequeño cambio: antes de coger el móvil, quédate un minuto en la cama. Una mano en la tripa, coge aire despacio y suéltalo todavía más despacio, tres o cuatro veces. Nota el peso de tu cuerpo en el colchón. Y después, ya sí, que entre el mundo. No es levantarte una hora antes, amiga mía: es empezar el día por ti y no por los demás.\n\nCIERRE: Frase para guardar: primero tu aire, después la pantalla. ¿Te atreves a probarlo mañana? Cuéntame qué tal.",
             "referente": {
-                "nombre": "Júlia Martí",
-                "porque": "Psicóloga sanitaria y psicoterapeuta, autora del libro «Mujeres que se exigen demasiado», sobre la autoexigencia y el perfeccionismo. Te puede inspirar por cómo habla de desmontar el mito de la mujer perfecta, muy en la línea de Respira Mujer."
+                "nombre": "Miriam Al Adib",
+                "porque": "Ginecóloga y divulgadora española, autora de libros como «Tu cuerpo, tu territorio» o «Hablemos de nosotras». Te puede inspirar por cómo habla a las mujeres de reconciliarse con su cuerpo y tratarlo con más amabilidad, muy en la línea de volver a ti."
             },
-            "mensajeWhatsapp": "Un pequeño juego para hoy: cada vez que te pilles diciendo «debería», cámbialo por «hoy puedo». A ver qué se afloja por dentro 🌿"
+            "mensajeWhatsapp": "Una propuesta para mañana: antes de mirar el móvil, quédate un minuto en la cama respirando despacio. Primero tu aire, después la pantalla 🌿"
         }
     }
 }

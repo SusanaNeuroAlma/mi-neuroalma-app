@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Una curiosidad sobre ti, para un sábado tranquilo: a tu cerebro le cuesta más «no saber» que una mala noticia. Cuando algo está en el aire, como cuánto tardará tu cuerpo en sentirse mejor, el sistema de alarma se queda medio encendido, por si acaso. No es que lo estés haciendo mal: es tu cerebro intentando protegerte.",
-            "tags": ["Bienestar", "Vivir con el «no sé»"],
-            "aprendizaje": "Ayuda mucho separar lo que no depende de ti (cuándo llegará la mejoría) de lo pequeño que sí puedes elegir hoy: descansar, una conversación agradable, un rato de sol. Si te apetece, escribe en un papel dos columnas, «esto no lo sé» y «esto sí lo puedo cuidar hoy», sin prisa y sin buscar soluciones.",
+            "idea": "Un tema de tu oficio, para un domingo tranquilo: el humor en clase. Una risa compartida, sin burlarse de nadie, suele aflojar al grupo más que muchas indicaciones, porque le dice a cada persona «aquí puedes equivocarte y no pasa nada». Tú ya tienes ese punto cercano y un pelín canallita: es una herramienta pedagógica, no solo tu forma de ser.",
+            "tags": ["Oficio", "Una risa que afloja"],
+            "aprendizaje": "El humor que ayuda en un grupo es el que ríe con las personas y de las situaciones (de ti misma, de la postura imposible, del día de lluvia), nunca de alguien en concreto. Si te apetece, recuerda hoy un momento de risa en alguna de tus clases y apunta qué pasó después en el grupo.",
             "frase": {
-                "texto": "El mayor obstáculo para vivir es la espera, que depende del mañana y pierde el hoy.",
-                "autor": "Séneca, «Sobre la brevedad de la vida» (9, 1), traducción libre"
+                "texto": "El más perdido de todos los días es aquel en que no se ha reído.",
+                "autor": "Nicolas de Chamfort, «Máximas y pensamientos», traducción libre"
             },
             "noticia": {
-                "titulo": "¿Por qué la incertidumbre te pone en alerta? La ciencia revela lo que sucede en tu mente y tu cuerpo (Excélsior, en español)",
-                "resumen": "Explica que el cerebro tiende a interpretar la incertidumbre como una posible amenaza y activa sus circuitos de alerta, y menciona un estudio publicado en la revista Nature Communications que encontró una especie de «huella» en el cerebro ligada a esa espera ansiosa.",
-                "url": "https://www.excelsior.com.mx/salud/por-que-cerebro-interpreta-incertidumbre-como-amenaza"
+                "titulo": "Dónde nace realmente la risa en tu cerebro: el hallazgo que separa lo ancestral de lo humano (Qué!, en español)",
+                "resumen": "Recoge un trabajo publicado en la revista Trends in Neurosciences por Fausto Caruana y Sophie Scott que propone que la risa espontánea y la risa voluntaria dependen de redes cerebrales diferentes.",
+                "url": "https://www.que.es/2026/07/01/risa-nucleo-accumbens-cerebro/"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Un tema de oficio que da para conversar: ¿pedimos a todo el grupo que cierre los ojos? Para algunas personas cerrar los ojos en un grupo no es relajante, sino incómodo. Puedes compartir cómo ofrecerlo como invitación, con alternativas, para que nadie se sienta obligado.",
-            "tags": ["Contenido", "Ojos cerrados, solo si apetece"],
-            "guion": "GANCHO: \"«Cierra los ojos.» Tres palabras que a algunas de tus alumnas les ponen más nerviosas que tranquilas.\"\n\nCUERPO: Para mucha gente cerrar los ojos es descansar. Pero para otras, en una sala con personas que no conocen, es sentirse vulnerables, y su cuerpo se queda en guardia justo cuando queremos que se suelte. Por eso me gusta ofrecerlo como una invitación: «puedes cerrar los ojos o, si lo prefieres, dejar la mirada suave en un punto del suelo». Con esa pequeña frase, cada persona elige lo que le hace sentir segura, y nadie tiene que fingir que está relajada.\n\nCIERRE: ¿Tú cómo lo dices en tus clases? Te leo, que en los pequeños detalles está la diferencia.",
+            "idea": "Un tema de oficio para compartir: ofrecer variantes a todo el grupo, no solo a quien «no puede». Cuando presentas dos o tres opciones para todas, nadie se siente señalada y cada persona elige lo que su cuerpo necesita ese día.",
+            "tags": ["Contenido", "Una opción para cada cuerpo"],
+            "guion": "GANCHO: \"«Tú, que no puedes, haz esta otra.» Una frase bienintencionada que puede dejar a alguien sintiéndose la rara de la clase.\"\n\nCUERPO: Cuando ofrecemos una variante solo a una persona, sin querer la ponemos en el foco. Por eso me gusta presentar las opciones a todo el grupo a la vez: «tenéis esta versión más suave, esta intermedia y esta otra si os apetece un poco más de reto; elegid la que os siente bien hoy». Así, quien necesita la opción tranquila no tiene que dar explicaciones, y quien suele ir a tope aprende que escuchar su cuerpo también es practicar. Y, de paso, el mensaje de fondo es precioso: aquí no hay una forma correcta de estar, hay la tuya.\n\nCIERRE: ¿Cómo ofreces tú las variantes en tus clases? Cuéntamelo, que de estos pequeños gestos aprendemos todas.",
             "referente": {
-                "nombre": "Javier García Campayo",
-                "porque": "Psiquiatra español e investigador en mindfulness, coautor de «Educación Mindfulness: el cultivo de la consciencia y la atención para profesores y alumnos» (Alianza). Te puede inspirar por su forma de unir práctica de atención, ciencia y enseñanza a grupos."
+                "nombre": "Eduardo Jáuregui",
+                "porque": "Psicólogo, cofundador de la consultora Humor Positivo y autor de libros como «El sentido del humor: manual de instrucciones» o «Alta diversión» (con Jesús Damián Fernández). Te puede inspirar para mantener un tono cercano y con humor en tu contenido sobre enseñar a grupos."
             },
-            "mensajeWhatsapp": "¡Hola! Una pregunta de oficio para el fin de semana: cuando guiáis una relajación, ¿pedís cerrar los ojos o dais la opción de dejar la mirada suave en el suelo? Me encantará leer cómo lo hacéis 🌱"
+            "mensajeWhatsapp": "¡Feliz domingo! Una pregunta de oficio: cuando ofrecéis variantes en clase, ¿se las proponéis a todo el grupo o solo a quien lo necesita? Me encantará saber cómo lo hacéis 🌱"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de escribir: un primer borrador del mensaje de bienvenida que recibirá quien se apunte a Neuroalma. Tres o cuatro frases: que te alegras de tenerla, qué va a pasar ahora y cuándo será la primera sesión (puedes dejar la fecha en blanco). Guárdalo; ya lo pulirás.",
-            "tags": ["Idea", "Tu mensaje de bienvenida"],
-            "aprendizaje": "El momento justo después de apuntarse es delicado: la persona acaba de pagar y necesita sentir que ha hecho bien. Un mensaje de bienvenida cálido, que diga con claridad qué viene después y con qué frecuencia vas a escribir, quita dudas y crea confianza desde el primer día.",
+            "idea": "Tarea de 10 minutos, solo de escribir: tres frases sobre para quién NO es Neuroalma. Por ejemplo, alguien que busca solo una colección de ejercicios para copiar, o quien no puede comprometerse con las sesiones en directo. Sin juzgar a nadie: es para que quien sí encaja se reconozca mejor.",
+            "tags": ["Idea", "Para quién no es"],
+            "aprendizaje": "Decir con claridad para quién no es tu formación no te resta alumnas: te ahorra malentendidos, decepciones y devoluciones, y ayuda a que la persona adecuada piense «esto es para mí». En una academia pequeña, un grupo que encaja bien vale más que un grupo grande.",
             "recurso": {
-                "titulo": "Serie de correos electrónicos de entrega de cursos en línea (receta de ActiveCampaign, en español)",
+                "titulo": "Cómo definir un cliente ideal: concepto, características y ejemplos (blog de Semrush, en español)",
                 "tipo": "artículo",
-                "porque": "Propone que el correo de bienvenida incluya una descripción general del curso y explique qué esperar, por ejemplo con qué frecuencia vas a escribir. Te sirve como guion sencillo para tu borrador.",
-                "url": "https://www.activecampaign.com/recipes/serie-de-correos-electrnicos-de-entrega-de-cursos-en-lnea-receta-de-automatizacin"
+                "porque": "Plantea una pregunta que te sirve para esta tarea: si estás intentando vender a las personas equivocadas. Te ayuda a dibujar a tu alumna ideal y, por contraste, a quién no.",
+                "url": "https://es.semrush.com/blog/como-definir-cliente-ideal-vender-mas/"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 15 minutos, solo de jugar con palabras: apunta entre cinco y diez posibles nombres para el programa de dos meses, sin juzgarlos. Pueden salir de tus herramientas (el botón mágico, el hilo dorado, la revolución suave) o de la idea de volver a ti. Hoy no hay que elegir ninguno.",
-            "tags": ["Idea", "Nombres para el programa"],
-            "aprendizaje": "Suele funcionar mejor un nombre claro que uno demasiado ingenioso: que la mujer a la que va dirigido entienda en un segundo para qué es y qué se lleva. Un truco habitual es combinar un nombre corto con una frase que explique la promesa, y después preguntar a dos o tres personas de tu público cuál les dice más.",
+            "idea": "Tarea de 15 minutos, solo de escribir: un borrador del mensaje para pedir su opinión a las mujeres que ya compraron la masterclass. Corto y cariñoso, con dos o tres preguntas abiertas, por ejemplo qué herramienta usan más o qué ha cambiado en su día a día. Hoy no hace falta enviarlo.",
+            "tags": ["Idea", "Pedir su opinión"],
+            "aprendizaje": "Las preguntas abiertas dan respuestas más ricas que un «¿te ha gustado?»: invitan a contar una pequeña historia. Ayuda también ofrecer varias formas de responder (un audio, un texto, un vídeo) y dejar claro que pueden decir si prefieren que su opinión no se publique o que salga solo con su nombre de pila.",
             "recurso": {
-                "titulo": "How to name your online course (blog de Teachable, en inglés)",
+                "titulo": "Cómo solicitar testimonios de clientes que te ayuden a crecer (blog de ClickUp, en español)",
                 "tipo": "artículo",
-                "porque": "Está en inglés, te lo aviso. Explica un proceso en tres pasos para ponerle nombre a un curso online; si te apetece, puedes leerlo con el traductor del navegador cuando vayas a elegir entre tus ideas.",
-                "url": "https://teachable.com/blog/course-name"
+                "porque": "Recomienda ofrecer opciones para responder por escrito o en vídeo y dar orientación y ejemplos. Te puede servir para afinar tu borrador.",
+                "url": "https://clickup.com/es-ES/blog/162913/como-solicitar-testimonios-de-clientes/"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo sobre el primer gesto del día: abrir los ojos y, antes de nada, coger el móvil. Proponer regalarse un minuto de respiración antes de dejar que el mundo entre a tropel por la pantalla.",
-            "tags": ["Contenido", "Un minuto antes del móvil"],
-            "guion": "GANCHO: \"¿Qué es lo primero que tocas cada mañana? Si la respuesta es el móvil, esto es para ti.\"\n\nCUERPO: Abres un ojo y ya estás leyendo mensajes, el grupo del cole, las noticias, el correo del trabajo. Y sin haber puesto un pie en el suelo, tu cuerpo ya está en modo botón rojo, como si llegaras tarde a algo. Te propongo un pequeño cambio: antes de coger el móvil, quédate un minuto en la cama. Una mano en la tripa, coge aire despacio y suéltalo todavía más despacio, tres o cuatro veces. Nota el peso de tu cuerpo en el colchón. Y después, ya sí, que entre el mundo. No es levantarte una hora antes, amiga mía: es empezar el día por ti y no por los demás.\n\nCIERRE: Frase para guardar: primero tu aire, después la pantalla. ¿Te atreves a probarlo mañana? Cuéntame qué tal.",
+            "idea": "Un vídeo para estas semanas de diciembre: la lista invisible de las fiestas (regalos, comidas, quién va a casa de quién) que muchas mujeres llevan en la cabeza. Proponer soltar un momento ese saco invisible con una respiración lenta y elegir una sola cosa de la lista que se pueda delegar o dejar más sencilla.",
+            "tags": ["Contenido", "La lista invisible de las fiestas"],
+            "guion": "GANCHO: \"Aún no es Navidad y tú ya tienes en la cabeza el menú, los regalos, los horarios y quién no se habla con quién.\"\n\nCUERPO: Amiga mía, esa lista no aparece en ningún papel, pero pesa. Es el saco invisible de las fiestas, y lo cargas mientras haces todo lo demás. Te propongo algo sencillo: para un momento, coge aire despacio y suéltalo todavía más despacio, dos o tres veces. Y ahora mira tu lista y elige solo una cosa: una que puedas pedir a otra persona, o hacer más fácil. Un postre comprado en vez de casero, un regalo en común, un «este año lo organizas tú». No necesitas unas fiestas perfectas, necesitas llegar a ellas con aire.\n\nCIERRE: Frase para guardar: no hace falta cargar con todo para que la fiesta salga bien. ¿Qué vas a soltar tú de tu lista? Te leo.",
             "referente": {
-                "nombre": "Miriam Al Adib",
-                "porque": "Ginecóloga y divulgadora española, autora de libros como «Tu cuerpo, tu territorio» o «Hablemos de nosotras». Te puede inspirar por cómo habla a las mujeres de reconciliarse con su cuerpo y tratarlo con más amabilidad, muy en la línea de volver a ti."
+                "nombre": "Olga Castanyer",
+                "porque": "Psicóloga clínica española, autora de «La asertividad: expresión de una sana autoestima» y «Quiero aprender a quererme con asertividad» (Desclée de Brouwer). Te puede inspirar para hablar de poner límites y pedir ayuda sin culpa, algo que tu público necesita mucho en diciembre."
             },
-            "mensajeWhatsapp": "Una propuesta para mañana: antes de mirar el móvil, quédate un minuto en la cama respirando despacio. Primero tu aire, después la pantalla 🌿"
+            "mensajeWhatsapp": "Si tu cabeza ya va llena de listas de Navidad, para un momento: respira despacio y elige una sola cosa que puedas delegar o simplificar. Las fiestas también son para ti 🌿"
         }
     }
 }

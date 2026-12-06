@@ -6062,6 +6062,71 @@
                 "mensajeWhatsapp": "Un pequeño juego para hoy: cada vez que te pilles diciendo «debería», cámbialo por «hoy puedo». A ver qué se afloja por dentro 🌿"
             }
         }
+    },
+{
+    "date": "2026-12-05",
+    "zones": {
+        "desarrollo": {
+            "title": "Desarrollo personal",
+            "idea": "Una curiosidad sobre ti, para un sábado tranquilo: a tu cerebro le cuesta más «no saber» que una mala noticia. Cuando algo está en el aire, como cuánto tardará tu cuerpo en sentirse mejor, el sistema de alarma se queda medio encendido, por si acaso. No es que lo estés haciendo mal: es tu cerebro intentando protegerte.",
+            "tags": ["Bienestar", "Vivir con el «no sé»"],
+            "aprendizaje": "Ayuda mucho separar lo que no depende de ti (cuándo llegará la mejoría) de lo pequeño que sí puedes elegir hoy: descansar, una conversación agradable, un rato de sol. Si te apetece, escribe en un papel dos columnas, «esto no lo sé» y «esto sí lo puedo cuidar hoy», sin prisa y sin buscar soluciones.",
+            "frase": {
+                "texto": "El mayor obstáculo para vivir es la espera, que depende del mañana y pierde el hoy.",
+                "autor": "Séneca, «Sobre la brevedad de la vida» (9, 1), traducción libre"
+            },
+            "noticia": {
+                "titulo": "¿Por qué la incertidumbre te pone en alerta? La ciencia revela lo que sucede en tu mente y tu cuerpo (Excélsior, en español)",
+                "resumen": "Explica que el cerebro tiende a interpretar la incertidumbre como una posible amenaza y activa sus circuitos de alerta, y menciona un estudio publicado en la revista Nature Communications que encontró una especie de «huella» en el cerebro ligada a esa espera ansiosa.",
+                "url": "https://www.excelsior.com.mx/salud/por-que-cerebro-interpreta-incertidumbre-como-amenaza"
+            }
+        },
+        "marca": {
+            "title": "Marca personal",
+            "idea": "Un tema de oficio que da para conversar: ¿pedimos a todo el grupo que cierre los ojos? Para algunas personas cerrar los ojos en un grupo no es relajante, sino incómodo. Puedes compartir cómo ofrecerlo como invitación, con alternativas, para que nadie se sienta obligado.",
+            "tags": ["Contenido", "Ojos cerrados, solo si apetece"],
+            "guion": "GANCHO: \"«Cierra los ojos.» Tres palabras que a algunas de tus alumnas les ponen más nerviosas que tranquilas.\"\n\nCUERPO: Para mucha gente cerrar los ojos es descansar. Pero para otras, en una sala con personas que no conocen, es sentirse vulnerables, y su cuerpo se queda en guardia justo cuando queremos que se suelte. Por eso me gusta ofrecerlo como una invitación: «puedes cerrar los ojos o, si lo prefieres, dejar la mirada suave en un punto del suelo». Con esa pequeña frase, cada persona elige lo que le hace sentir segura, y nadie tiene que fingir que está relajada.\n\nCIERRE: ¿Tú cómo lo dices en tus clases? Te leo, que en los pequeños detalles está la diferencia.",
+            "referente": {
+                "nombre": "Javier García Campayo",
+                "porque": "Psiquiatra español e investigador en mindfulness, coautor de «Educación Mindfulness: el cultivo de la consciencia y la atención para profesores y alumnos» (Alianza). Te puede inspirar por su forma de unir práctica de atención, ciencia y enseñanza a grupos."
+            },
+            "mensajeWhatsapp": "¡Hola! Una pregunta de oficio para el fin de semana: cuando guiáis una relajación, ¿pedís cerrar los ojos o dais la opción de dejar la mirada suave en el suelo? Me encantará leer cómo lo hacéis 🌱"
+        },
+        "neuroalma": {
+            "title": "Neuroalma",
+            "idea": "Tarea de 10 minutos, solo de escribir: un primer borrador del mensaje de bienvenida que recibirá quien se apunte a Neuroalma. Tres o cuatro frases: que te alegras de tenerla, qué va a pasar ahora y cuándo será la primera sesión (puedes dejar la fecha en blanco). Guárdalo; ya lo pulirás.",
+            "tags": ["Idea", "Tu mensaje de bienvenida"],
+            "aprendizaje": "El momento justo después de apuntarse es delicado: la persona acaba de pagar y necesita sentir que ha hecho bien. Un mensaje de bienvenida cálido, que diga con claridad qué viene después y con qué frecuencia vas a escribir, quita dudas y crea confianza desde el primer día.",
+            "recurso": {
+                "titulo": "Serie de correos electrónicos de entrega de cursos en línea (receta de ActiveCampaign, en español)",
+                "tipo": "artículo",
+                "porque": "Propone que el correo de bienvenida incluya una descripción general del curso y explique qué esperar, por ejemplo con qué frecuencia vas a escribir. Te sirve como guion sencillo para tu borrador.",
+                "url": "https://www.activecampaign.com/recipes/serie-de-correos-electrnicos-de-entrega-de-cursos-en-lnea-receta-de-automatizacin"
+            }
+        },
+        "respira": {
+            "title": "Respira Mujer",
+            "idea": "Tarea de 15 minutos, solo de jugar con palabras: apunta entre cinco y diez posibles nombres para el programa de dos meses, sin juzgarlos. Pueden salir de tus herramientas (el botón mágico, el hilo dorado, la revolución suave) o de la idea de volver a ti. Hoy no hay que elegir ninguno.",
+            "tags": ["Idea", "Nombres para el programa"],
+            "aprendizaje": "Suele funcionar mejor un nombre claro que uno demasiado ingenioso: que la mujer a la que va dirigido entienda en un segundo para qué es y qué se lleva. Un truco habitual es combinar un nombre corto con una frase que explique la promesa, y después preguntar a dos o tres personas de tu público cuál les dice más.",
+            "recurso": {
+                "titulo": "How to name your online course (blog de Teachable, en inglés)",
+                "tipo": "artículo",
+                "porque": "Está en inglés, te lo aviso. Explica un proceso en tres pasos para ponerle nombre a un curso online; si te apetece, puedes leerlo con el traductor del navegador cuando vayas a elegir entre tus ideas.",
+                "url": "https://teachable.com/blog/course-name"
+            }
+        },
+        "respiramarca": {
+            "title": "Marca personal Respira Mujer",
+            "idea": "Un vídeo sobre el primer gesto del día: abrir los ojos y, antes de nada, coger el móvil. Proponer regalarse un minuto de respiración antes de dejar que el mundo entre a tropel por la pantalla.",
+            "tags": ["Contenido", "Un minuto antes del móvil"],
+            "guion": "GANCHO: \"¿Qué es lo primero que tocas cada mañana? Si la respuesta es el móvil, esto es para ti.\"\n\nCUERPO: Abres un ojo y ya estás leyendo mensajes, el grupo del cole, las noticias, el correo del trabajo. Y sin haber puesto un pie en el suelo, tu cuerpo ya está en modo botón rojo, como si llegaras tarde a algo. Te propongo un pequeño cambio: antes de coger el móvil, quédate un minuto en la cama. Una mano en la tripa, coge aire despacio y suéltalo todavía más despacio, tres o cuatro veces. Nota el peso de tu cuerpo en el colchón. Y después, ya sí, que entre el mundo. No es levantarte una hora antes, amiga mía: es empezar el día por ti y no por los demás.\n\nCIERRE: Frase para guardar: primero tu aire, después la pantalla. ¿Te atreves a probarlo mañana? Cuéntame qué tal.",
+            "referente": {
+                "nombre": "Miriam Al Adib",
+                "porque": "Ginecóloga y divulgadora española, autora de libros como «Tu cuerpo, tu territorio» o «Hablemos de nosotras». Te puede inspirar por cómo habla a las mujeres de reconciliarse con su cuerpo y tratarlo con más amabilidad, muy en la línea de volver a ti."
+            },
+            "mensajeWhatsapp": "Una propuesta para mañana: antes de mirar el móvil, quédate un minuto en la cama respirando despacio. Primero tu aire, después la pantalla 🌿"
+        }
     }
-
+}
 ]

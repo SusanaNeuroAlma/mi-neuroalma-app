@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Un tema de tu oficio, para un domingo tranquilo: el humor en clase. Una risa compartida, sin burlarse de nadie, suele aflojar al grupo más que muchas indicaciones, porque le dice a cada persona «aquí puedes equivocarte y no pasa nada». Tú ya tienes ese punto cercano y un pelín canallita: es una herramienta pedagógica, no solo tu forma de ser.",
-            "tags": ["Oficio", "Una risa que afloja"],
-            "aprendizaje": "El humor que ayuda en un grupo es el que ríe con las personas y de las situaciones (de ti misma, de la postura imposible, del día de lluvia), nunca de alguien en concreto. Si te apetece, recuerda hoy un momento de risa en alguna de tus clases y apunta qué pasó después en el grupo.",
+            "idea": "Una curiosidad para ti, para empezar la semana despacio: el asombro. Quedarte un momento mirando algo que te parece grande o bonito (el cielo de invierno, una nube rara, la luz en una ventana) le da a tu cabeza un descanso de su propia charla. No hace falta salir a buscarlo lejos: a veces basta con mirar por la ventana con calma.",
+            "tags": ["Bienestar", "Un ratito de asombro"],
+            "aprendizaje": "Los investigadores Keltner y Haidt describen el asombro como lo que sentimos ante algo que nos parece inmenso y que no termina de caber en lo que ya sabemos. Si te apetece, apunta hoy una sola cosa pequeña que te haya hecho decir «mira qué bonito», sin más.",
             "frase": {
-                "texto": "El más perdido de todos los días es aquel en que no se ha reído.",
-                "autor": "Nicolas de Chamfort, «Máximas y pensamientos», traducción libre"
+                "texto": "Los hombres comienzan y comenzaron siempre a filosofar movidos por la admiración.",
+                "autor": "Aristóteles, «Metafísica» (libro I, 982b), traducción libre"
             },
             "noticia": {
-                "titulo": "Dónde nace realmente la risa en tu cerebro: el hallazgo que separa lo ancestral de lo humano (Qué!, en español)",
-                "resumen": "Recoge un trabajo publicado en la revista Trends in Neurosciences por Fausto Caruana y Sophie Scott que propone que la risa espontánea y la risa voluntaria dependen de redes cerebrales diferentes.",
-                "url": "https://www.que.es/2026/07/01/risa-nucleo-accumbens-cerebro/"
+                "titulo": "La sensación de asombro: cómo puede inspirarnos y hacernos mejores personas (elDiario.es, en español)",
+                "resumen": "Repasa el trabajo de los psicólogos Keltner y Haidt, que definen el asombro como la percepción de algo inmenso que nos obliga a ajustar nuestra forma de ver las cosas, y explica que sus efectos suelen ir desvaneciéndose en unos días.",
+                "url": "https://www.eldiario.es/1_8a9e91"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Un tema de oficio para compartir: ofrecer variantes a todo el grupo, no solo a quien «no puede». Cuando presentas dos o tres opciones para todas, nadie se siente señalada y cada persona elige lo que su cuerpo necesita ese día.",
-            "tags": ["Contenido", "Una opción para cada cuerpo"],
-            "guion": "GANCHO: \"«Tú, que no puedes, haz esta otra.» Una frase bienintencionada que puede dejar a alguien sintiéndose la rara de la clase.\"\n\nCUERPO: Cuando ofrecemos una variante solo a una persona, sin querer la ponemos en el foco. Por eso me gusta presentar las opciones a todo el grupo a la vez: «tenéis esta versión más suave, esta intermedia y esta otra si os apetece un poco más de reto; elegid la que os siente bien hoy». Así, quien necesita la opción tranquila no tiene que dar explicaciones, y quien suele ir a tope aprende que escuchar su cuerpo también es practicar. Y, de paso, el mensaje de fondo es precioso: aquí no hay una forma correcta de estar, hay la tuya.\n\nCIERRE: ¿Cómo ofreces tú las variantes en tus clases? Cuéntamelo, que de estos pequeños gestos aprendemos todas.",
+            "idea": "Un tema de oficio para compartir: las imágenes en las indicaciones. Decir «deja que los hombros pesen como un abrigo mojado» o «crece como si un hilo te tirara de la coronilla» llega al cuerpo antes que una explicación técnica, porque el cerebro entiende rápido lo que puede imaginar.",
+            "tags": ["Contenido", "Indicaciones con imágenes"],
+            "guion": "GANCHO: \"«Relaja el trapecio.» Y medio grupo se queda pensando dónde está el trapecio.\"\n\nCUERPO: Una de las cosas que más me ha enseñado dar clase es que una buena imagen vale más que una indicación perfecta. Si digo «suelta los hombros como si dejaras caer un abrigo mojado», casi todo el mundo lo hace sin pensarlo. El cuerpo entiende rápido lo que la cabeza puede imaginar. Eso sí, no todas las imágenes sirven para todas las personas: por eso me gusta ofrecer una, mirar qué pasa en el grupo y, si no funciona, probar otra distinta. Con el tiempo te vas haciendo tu propia colección de imágenes que funcionan.\n\nCIERRE: ¿Cuál es tu imagen favorita para guiar una postura o una respiración? Compártela, que así engordamos la colección entre todas.",
             "referente": {
-                "nombre": "Eduardo Jáuregui",
-                "porque": "Psicólogo, cofundador de la consultora Humor Positivo y autor de libros como «El sentido del humor: manual de instrucciones» o «Alta diversión» (con Jesús Damián Fernández). Te puede inspirar para mantener un tono cercano y con humor en tu contenido sobre enseñar a grupos."
+                "nombre": "Mar Romera",
+                "porque": "Maestra y pedagoga española, especialista en inteligencia emocional y autora de libros como «Educar sin recetas» o «La escuela que quiero». Te puede inspirar para hablar de enseñar con emoción y con cercanía, más allá de la técnica."
             },
-            "mensajeWhatsapp": "¡Feliz domingo! Una pregunta de oficio: cuando ofrecéis variantes en clase, ¿se las proponéis a todo el grupo o solo a quien lo necesita? Me encantará saber cómo lo hacéis 🌱"
+            "mensajeWhatsapp": "¡Feliz lunes! Os dejo una pregunta para la semana: ¿qué imagen usáis en clase para ayudar a soltar los hombros? Yo tengo debilidad por la del abrigo mojado. Me encantará leer las vuestras 🌱"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de escribir: tres frases sobre para quién NO es Neuroalma. Por ejemplo, alguien que busca solo una colección de ejercicios para copiar, o quien no puede comprometerse con las sesiones en directo. Sin juzgar a nadie: es para que quien sí encaja se reconozca mejor.",
-            "tags": ["Idea", "Para quién no es"],
-            "aprendizaje": "Decir con claridad para quién no es tu formación no te resta alumnas: te ahorra malentendidos, decepciones y devoluciones, y ayuda a que la persona adecuada piense «esto es para mí». En una academia pequeña, un grupo que encaja bien vale más que un grupo grande.",
+            "idea": "Tarea de 10 minutos, solo de escribir: apunta las tres preguntas que crees que más te harían las profesionales interesadas en Neuroalma (por ejemplo, si hace falta saber de neurociencia, qué pasa si se pierden una sesión en directo o cuánto tiempo a la semana necesitan). Solo las preguntas; las respuestas pueden esperar a otro día.",
+            "tags": ["Idea", "Tus preguntas frecuentes"],
+            "aprendizaje": "Una pequeña lista de preguntas frecuentes resuelve dudas antes de que se conviertan en un «ya lo pensaré», y te ahorra repetir las mismas explicaciones una y otra vez. Las mejores preguntas salen de tus conversaciones reales: si alguien te pregunta algo dos veces, apúntalo.",
             "recurso": {
-                "titulo": "Cómo definir un cliente ideal: concepto, características y ejemplos (blog de Semrush, en español)",
+                "titulo": "Los beneficios de una página de preguntas frecuentes y cómo crearla correctamente (blog de Shopify, en español)",
                 "tipo": "artículo",
-                "porque": "Plantea una pregunta que te sirve para esta tarea: si estás intentando vender a las personas equivocadas. Te ayuda a dibujar a tu alumna ideal y, por contraste, a quién no.",
-                "url": "https://es.semrush.com/blog/como-definir-cliente-ideal-vender-mas/"
+                "porque": "Recomienda empezar por identificar las dudas más comunes de tus clientas, justo lo que te propone la tarea de hoy.",
+                "url": "https://www.shopify.com/es/blog/los-beneficios-de-una-pagina-de-preguntas-frecuentes-y-como-crearla-correctamente"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 15 minutos, solo de escribir: un borrador del mensaje para pedir su opinión a las mujeres que ya compraron la masterclass. Corto y cariñoso, con dos o tres preguntas abiertas, por ejemplo qué herramienta usan más o qué ha cambiado en su día a día. Hoy no hace falta enviarlo.",
-            "tags": ["Idea", "Pedir su opinión"],
-            "aprendizaje": "Las preguntas abiertas dan respuestas más ricas que un «¿te ha gustado?»: invitan a contar una pequeña historia. Ayuda también ofrecer varias formas de responder (un audio, un texto, un vídeo) y dejar claro que pueden decir si prefieren que su opinión no se publique o que salga solo con su nombre de pila.",
+            "idea": "Tarea de 15 minutos, solo de pensar y escribir: un esquema muy sencillo de cómo te gustaría que fuera una sesión en directo de una hora del acompañamiento. Por ejemplo: llegada y respiración juntas, una herramienta de la semana, un rato para compartir y un cierre. Es solo un primer boceto, sin fechas ni prisas.",
+            "tags": ["Idea", "La forma de una sesión"],
+            "aprendizaje": "Tener una estructura parecida cada semana da seguridad al grupo: saben qué va a pasar y pueden relajarse. Conviene dejar un buen rato para que ellas hablen y un cierre claro, en el que recuerdes qué practicar hasta la próxima sesión.",
             "recurso": {
-                "titulo": "Cómo solicitar testimonios de clientes que te ayuden a crecer (blog de ClickUp, en español)",
+                "titulo": "Impartirás una sesión a distancia: aquí te ayudamos con su planeación (Videolab del Tecnológico de Monterrey, en español)",
                 "tipo": "artículo",
-                "porque": "Recomienda ofrecer opciones para responder por escrito o en vídeo y dar orientación y ejemplos. Te puede servir para afinar tu borrador.",
-                "url": "https://clickup.com/es-ES/blog/162913/como-solicitar-testimonios-de-clientes/"
+                "porque": "Propone dividir la sesión en inicio, desarrollo y cierre, con instrucciones claras para cada actividad y un final que dé recursos de apoyo y anuncie la siguiente sesión.",
+                "url": "https://videolab.tec.mx/es/impartiras-una-sesion-distancia-aqui-te-ayudamos-con-su-planeacion"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo para estas semanas de diciembre: la lista invisible de las fiestas (regalos, comidas, quién va a casa de quién) que muchas mujeres llevan en la cabeza. Proponer soltar un momento ese saco invisible con una respiración lenta y elegir una sola cosa de la lista que se pueda delegar o dejar más sencilla.",
-            "tags": ["Contenido", "La lista invisible de las fiestas"],
-            "guion": "GANCHO: \"Aún no es Navidad y tú ya tienes en la cabeza el menú, los regalos, los horarios y quién no se habla con quién.\"\n\nCUERPO: Amiga mía, esa lista no aparece en ningún papel, pero pesa. Es el saco invisible de las fiestas, y lo cargas mientras haces todo lo demás. Te propongo algo sencillo: para un momento, coge aire despacio y suéltalo todavía más despacio, dos o tres veces. Y ahora mira tu lista y elige solo una cosa: una que puedas pedir a otra persona, o hacer más fácil. Un postre comprado en vez de casero, un regalo en común, un «este año lo organizas tú». No necesitas unas fiestas perfectas, necesitas llegar a ellas con aire.\n\nCIERRE: Frase para guardar: no hace falta cargar con todo para que la fiesta salga bien. ¿Qué vas a soltar tú de tu lista? Te leo.",
+            "idea": "Un vídeo para las comidas y cenas de diciembre: ese comentario familiar que te enciende el botón rojo. Proponer una respiración lenta antes de contestar, para responder desde la calma y no desde el calentón (o elegir no contestar, que también vale).",
+            "tags": ["Contenido", "Antes de contestar en la cena"],
+            "guion": "GANCHO: \"Estás en la cena familiar, alguien suelta «¿y tú para cuándo...?» y notas cómo se te enciende el botón rojo.\"\n\nCUERPO: Amiga mía, ese calor que sube por el pecho no es que seas una exagerada: es tu cuerpo poniéndose en modo alerta, como si hubiera un tigre en la mesa en vez de un cuñado. Antes de contestar, regálate una respiración: coge aire despacio y suéltalo todavía más despacio. Solo eso. Ese segundo de pausa te devuelve el botón verde y te deja elegir: contestar con calma, cambiar de tema con una sonrisa o pasar el turrón y dejarlo estar. No se trata de aguantarlo todo, se trata de responder tú, no tu alarma.\n\nCIERRE: Frase para guardar: primero respiro, luego decido. ¿Qué frase de las cenas te enciende a ti el botón rojo? Te leo, sin juicios.",
             "referente": {
-                "nombre": "Olga Castanyer",
-                "porque": "Psicóloga clínica española, autora de «La asertividad: expresión de una sana autoestima» y «Quiero aprender a quererme con asertividad» (Desclée de Brouwer). Te puede inspirar para hablar de poner límites y pedir ayuda sin culpa, algo que tu público necesita mucho en diciembre."
+                "nombre": "Patricia Ramírez (Patri Psicóloga)",
+                "porque": "Psicóloga y divulgadora española, autora de libros como «Vivir con serenidad» o «Autocuidado» (con Yolanda Cuevas). Habla de calma y de cuidarse en el día a día con un tono cercano, muy en la línea de lo que quieres transmitir."
             },
-            "mensajeWhatsapp": "Si tu cabeza ya va llena de listas de Navidad, para un momento: respira despacio y elige una sola cosa que puedas delegar o simplificar. Las fiestas también son para ti 🌿"
+            "mensajeWhatsapp": "Si en alguna comida de estas fiestas un comentario te enciende por dentro, prueba esto: una respiración lenta antes de contestar. Primero respiras, luego decides 🌿"
         }
     }
 }

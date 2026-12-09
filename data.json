@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Hoy una curiosidad de tu oficio: el sitio que elige cada alumna en la sala. Hay quien siempre va a primera fila y quien busca la esterilla del rincón del fondo, y casi nunca es casualidad: a veces es timidez, a veces es querer sentirse a salvo. Cambiar de vez en cuando desde dónde guías (o colocaros en círculo) hace que «el fondo» deje de existir sin obligar a nadie a moverse.",
-            "tags": ["Oficio", "El sitio de cada alumna"],
-            "aprendizaje": "Respetar el sitio que alguien elige es una forma de darle seguridad; lo que puedes cambiar es tu propio lugar. Si te apetece, recuerda hoy alguna clase en la que probaste otra colocación y apunta qué notaste en el grupo, sin más.",
+            "idea": "Hoy una curiosidad sobre ti: las cosas que dejamos a medias se quedan rondando por la cabeza más que las terminadas. A esto se le llama «efecto Zeigarnik», por la psicóloga que lo describió hace casi cien años. Lo bonito es que no hace falta terminarlo todo para descansar: a veces basta con sacarlo de la cabeza y dejarlo en un papel.",
+            "tags": ["Bienestar", "Lo que se queda a medias"],
+            "aprendizaje": "Apuntar lo pendiente es como decirle a tu mente «tranquila, ya está guardado». Si te apetece, esta noche escribe en un papel lo que te ronda para mañana, sin ordenarlo ni ponerle fechas, y déjalo fuera de la mesilla.",
             "frase": {
-                "texto": "Para dialogar, preguntad primero; después... escuchad.",
-                "autor": "Antonio Machado, «Juan de Mairena» (1936)"
+                "texto": "Todo hombre puede ser, si se lo propone, escultor de su propio cerebro.",
+                "autor": "Santiago Ramón y Cajal, «Reglas y consejos sobre investigación científica (Los tónicos de la voluntad)» (1898)"
             },
             "noticia": {
-                "titulo": "¡Fuera los pupitres en fila! Estas son las mejores alternativas para organizar el aula (Educación 3.0, en español)",
-                "resumen": "Pensado para colegios, pero aplicable a tus clases: explica que cómo se colocan los muebles influye en la participación y la atención, y que el círculo encaja bien cuando se mezclan explicaciones con actividades en grupo.",
-                "url": "https://www.educaciontrespuntocero.com/recursos/organizar-el-aula/"
+                "titulo": "El simple truco para quedarte dormido más rápido (El Financiero, en español)",
+                "resumen": "Recoge un estudio de la Universidad de Baylor (2018) con 57 adultos jóvenes: quienes escribieron su lista de tareas pendientes antes de acostarse se durmieron unos nueve minutos antes que quienes apuntaron lo que ya habían hecho. Es un estudio pequeño, pero una idea sencilla para probar con calma.",
+                "url": "https://www.elfinanciero.com.mx/after-office/el-simple-truco-para-quedarte-dormido-mas-rapido/"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Un tema de oficio para compartir: por qué repetir una misma secuencia varias semanas no es falta de ideas. Cuando el cuerpo ya conoce el camino, la cabeza deja de estar pendiente de «qué viene ahora» y puede empezar a sentir de verdad. La novedad tiene su sitio, pero la repetición también enseña.",
-            "tags": ["Contenido", "El valor de repetir"],
-            "guion": "GANCHO: \"«¿Otra vez esta secuencia?» Sí. Y te cuento por qué lo hago a propósito.\"\n\nCUERPO: Muchas profes sentimos que hay que inventar una clase distinta cada semana, como si repetir fuera de tener poca imaginación. Pero fíjate en algo: las primeras veces el grupo está ocupado en entender qué viene después. Cuando la secuencia ya es conocida, la cabeza se relaja y por fin aparece lo bueno: notar la respiración, el apoyo de los pies, los matices. Aprender algo bien suele pedir volver a ello varias veces, con calma y con espacio entre medias. Una opción: repetir unas semanas y luego cambiar un detallito, no la clase entera.\n\nCIERRE: ¿Tú eres más de repetir o de cambiar cada semana? Cuéntame cómo lo haces, que me encanta conocer otras maneras.",
+            "idea": "Un tema de oficio para compartir: qué hacer cuando a una alumna se le saltan las lágrimas en clase. Parar el cuerpo y respirar a veces mueve emociones guardadas, y no hay que arreglar nada. Basta con no hacer un drama, ofrecer un pañuelo sin interrumpir y dejar claro que en esa sala está permitido sentir.",
+            "tags": ["Contenido", "Cuando alguien llora en clase"],
+            "guion": "GANCHO: \"En mitad de la relajación, una alumna empieza a llorar. ¿Qué haces?\"\n\nCUERPO: La primera vez que me pasó, me entraron ganas de pararlo todo y preguntar qué le ocurría. Con los años he aprendido que casi nunca hace falta. Cuando el cuerpo por fin se para y la respiración se suaviza, a veces sale lo que estaba guardado, y eso no es un problema que resolver. Lo que ayuda: seguir guiando con la misma voz tranquila, acercar un pañuelo sin hacer ruido y, al terminar, un «¿cómo estás?» discreto, sin público. Nada de explicaciones obligatorias. Y si notas que la cosa va más allá de la clase, recordarle con cariño que hay profesionales que pueden acompañarla.\n\nCIERRE: ¿Te ha pasado alguna vez, como profe o como alumna? Cuéntame cómo lo viviste.",
             "referente": {
-                "nombre": "Marta Ferrero",
-                "porque": "Investigadora española en psicología de la educación, conocida por sus estudios sobre los neuromitos entre el profesorado en España. Te puede ayudar a hablar de cómo aprendemos con ideas que tienen respaldo, sin caer en modas."
+                "nombre": "Luis López González",
+                "porque": "Doctor en Psicología y licenciado en Ciencias de la Actividad Física y el Deporte, autor de libros como «El maestro atento. Gestión consciente del aula» y «Escuelas que meditan». Une movimiento, atención y emociones en la enseñanza, muy cerca de lo que tú haces."
             },
-            "mensajeWhatsapp": "Una reflexión de martes: repetir una misma secuencia unas semanas no es aburrir al grupo, es darle tiempo al cuerpo para dejar de pensar y empezar a sentir. ¿Vosotras repetís o cambiáis cada semana? 🌿"
+            "mensajeWhatsapp": "Una pregunta para hoy: ¿os ha pasado que alguien se emocione o llore en una clase de movimiento? A mí me ha enseñado que no siempre hay que arreglar nada; a veces basta con sostener con calma. Os leo si os apetece compartir 🌿"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de escribir: apunta tres temas sencillos de los que te apetecería hablar en el grupo de WhatsApp en enero (por ejemplo, una curiosidad del cerebro, una pregunta para ellas y algo de tu día a día). Sin fechas fijas ni compromisos, solo para no empezar el año con la hoja en blanco.",
-            "tags": ["Idea", "Temas para enero"],
-            "aprendizaje": "Una pequeña lista de temas preparada con calma te quita la presión de pensar qué decir cada vez. No hace falta un calendario complicado: con saber de qué quieres hablar y en qué canal ya tienes mucho ganado.",
+            "idea": "Tarea de 10 minutos, solo de vaciar la cabeza: escribe en una lista todo lo que te ronda sobre Neuroalma (ideas sueltas, cosas pendientes, dudas), tal como salga y sin ordenar. No hay que hacer nada con ella todavía; solo guardarla en un sitio donde sepas que la vas a encontrar.",
+            "tags": ["Idea", "Vaciar la cabeza"],
+            "aprendizaje": "Cuando llevas una academia sola, la cabeza se llena de pendientes y todo parece urgente. Tener una única lista donde va todo (en vez de notas por aquí y por allá) te quita peso y te deja decidir con calma qué toca y qué puede esperar.",
             "recurso": {
-                "titulo": "Cómo crear un calendario de contenido para redes sociales en 4 pasos (blog de Shopify, en español)",
-                "tipo": "artículo",
-                "porque": "Explica de forma sencilla cómo organizar tus ideas de publicaciones; puedes quedarte solo con la parte de apuntar temas y dejar el resto para más adelante.",
-                "url": "https://www.shopify.com/es/blog/como-crear-un-calendario-de-contenido-para-redes-sociales-en-4-pasos"
+                "titulo": "Google Keep: notas y listas (página oficial de Google Workspace, en español)",
+                "tipo": "herramienta",
+                "porque": "Una app gratuita y sencilla para hacer listas con casillas que puedes ir marcando, tanto en el móvil como en el ordenador. Ideal para tener todos tus pendientes en un único sitio.",
+                "url": "https://workspace.google.com/intl/es/lp/keep"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 15 minutos, solo de pensar y escribir: apunta cinco preguntas para el test de los extras, del tipo «¿cuántas veces al día notas que vas con prisa aunque no la tengas?». Que sean preguntas sencillas, con humor y sin juicio. No hace falta montarlo todavía, solo las preguntas.",
-            "tags": ["Idea", "Las preguntas del test"],
-            "aprendizaje": "Un test corto ayuda a que cada mujer se reconozca y se sienta comprendida antes de empezar, y además te da pistas de qué le preocupa más a tu público. Mejor pocas preguntas y claras que muchas y complicadas.",
+            "idea": "Tarea de 10 minutos, solo de escribir: redacta tres o cuatro líneas para presentar la meditación guiada de los extras. Di para qué momento es (por ejemplo, tras un día de botón rojo), cuánto dura más o menos y qué hace falta (un sitio donde sentarse y poco más). Sin pulirlo: un borrador vale.",
+            "tags": ["Idea", "Presentar la meditación"],
+            "aprendizaje": "Muchos extras se quedan sin abrir porque nadie explica cuándo usarlos. Una presentación corta que diga «para qué» y «cuándo» hace que una mujer con poco tiempo sepa enseguida si es para ella hoy.",
             "recurso": {
-                "titulo": "Crear un test con Formularios de Google (Centro de Aprendizaje de Google Workspace, en español)",
-                "tipo": "guía",
-                "porque": "Cuando tengas las preguntas, te enseña paso a paso a convertirlas en un test que se puede compartir con un enlace, gratis y sin instalar nada.",
-                "url": "https://support.google.com/a/users/answer/13344425?hl=es"
+                "titulo": "Cómo hacer la descripción de un producto (blog de Hotmart, en español)",
+                "tipo": "artículo",
+                "porque": "Explica cómo presentar un producto digital pensando en la persona que lo va a usar y en lo que necesita. Te sirve tanto para los extras como, más adelante, para la página del programa.",
+                "url": "https://hotmart.com/es/blog/como-hacer-descripcion-de-un-producto"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo de invierno: convertir la taza caliente en un ancla de calma. Rodear la taza con las dos manos, notar el calor y hacer una respiración lenta antes del primer sorbo. Una micropausa que ya está en tu día y que no te pide ni un minuto extra.",
-            "tags": ["Contenido", "La taza como ancla"],
-            "guion": "GANCHO: \"Te tomas el café de pie, mirando el móvil y pensando en lo siguiente. ¿A que sí?\"\n\nCUERPO: Amiga mía, no te voy a pedir que te levantes media hora antes para meditar. Te propongo algo mucho más pequeño: la próxima vez que tengas una taza caliente, rodéala con las dos manos. Nota el calor en las palmas. Coge aire despacio y suéltalo todavía más despacio, antes del primer sorbo. Ya está. Eso es un ancla de calma: un gesto que ya haces cada día y que, si lo repites con intención, le recuerda a tu cuerpo que puede pasar al botón verde. No necesitas convertirte en Buda con WiFi, solo darle a tu café diez segundos de atención.\n\nCIERRE: Frase para guardar: mis manos calientes, mi respiración lenta. ¿Cuál es tu taza de cada día? Te leo.",
+            "idea": "Un vídeo con humor: el «relájate» que te sueltan justo cuando vas a mil y que solo consigue ponerte más nerviosa. La idea es reírse un poco de esa frase y proponer algo que sí ayuda: no obligarte a relajarte, sino darle a tu cuerpo una señal de calma con el botón mágico.",
+            "tags": ["Contenido", "Cuando te dicen «relájate»"],
+            "guion": "GANCHO: \"Si alguna vez te han dicho «relájate» cuando ibas a mil, este vídeo es para ti.\"\n\nCUERPO: Amiga mía, la frase tiene buena intención, pero produce el efecto contrario. Porque cuando estás en modo botón rojo, tu cuerpo no entiende de órdenes: entiende de señales. No puedes relajarte a la fuerza, pero sí puedes darle una pista a tu sistema nervioso autónomo. Prueba esto: coge aire contando cuatro, sujétalo dos y suéltalo despacio contando seis. Una vez. Otra. Notarás que la exhalación larga va bajando revoluciones, poquito a poco. No te pido que estés zen, solo que le eches una mano a tu cuerpo para pasar al verde.\n\nCIERRE: Frase para guardar: no me relajo a la fuerza, me ayudo a calmarme. ¿Quién te dice «relájate» a ti? Te leo.",
             "referente": {
-                "nombre": "Pilar Jericó",
-                "porque": "Escritora y divulgadora española, autora de «NoMiedo» y «Héroes cotidianos». Habla de miedo, confianza y fuerza interior con un lenguaje cercano, útil para inspirarte cuando quieras hablar de soltar la exigencia sin sermones."
+                "nombre": "Nacho Coller",
+                "porque": "Psicólogo clínico valenciano y divulgador, autor de «Una tortuga, una liebre y un mosquito. Psicología para ir tirando» y «Vivir nunca falla». Habla de salud mental con humor y cercanía, sin sermones: buena inspiración para tu tono canallita."
             },
-            "mensajeWhatsapp": "Una idea pequeñita para estos días de frío: cuando tengas una taza caliente, rodéala con las dos manos y haz una respiración lenta antes del primer sorbo. Diez segundos que son solo para ti ☕"
+            "mensajeWhatsapp": "Una idea para cuando vayas a mil: en vez de decirte «relájate», coge aire contando cuatro, sujétalo dos y suéltalo despacio contando seis. Tu cuerpo entiende mejor las señales que las órdenes 🌬️"
         }
     }
 }

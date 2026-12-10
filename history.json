@@ -6327,5 +6327,71 @@
                 "mensajeWhatsapp": "Una idea pequeñita para estos días de frío: cuando tengas una taza caliente, rodéala con las dos manos y haz una respiración lenta antes del primer sorbo. Diez segundos que son solo para ti ☕"
             }
         }
+    },
+    {
+        "date": "2026-12-09",
+        "zones": {
+            "desarrollo": {
+                "title": "Desarrollo personal",
+                "idea": "Hoy una curiosidad sobre ti: las cosas que dejamos a medias se quedan rondando por la cabeza más que las terminadas. A esto se le llama «efecto Zeigarnik», por la psicóloga que lo describió hace casi cien años. Lo bonito es que no hace falta terminarlo todo para descansar: a veces basta con sacarlo de la cabeza y dejarlo en un papel.",
+                "tags": ["Bienestar", "Lo que se queda a medias"],
+                "aprendizaje": "Apuntar lo pendiente es como decirle a tu mente «tranquila, ya está guardado». Si te apetece, esta noche escribe en un papel lo que te ronda para mañana, sin ordenarlo ni ponerle fechas, y déjalo fuera de la mesilla.",
+                "frase": {
+                    "texto": "Todo hombre puede ser, si se lo propone, escultor de su propio cerebro.",
+                    "autor": "Santiago Ramón y Cajal, «Reglas y consejos sobre investigación científica (Los tónicos de la voluntad)» (1898)"
+                },
+                "noticia": {
+                    "titulo": "El simple truco para quedarte dormido más rápido (El Financiero, en español)",
+                    "resumen": "Recoge un estudio de la Universidad de Baylor (2018) con 57 adultos jóvenes: quienes escribieron su lista de tareas pendientes antes de acostarse se durmieron unos nueve minutos antes que quienes apuntaron lo que ya habían hecho. Es un estudio pequeño, pero una idea sencilla para probar con calma.",
+                    "url": "https://www.elfinanciero.com.mx/after-office/el-simple-truco-para-quedarte-dormido-mas-rapido/"
+                }
+            },
+            "marca": {
+                "title": "Marca personal",
+                "idea": "Un tema de oficio para compartir: qué hacer cuando a una alumna se le saltan las lágrimas en clase. Parar el cuerpo y respirar a veces mueve emociones guardadas, y no hay que arreglar nada. Basta con no hacer un drama, ofrecer un pañuelo sin interrumpir y dejar claro que en esa sala está permitido sentir.",
+                "tags": ["Contenido", "Cuando alguien llora en clase"],
+                "guion": "GANCHO: \"En mitad de la relajación, una alumna empieza a llorar. ¿Qué haces?\"\n\nCUERPO: La primera vez que me pasó, me entraron ganas de pararlo todo y preguntar qué le ocurría. Con los años he aprendido que casi nunca hace falta. Cuando el cuerpo por fin se para y la respiración se suaviza, a veces sale lo que estaba guardado, y eso no es un problema que resolver. Lo que ayuda: seguir guiando con la misma voz tranquila, acercar un pañuelo sin hacer ruido y, al terminar, un «¿cómo estás?» discreto, sin público. Nada de explicaciones obligatorias. Y si notas que la cosa va más allá de la clase, recordarle con cariño que hay profesionales que pueden acompañarla.\n\nCIERRE: ¿Te ha pasado alguna vez, como profe o como alumna? Cuéntame cómo lo viviste.",
+                "referente": {
+                    "nombre": "Luis López González",
+                    "porque": "Doctor en Psicología y licenciado en Ciencias de la Actividad Física y el Deporte, autor de libros como «El maestro atento. Gestión consciente del aula» y «Escuelas que meditan». Une movimiento, atención y emociones en la enseñanza, muy cerca de lo que tú haces."
+                },
+                "mensajeWhatsapp": "Una pregunta para hoy: ¿os ha pasado que alguien se emocione o llore en una clase de movimiento? A mí me ha enseñado que no siempre hay que arreglar nada; a veces basta con sostener con calma. Os leo si os apetece compartir 🌿"
+            },
+            "neuroalma": {
+                "title": "Neuroalma",
+                "idea": "Tarea de 10 minutos, solo de vaciar la cabeza: escribe en una lista todo lo que te ronda sobre Neuroalma (ideas sueltas, cosas pendientes, dudas), tal como salga y sin ordenar. No hay que hacer nada con ella todavía; solo guardarla en un sitio donde sepas que la vas a encontrar.",
+                "tags": ["Idea", "Vaciar la cabeza"],
+                "aprendizaje": "Cuando llevas una academia sola, la cabeza se llena de pendientes y todo parece urgente. Tener una única lista donde va todo (en vez de notas por aquí y por allá) te quita peso y te deja decidir con calma qué toca y qué puede esperar.",
+                "recurso": {
+                    "titulo": "Google Keep: notas y listas (página oficial de Google Workspace, en español)",
+                    "tipo": "herramienta",
+                    "porque": "Una app gratuita y sencilla para hacer listas con casillas que puedes ir marcando, tanto en el móvil como en el ordenador. Ideal para tener todos tus pendientes en un único sitio.",
+                    "url": "https://workspace.google.com/intl/es/lp/keep"
+                }
+            },
+            "respira": {
+                "title": "Respira Mujer",
+                "idea": "Tarea de 10 minutos, solo de escribir: redacta tres o cuatro líneas para presentar la meditación guiada de los extras. Di para qué momento es (por ejemplo, tras un día de botón rojo), cuánto dura más o menos y qué hace falta (un sitio donde sentarse y poco más). Sin pulirlo: un borrador vale.",
+                "tags": ["Idea", "Presentar la meditación"],
+                "aprendizaje": "Muchos extras se quedan sin abrir porque nadie explica cuándo usarlos. Una presentación corta que diga «para qué» y «cuándo» hace que una mujer con poco tiempo sepa enseguida si es para ella hoy.",
+                "recurso": {
+                    "titulo": "Cómo hacer la descripción de un producto (blog de Hotmart, en español)",
+                    "tipo": "artículo",
+                    "porque": "Explica cómo presentar un producto digital pensando en la persona que lo va a usar y en lo que necesita. Te sirve tanto para los extras como, más adelante, para la página del programa.",
+                    "url": "https://hotmart.com/es/blog/como-hacer-descripcion-de-un-producto"
+                }
+            },
+            "respiramarca": {
+                "title": "Marca personal Respira Mujer",
+                "idea": "Un vídeo con humor: el «relájate» que te sueltan justo cuando vas a mil y que solo consigue ponerte más nerviosa. La idea es reírse un poco de esa frase y proponer algo que sí ayuda: no obligarte a relajarte, sino darle a tu cuerpo una señal de calma con el botón mágico.",
+                "tags": ["Contenido", "Cuando te dicen «relájate»"],
+                "guion": "GANCHO: \"Si alguna vez te han dicho «relájate» cuando ibas a mil, este vídeo es para ti.\"\n\nCUERPO: Amiga mía, la frase tiene buena intención, pero produce el efecto contrario. Porque cuando estás en modo botón rojo, tu cuerpo no entiende de órdenes: entiende de señales. No puedes relajarte a la fuerza, pero sí puedes darle una pista a tu sistema nervioso autónomo. Prueba esto: coge aire contando cuatro, sujétalo dos y suéltalo despacio contando seis. Una vez. Otra. Notarás que la exhalación larga va bajando revoluciones, poquito a poco. No te pido que estés zen, solo que le eches una mano a tu cuerpo para pasar al verde.\n\nCIERRE: Frase para guardar: no me relajo a la fuerza, me ayudo a calmarme. ¿Quién te dice «relájate» a ti? Te leo.",
+                "referente": {
+                    "nombre": "Nacho Coller",
+                    "porque": "Psicólogo clínico valenciano y divulgador, autor de «Una tortuga, una liebre y un mosquito. Psicología para ir tirando» y «Vivir nunca falla». Habla de salud mental con humor y cercanía, sin sermones: buena inspiración para tu tono canallita."
+                },
+                "mensajeWhatsapp": "Una idea para cuando vayas a mil: en vez de decirte «relájate», coge aire contando cuatro, sujétalo dos y suéltalo despacio contando seis. Tu cuerpo entiende mejor las señales que las órdenes 🌬️"
+            }
+        }
     }
 ]

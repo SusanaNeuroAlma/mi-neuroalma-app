@@ -6393,5 +6393,71 @@
                 "mensajeWhatsapp": "Una idea para cuando vayas a mil: en vez de decirte «relájate», coge aire contando cuatro, sujétalo dos y suéltalo despacio contando seis. Tu cuerpo entiende mejor las señales que las órdenes 🌬️"
             }
         }
+    },
+{
+    "date": "2026-12-10",
+    "zones": {
+        "desarrollo": {
+            "title": "Desarrollo personal",
+            "idea": "Hoy un tema de tu oficio: acompañar a una alumna que vuelve a clase después de una enfermedad o de un tratamiento largo. Lo que más necesita no es una clase especial, sino sentirse escuchada y saber que puede ir a su ritmo. Y tú, saber dónde termina tu papel: eres su profe de movimiento, no su médica, y eso también es una forma de cuidarla.",
+            "tags": ["Oficio", "Cuando una alumna vuelve tras enfermar"],
+            "aprendizaje": "Una frase sencilla ayuda mucho: «Lo que te hayan dicho tu médica o tu fisio manda; aquí lo adaptamos a eso». Así ella se siente acompañada, tú no cargas con decisiones que no te tocan, y el equipo sanitario y la clase reman en la misma dirección.",
+            "frase": {
+                "texto": "La curiosa paradoja es que cuando me acepto tal como soy, entonces puedo cambiar.",
+                "autor": "Carl Rogers, «El proceso de convertirse en persona» (1961), traducción habitual en español"
+            },
+            "noticia": {
+                "titulo": "El tai chi ayuda a aliviar insomnio, fatiga y dolor en supervivientes de cáncer (Euronews, en español)",
+                "resumen": "Un ensayo con personas que habían superado un cáncer encontró que quienes practicaron tai chi y qigong durante 11 semanas mejoraron en fatiga, dolor y sueño, con resultados parecidos a los del grupo que hizo mindfulness. Un buen ejemplo de cómo el movimiento consciente puede sumar, siempre al lado del equipo médico.",
+                "url": "https://es.euronews.com/salud/2026/09/17/el-tai-chi-ayuda-a-aliviar-insomnio-fatiga-y-dolor-en-supervivientes-de-cancer"
+            }
+        },
+        "marca": {
+            "title": "Marca personal",
+            "idea": "Un tema de oficio para compartir: la alumna que no se permite descansar. Cuando ofreces una pausa, ella sigue empujando, como si parar fuera rendirse. Puedes contar cómo presentar el descanso como una opción digna y parte de la práctica, no como el premio de consolación para quien «no puede».",
+            "tags": ["Contenido", "Descansar también es practicar"],
+            "guion": "GANCHO: \"«Si estás cansada, puedes descansar.» Y ella sigue, apretando los dientes. ¿Te suena?\"\n\nCUERPO: Muchas alumnas han aprendido que parar es fallar. Por eso, cuando ofrecemos un descanso, lo oyen como «para las que no pueden». Lo que a mí me funcionaba era cambiar cómo lo decía: en vez de «si no puedes, descansa», proponer «ahora tienes dos opciones, seguir o quedarte un momento en reposo; las dos son práctica». Y, de vez en cuando, descansar yo también delante del grupo, para que vieran que no pasa nada. Poco a poco, la pausa deja de ser una derrota y pasa a ser una decisión.\n\nCIERRE: ¿Cómo ofreces tú el descanso en tus clases? Me encantará leer tus palabras.",
+            "referente": {
+                "nombre": "Carlos Hué García",
+                "porque": "Pedagogo y autor de «Bienestar docente y pensamiento emocional», donde propone cuidar las emociones de quien enseña (autoconocimiento, autoestima, control emocional) para poder acompañar mejor a los demás. Una mirada muy útil para profes de movimiento."
+            },
+            "mensajeWhatsapp": "Una idea para quien guía grupos: cuando ofrezcas una pausa, prueba a decir «tienes dos opciones y las dos son práctica». Cambia mucho cómo se vive el descanso en la sala 🌿"
+        },
+        "neuroalma": {
+            "title": "Neuroalma",
+            "idea": "Tarea de 10 minutos, solo de pensar y escribir: haz un pequeño balance del año de Neuroalma. Apunta tres cosas que hoy ya tiene y que en enero no tenía (una idea más clara, una persona interesada, un texto escrito, lo que sea). Nada de lo que falta: hoy solo cuenta lo que ya está.",
+            "tags": ["Idea", "Balance de lo que ya está"],
+            "aprendizaje": "Cuando llevas un proyecto sola, la cabeza tiende a fijarse en lo pendiente y se olvida de lo avanzado. Mirar primero lo conseguido te da una foto más justa de tu camino y te deja decidir el año que viene desde la calma, no desde la prisa.",
+            "recurso": {
+                "titulo": "Cómo hacer balance del año (Idealist, en español)",
+                "tipo": "artículo",
+                "porque": "Propone preguntas sencillas sobre logros, dificultades y cómo las superaste, para cerrar el año con perspectiva. Puedes quedarte solo con las dos o tres que te encajen.",
+                "url": "https://www.idealist.org/es/accion/como-hacer-balance-del-ano"
+            }
+        },
+        "respira": {
+            "title": "Respira Mujer",
+            "idea": "Tarea de 15 minutos, solo de escribir: un primer borrador de tu «sobre mí» para Respira Mujer, en cuatro o cinco líneas. Por qué te importa que las mujeres vuelvan a sí mismas, qué has vivido tú que te acerca a ellas y qué te gustaría que sintieran contigo. Sin currículum largo y sin pulir: solo tu voz.",
+            "tags": ["Idea", "Tu «sobre mí»"],
+            "aprendizaje": "En un programa pequeño, mucha gente compra a la persona antes que el contenido. Un «sobre mí» breve, en primera persona y centrado en quien lo lee («sé lo que es ir a mil») conecta más que una lista de títulos.",
+            "recurso": {
+                "titulo": "Cómo escribir una página «Sobre mí» (Mailchimp, en español)",
+                "tipo": "artículo",
+                "porque": "Explica qué contar (quién eres, tus valores, por qué importa lo que ofreces y cómo llegaste hasta aquí) y avisa de no alargarse demasiado. Te sirve tanto para la web como para la descripción del programa.",
+                "url": "https://mailchimp.com/es/resources/how-to-write-about-me-page/"
+            }
+        },
+        "respiramarca": {
+            "title": "Marca personal Respira Mujer",
+            "idea": "Un vídeo sobre la carrera hacia el 31 de diciembre: esa sensación de que tienes que cerrar el año con todo hecho, ordenado y perfecto. La idea es quitarle peso con humor y recordar que el año no se aprueba ni se suspende: se vive, con lo que ha salido y con lo que no.",
+            "tags": ["Contenido", "El año no se aprueba"],
+            "guion": "GANCHO: \"Si estás intentando terminar el año como si fuera un examen final, para un segundo.\"\n\nCUERPO: Amiga mía, diciembre tiene esa manía de ponernos nota: lo que no hiciste, lo que dejaste a medias, los propósitos de enero que siguen en el cajón. Y ahí va tu botón rojo, encendido otra vez. Spoiler: el año no se aprueba ni se suspende. Prueba esto: antes de dormir, en vez de repasar lo que te falta, apunta tres cosas que sí han pasado este año y que te alegran, aunque sean pequeñitas. Una conversación, un paseo, una vez que dijiste que no. No necesitas un año perfecto para merecer descanso.\n\nCIERRE: Frase para guardar: este año no lo apruebo, lo abrazo. ¿Qué tres cosas pondrías tú? Te leo.",
+            "referente": {
+                "nombre": "Ana Pérez (Nací Dramática)",
+                "porque": "Psicóloga española que divulga salud mental en Instagram con un tono cercano, autora de «Terapia para llevar» y «Cuídate para crecer», con herramientas prácticas y cortitas. Ella misma aclara que sus libros no sustituyen la terapia, un equilibrio que encaja con tu forma de trabajar."
+            },
+            "mensajeWhatsapp": "Una idea para estos días de prisas: esta noche, en vez de repasar lo que te falta, apunta tres cosas buenas que te ha dejado este año, aunque sean pequeñas. El año no se aprueba, se vive 💛"
+        }
     }
+}
 ]

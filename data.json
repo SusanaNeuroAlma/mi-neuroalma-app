@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Hoy un tema de tu oficio: acompañar a una alumna que vuelve a clase después de una enfermedad o de un tratamiento largo. Lo que más necesita no es una clase especial, sino sentirse escuchada y saber que puede ir a su ritmo. Y tú, saber dónde termina tu papel: eres su profe de movimiento, no su médica, y eso también es una forma de cuidarla.",
-            "tags": ["Oficio", "Cuando una alumna vuelve tras enfermar"],
-            "aprendizaje": "Una frase sencilla ayuda mucho: «Lo que te hayan dicho tu médica o tu fisio manda; aquí lo adaptamos a eso». Así ella se siente acompañada, tú no cargas con decisiones que no te tocan, y el equipo sanitario y la clase reman en la misma dirección.",
+            "idea": "Hoy una curiosidad sobre ti: a la cabeza le cuesta muy poco quedarse con lo malo del día y bastante más guardar lo bueno. Por eso hay quien propone «saborear»: cuando pase algo agradable, por pequeño que sea (un rayo de sol, una llamada bonita, un café caliente), quedarte unos segundos más ahí, notándolo, antes de pasar a lo siguiente. No es hacer nada nuevo, es no tener prisa por soltar lo que ya está siendo bonito.",
+            "tags": ["Bienestar", "Saborear lo bueno"],
+            "aprendizaje": "Los investigadores Fred Bryant y Joseph Veroff llamaron «saborear» a la capacidad de prestar atención a las experiencias positivas y alargarlas un poco. Y lo mejor: no es un rasgo con el que se nace, es una habilidad que se puede practicar, justo en días tranquilos como estos.",
             "frase": {
-                "texto": "La curiosa paradoja es que cuando me acepto tal como soy, entonces puedo cambiar.",
-                "autor": "Carl Rogers, «El proceso de convertirse en persona» (1961), traducción habitual en español"
+                "texto": "No estropees lo que tienes deseando lo que no tienes; recuerda que lo que ahora tienes estuvo una vez entre las cosas que solo esperabas.",
+                "autor": "Epicuro, «Sentencias Vaticanas» (35), traducción libre"
             },
             "noticia": {
-                "titulo": "El tai chi ayuda a aliviar insomnio, fatiga y dolor en supervivientes de cáncer (Euronews, en español)",
-                "resumen": "Un ensayo con personas que habían superado un cáncer encontró que quienes practicaron tai chi y qigong durante 11 semanas mejoraron en fatiga, dolor y sueño, con resultados parecidos a los del grupo que hizo mindfulness. Un buen ejemplo de cómo el movimiento consciente puede sumar, siempre al lado del equipo médico.",
-                "url": "https://es.euronews.com/salud/2026/09/17/el-tai-chi-ayuda-a-aliviar-insomnio-fatiga-y-dolor-en-supervivientes-de-cancer"
+                "titulo": "El motor del bienestar: la neurociencia de saborear la vida (ESdiario)",
+                "resumen": "Un artículo divulgativo que explica cómo pararse a disfrutar de pequeños momentos agradables puede ayudar a hacer de contrapeso al estrés del día a día.",
+                "url": "https://www.esdiario.com/sostenibilidad/260808/194969/motor-bienestar-neurociencia-saborear-vida.html"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Un tema de oficio para compartir: la alumna que no se permite descansar. Cuando ofreces una pausa, ella sigue empujando, como si parar fuera rendirse. Puedes contar cómo presentar el descanso como una opción digna y parte de la práctica, no como el premio de consolación para quien «no puede».",
-            "tags": ["Contenido", "Descansar también es practicar"],
-            "guion": "GANCHO: \"«Si estás cansada, puedes descansar.» Y ella sigue, apretando los dientes. ¿Te suena?\"\n\nCUERPO: Muchas alumnas han aprendido que parar es fallar. Por eso, cuando ofrecemos un descanso, lo oyen como «para las que no pueden». Lo que a mí me funcionaba era cambiar cómo lo decía: en vez de «si no puedes, descansa», proponer «ahora tienes dos opciones, seguir o quedarte un momento en reposo; las dos son práctica». Y, de vez en cuando, descansar yo también delante del grupo, para que vieran que no pasa nada. Poco a poco, la pausa deja de ser una derrota y pasa a ser una decisión.\n\nCIERRE: ¿Cómo ofreces tú el descanso en tus clases? Me encantará leer tus palabras.",
+            "idea": "Un tema de oficio muy de estas fechas: la última clase antes de las vacaciones de Navidad. Puedes compartir la idea de dedicar unos minutos a que cada alumna se pregunte qué se lleva de este trimestre: algo que ha notado en su cuerpo, algo que ha aprendido o un momento que recuerda. Mirar atrás juntas también es aprender.",
+            "tags": ["Contenido", "Lo que se llevan del trimestre"],
+            "guion": "GANCHO: \"¿Y si la última clase antes de Navidad no fuera solo una clase más?\"\n\nCUERPO: Al final de cada trimestre me gustaba reservar unos minutos para una pregunta sencilla: «¿qué te llevas de estos meses?». Sin presión, cada una para sí o en voz alta si le apetecía. Unas hablaban de dormir mejor, otras de una postura que antes les daba miedo, otras solo de haber tenido un rato para ellas cada semana. Ese momento hacía algo precioso: ellas mismas se daban cuenta de su camino, y no hacía falta que yo se lo contara. Además, a mí me daba pistas de oro para preparar el trimestre siguiente.\n\nCIERRE: ¿Cómo cierras tú el trimestre con tus grupos? Me encantará leerte.",
             "referente": {
-                "nombre": "Carlos Hué García",
-                "porque": "Pedagogo y autor de «Bienestar docente y pensamiento emocional», donde propone cuidar las emociones de quien enseña (autoconocimiento, autoestima, control emocional) para poder acompañar mejor a los demás. Una mirada muy útil para profes de movimiento."
+                "nombre": "Neus Sanmartí",
+                "porque": "Pedagoga catalana, autora de «10 ideas clave. Evaluar para aprender» (Graó). Defiende que evaluar no es poner nota, sino ayudar a que quien aprende se dé cuenta de su propio camino, con ideas como la autoevaluación. Muy aplicable a una clase de movimiento."
             },
-            "mensajeWhatsapp": "Una idea para quien guía grupos: cuando ofrezcas una pausa, prueba a decir «tienes dos opciones y las dos son práctica». Cambia mucho cómo se vive el descanso en la sala 🌿"
+            "mensajeWhatsapp": "Una idea para la última clase antes de Navidad: regala a tu grupo unos minutos para preguntarse «¿qué me llevo de estos meses?». A veces se dan cuenta de todo lo que han avanzado sin que tengas que decírselo 🌿"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de pensar y escribir: haz un pequeño balance del año de Neuroalma. Apunta tres cosas que hoy ya tiene y que en enero no tenía (una idea más clara, una persona interesada, un texto escrito, lo que sea). Nada de lo que falta: hoy solo cuenta lo que ya está.",
-            "tags": ["Idea", "Balance de lo que ya está"],
-            "aprendizaje": "Cuando llevas un proyecto sola, la cabeza tiende a fijarse en lo pendiente y se olvida de lo avanzado. Mirar primero lo conseguido te da una foto más justa de tu camino y te deja decidir el año que viene desde la calma, no desde la prisa.",
+            "idea": "Tarea de 10 minutos, solo de escribir: intenta explicar Neuroalma en una sola frase con esta forma: «Ayudo a [quién] a [qué cambia en su vida o en sus clases] gracias a [lo que lo hace tuyo]». Escribe dos o tres versiones sin juzgarlas y quédate con la que te suene más a ti. No hace falta que sea la definitiva.",
+            "tags": ["Idea", "Neuroalma en una frase"],
+            "aprendizaje": "Cuando una academia es pequeña, la gente necesita entender en segundos qué ofreces y para quién. Una frase que hable del beneficio (lo que cambia para quien se apunta) y no solo de lo que incluye (sesiones, horas, materiales) se recuerda mucho mejor y te sirve para la bio, los mensajes y cuando alguien te pregunta en persona.",
             "recurso": {
-                "titulo": "Cómo hacer balance del año (Idealist, en español)",
+                "titulo": "Guía completa para crear una propuesta de valor única (blog de HubSpot, en español)",
                 "tipo": "artículo",
-                "porque": "Propone preguntas sencillas sobre logros, dificultades y cómo las superaste, para cerrar el año con perspectiva. Puedes quedarte solo con las dos o tres que te encajen.",
-                "url": "https://www.idealist.org/es/accion/como-hacer-balance-del-ano"
+                "porque": "Explica qué es una propuesta de valor y propone responder tres preguntas: qué haces, para quién y qué lo hace diferente. Puedes quedarte solo con esa parte, que es la que te sirve para esta tarea.",
+                "url": "https://blog.hubspot.es/marketing/crear-propuesta-de-valor"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 15 minutos, solo de escribir: un primer borrador de tu «sobre mí» para Respira Mujer, en cuatro o cinco líneas. Por qué te importa que las mujeres vuelvan a sí mismas, qué has vivido tú que te acerca a ellas y qué te gustaría que sintieran contigo. Sin currículum largo y sin pulir: solo tu voz.",
-            "tags": ["Idea", "Tu «sobre mí»"],
-            "aprendizaje": "En un programa pequeño, mucha gente compra a la persona antes que el contenido. Un «sobre mí» breve, en primera persona y centrado en quien lo lee («sé lo que es ir a mil») conecta más que una lista de títulos.",
+            "idea": "Tarea de 10 minutos, solo de pensar y apuntar: escribe los nombres de las mujeres a las que te gustaría avisar primero cuando Respira Mujer vuelva a abrirse (las que ya lo vieron, alguna amiga, alguien que te preguntó). No tienes que escribirles ni ponerles fecha: solo es tu pequeña «lista de primeras», para tenerla a mano cuando llegue el momento.",
+            "tags": ["Idea", "Tu lista de primeras"],
+            "aprendizaje": "En un lanzamiento pequeño, las primeras plazas casi siempre salen de gente que ya te conoce. Tener apuntado a quién avisar antes que a nadie te ahorra la sensación de empezar de cero y hace que el día de abrir sea mucho más tranquilo.",
             "recurso": {
-                "titulo": "Cómo escribir una página «Sobre mí» (Mailchimp, en español)",
-                "tipo": "artículo",
-                "porque": "Explica qué contar (quién eres, tus valores, por qué importa lo que ofreces y cómo llegaste hasta aquí) y avisa de no alargarse demasiado. Te sirve tanto para la web como para la descripción del programa.",
-                "url": "https://mailchimp.com/es/resources/how-to-write-about-me-page/"
+                "titulo": "Paso 4: crea una lista de espera (centro de ayuda de Kajabi, en español)",
+                "tipo": "guía",
+                "porque": "Muestra los pasos básicos de una lista de espera: un formulario sencillo y una página donde apuntarse. Es de otra plataforma, pero te sirve para ver cómo funciona la idea antes de decidir si la quieres usar.",
+                "url": "https://help.kajabi.com/es/articles/get-started/foundations/step-4-build-a-waitlist"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo sobre la carrera hacia el 31 de diciembre: esa sensación de que tienes que cerrar el año con todo hecho, ordenado y perfecto. La idea es quitarle peso con humor y recordar que el año no se aprueba ni se suspende: se vive, con lo que ha salido y con lo que no.",
-            "tags": ["Contenido", "El año no se aprueba"],
-            "guion": "GANCHO: \"Si estás intentando terminar el año como si fuera un examen final, para un segundo.\"\n\nCUERPO: Amiga mía, diciembre tiene esa manía de ponernos nota: lo que no hiciste, lo que dejaste a medias, los propósitos de enero que siguen en el cajón. Y ahí va tu botón rojo, encendido otra vez. Spoiler: el año no se aprueba ni se suspende. Prueba esto: antes de dormir, en vez de repasar lo que te falta, apunta tres cosas que sí han pasado este año y que te alegran, aunque sean pequeñitas. Una conversación, un paseo, una vez que dijiste que no. No necesitas un año perfecto para merecer descanso.\n\nCIERRE: Frase para guardar: este año no lo apruebo, lo abrazo. ¿Qué tres cosas pondrías tú? Te leo.",
+            "idea": "Un vídeo para estos días de compras y colas: convertir la espera en la caja del súper en una micropausa. En vez de mirar el móvil o resoplar por la cola, aprovechar esos minutos para soltar los hombros, apoyar bien los pies en el suelo y hacer un par de respiraciones lentas. La cola no se va a mover más rápido, pero tú puedes llegar a la caja más tranquila.",
+            "tags": ["Contenido", "La cola como micropausa"],
+            "guion": "GANCHO: \"Si la cola del súper en diciembre te pone el botón rojo, esto es para ti.\"\n\nCUERPO: Amiga mía, ahí estás: el carro lleno, la lista en la cabeza y la de delante pagando con monedas, una a una. Tu cuerpo ya está en modo tigre moderno. Pues hoy te propongo un truco: esa cola es un regalo de dos minutos que nadie te va a pedir que aproveches para nada más. Suelta los hombros, nota los pies en el suelo y haz un par de respiraciones lentas, soltando el aire despacito. Nadie se va a dar cuenta, y tú vas a llegar a la caja con otra cara. No necesitas una hora de meditación: necesitas aprovechar los huecos que ya tienes.\n\nCIERRE: Frase para guardar: la cola no la elijo, cómo la espero sí. ¿En qué otra espera lo vas a probar? Un abrazo con oxígeno.",
             "referente": {
-                "nombre": "Ana Pérez (Nací Dramática)",
-                "porque": "Psicóloga española que divulga salud mental en Instagram con un tono cercano, autora de «Terapia para llevar» y «Cuídate para crecer», con herramientas prácticas y cortitas. Ella misma aclara que sus libros no sustituyen la terapia, un equilibrio que encaja con tu forma de trabajar."
+                "nombre": "Bernabé Tierno",
+                "porque": "Psicólogo y pedagogo español (1940-2015), autor de más de sesenta libros de psicología práctica para la vida diaria, como «Optimismo vital» o «Aprendo a vivir». Escribía para todo el mundo, sin tecnicismos y con ejercicios sencillos, un estilo que encaja muy bien con tu forma de acercar el autocuidado."
             },
-            "mensajeWhatsapp": "Una idea para estos días de prisas: esta noche, en vez de repasar lo que te falta, apunta tres cosas buenas que te ha dejado este año, aunque sean pequeñas. El año no se aprueba, se vive 💛"
+            "mensajeWhatsapp": "Una idea para estos días de colas y compras: la próxima vez que te toque esperar, suelta los hombros, apoya bien los pies y respira despacito un par de veces. Esa espera puede ser tu micropausa del día 💛"
         }
     }
 }

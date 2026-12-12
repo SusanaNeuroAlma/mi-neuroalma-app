@@ -6459,5 +6459,71 @@
             "mensajeWhatsapp": "Una idea para estos días de prisas: esta noche, en vez de repasar lo que te falta, apunta tres cosas buenas que te ha dejado este año, aunque sean pequeñas. El año no se aprueba, se vive 💛"
         }
     }
+},
+{
+    "date": "2026-12-11",
+    "zones": {
+        "desarrollo": {
+            "title": "Desarrollo personal",
+            "idea": "Hoy una curiosidad sobre ti: a la cabeza le cuesta muy poco quedarse con lo malo del día y bastante más guardar lo bueno. Por eso hay quien propone «saborear»: cuando pase algo agradable, por pequeño que sea (un rayo de sol, una llamada bonita, un café caliente), quedarte unos segundos más ahí, notándolo, antes de pasar a lo siguiente. No es hacer nada nuevo, es no tener prisa por soltar lo que ya está siendo bonito.",
+            "tags": ["Bienestar", "Saborear lo bueno"],
+            "aprendizaje": "Los investigadores Fred Bryant y Joseph Veroff llamaron «saborear» a la capacidad de prestar atención a las experiencias positivas y alargarlas un poco. Y lo mejor: no es un rasgo con el que se nace, es una habilidad que se puede practicar, justo en días tranquilos como estos.",
+            "frase": {
+                "texto": "No estropees lo que tienes deseando lo que no tienes; recuerda que lo que ahora tienes estuvo una vez entre las cosas que solo esperabas.",
+                "autor": "Epicuro, «Sentencias Vaticanas» (35), traducción libre"
+            },
+            "noticia": {
+                "titulo": "El motor del bienestar: la neurociencia de saborear la vida (ESdiario)",
+                "resumen": "Un artículo divulgativo que explica cómo pararse a disfrutar de pequeños momentos agradables puede ayudar a hacer de contrapeso al estrés del día a día.",
+                "url": "https://www.esdiario.com/sostenibilidad/260808/194969/motor-bienestar-neurociencia-saborear-vida.html"
+            }
+        },
+        "marca": {
+            "title": "Marca personal",
+            "idea": "Un tema de oficio muy de estas fechas: la última clase antes de las vacaciones de Navidad. Puedes compartir la idea de dedicar unos minutos a que cada alumna se pregunte qué se lleva de este trimestre: algo que ha notado en su cuerpo, algo que ha aprendido o un momento que recuerda. Mirar atrás juntas también es aprender.",
+            "tags": ["Contenido", "Lo que se llevan del trimestre"],
+            "guion": "GANCHO: \"¿Y si la última clase antes de Navidad no fuera solo una clase más?\"\n\nCUERPO: Al final de cada trimestre me gustaba reservar unos minutos para una pregunta sencilla: «¿qué te llevas de estos meses?». Sin presión, cada una para sí o en voz alta si le apetecía. Unas hablaban de dormir mejor, otras de una postura que antes les daba miedo, otras solo de haber tenido un rato para ellas cada semana. Ese momento hacía algo precioso: ellas mismas se daban cuenta de su camino, y no hacía falta que yo se lo contara. Además, a mí me daba pistas de oro para preparar el trimestre siguiente.\n\nCIERRE: ¿Cómo cierras tú el trimestre con tus grupos? Me encantará leerte.",
+            "referente": {
+                "nombre": "Neus Sanmartí",
+                "porque": "Pedagoga catalana, autora de «10 ideas clave. Evaluar para aprender» (Graó). Defiende que evaluar no es poner nota, sino ayudar a que quien aprende se dé cuenta de su propio camino, con ideas como la autoevaluación. Muy aplicable a una clase de movimiento."
+            },
+            "mensajeWhatsapp": "Una idea para la última clase antes de Navidad: regala a tu grupo unos minutos para preguntarse «¿qué me llevo de estos meses?». A veces se dan cuenta de todo lo que han avanzado sin que tengas que decírselo 🌿"
+        },
+        "neuroalma": {
+            "title": "Neuroalma",
+            "idea": "Tarea de 10 minutos, solo de escribir: intenta explicar Neuroalma en una sola frase con esta forma: «Ayudo a [quién] a [qué cambia en su vida o en sus clases] gracias a [lo que lo hace tuyo]». Escribe dos o tres versiones sin juzgarlas y quédate con la que te suene más a ti. No hace falta que sea la definitiva.",
+            "tags": ["Idea", "Neuroalma en una frase"],
+            "aprendizaje": "Cuando una academia es pequeña, la gente necesita entender en segundos qué ofreces y para quién. Una frase que hable del beneficio (lo que cambia para quien se apunta) y no solo de lo que incluye (sesiones, horas, materiales) se recuerda mucho mejor y te sirve para la bio, los mensajes y cuando alguien te pregunta en persona.",
+            "recurso": {
+                "titulo": "Guía completa para crear una propuesta de valor única (blog de HubSpot, en español)",
+                "tipo": "artículo",
+                "porque": "Explica qué es una propuesta de valor y propone responder tres preguntas: qué haces, para quién y qué lo hace diferente. Puedes quedarte solo con esa parte, que es la que te sirve para esta tarea.",
+                "url": "https://blog.hubspot.es/marketing/crear-propuesta-de-valor"
+            }
+        },
+        "respira": {
+            "title": "Respira Mujer",
+            "idea": "Tarea de 10 minutos, solo de pensar y apuntar: escribe los nombres de las mujeres a las que te gustaría avisar primero cuando Respira Mujer vuelva a abrirse (las que ya lo vieron, alguna amiga, alguien que te preguntó). No tienes que escribirles ni ponerles fecha: solo es tu pequeña «lista de primeras», para tenerla a mano cuando llegue el momento.",
+            "tags": ["Idea", "Tu lista de primeras"],
+            "aprendizaje": "En un lanzamiento pequeño, las primeras plazas casi siempre salen de gente que ya te conoce. Tener apuntado a quién avisar antes que a nadie te ahorra la sensación de empezar de cero y hace que el día de abrir sea mucho más tranquilo.",
+            "recurso": {
+                "titulo": "Paso 4: crea una lista de espera (centro de ayuda de Kajabi, en español)",
+                "tipo": "guía",
+                "porque": "Muestra los pasos básicos de una lista de espera: un formulario sencillo y una página donde apuntarse. Es de otra plataforma, pero te sirve para ver cómo funciona la idea antes de decidir si la quieres usar.",
+                "url": "https://help.kajabi.com/es/articles/get-started/foundations/step-4-build-a-waitlist"
+            }
+        },
+        "respiramarca": {
+            "title": "Marca personal Respira Mujer",
+            "idea": "Un vídeo para estos días de compras y colas: convertir la espera en la caja del súper en una micropausa. En vez de mirar el móvil o resoplar por la cola, aprovechar esos minutos para soltar los hombros, apoyar bien los pies en el suelo y hacer un par de respiraciones lentas. La cola no se va a mover más rápido, pero tú puedes llegar a la caja más tranquila.",
+            "tags": ["Contenido", "La cola como micropausa"],
+            "guion": "GANCHO: \"Si la cola del súper en diciembre te pone el botón rojo, esto es para ti.\"\n\nCUERPO: Amiga mía, ahí estás: el carro lleno, la lista en la cabeza y la de delante pagando con monedas, una a una. Tu cuerpo ya está en modo tigre moderno. Pues hoy te propongo un truco: esa cola es un regalo de dos minutos que nadie te va a pedir que aproveches para nada más. Suelta los hombros, nota los pies en el suelo y haz un par de respiraciones lentas, soltando el aire despacito. Nadie se va a dar cuenta, y tú vas a llegar a la caja con otra cara. No necesitas una hora de meditación: necesitas aprovechar los huecos que ya tienes.\n\nCIERRE: Frase para guardar: la cola no la elijo, cómo la espero sí. ¿En qué otra espera lo vas a probar? Un abrazo con oxígeno.",
+            "referente": {
+                "nombre": "Bernabé Tierno",
+                "porque": "Psicólogo y pedagogo español (1940-2015), autor de más de sesenta libros de psicología práctica para la vida diaria, como «Optimismo vital» o «Aprendo a vivir». Escribía para todo el mundo, sin tecnicismos y con ejercicios sencillos, un estilo que encaja muy bien con tu forma de acercar el autocuidado."
+            },
+            "mensajeWhatsapp": "Una idea para estos días de colas y compras: la próxima vez que te toque esperar, suelta los hombros, apoya bien los pies y respira despacito un par de veces. Esa espera puede ser tu micropausa del día 💛"
+        }
+    }
 }
 ]

@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Hoy una curiosidad sobre ti: a la cabeza le cuesta muy poco quedarse con lo malo del día y bastante más guardar lo bueno. Por eso hay quien propone «saborear»: cuando pase algo agradable, por pequeño que sea (un rayo de sol, una llamada bonita, un café caliente), quedarte unos segundos más ahí, notándolo, antes de pasar a lo siguiente. No es hacer nada nuevo, es no tener prisa por soltar lo que ya está siendo bonito.",
-            "tags": ["Bienestar", "Saborear lo bueno"],
-            "aprendizaje": "Los investigadores Fred Bryant y Joseph Veroff llamaron «saborear» a la capacidad de prestar atención a las experiencias positivas y alargarlas un poco. Y lo mejor: no es un rasgo con el que se nace, es una habilidad que se puede practicar, justo en días tranquilos como estos.",
+            "idea": "Hoy un tema de tu oficio: el silencio que viene justo después de una pregunta. Cuando preguntas al grupo «¿cómo habéis notado la espalda?» y nadie contesta, lo natural es rellenar enseguida con otra pregunta o con la respuesta. Pero esos segundos de silencio no son un fallo de la clase: son el rato en el que cada alumna está mirando hacia dentro para encontrar qué siente.",
+            "tags": ["Oficio", "Esperar tras una pregunta"],
+            "aprendizaje": "La investigadora Mary Budd Rowe estudió en los años 70 cuánto esperaban los docentes después de preguntar y vio que solía ser alrededor de un segundo. Cuando se esperaba unos tres segundos o más, las respuestas eran más pensadas y participaba más gente. Contar mentalmente hasta tres antes de volver a hablar es un truco sencillo para tu próxima clase, cuando llegue.",
             "frase": {
-                "texto": "No estropees lo que tienes deseando lo que no tienes; recuerda que lo que ahora tienes estuvo una vez entre las cosas que solo esperabas.",
-                "autor": "Epicuro, «Sentencias Vaticanas» (35), traducción libre"
+                "texto": "Ir más despacio puede ser una forma de ir más deprisa.",
+                "autor": "Mary Budd Rowe, título de su artículo sobre el tiempo de espera en clase (1986), traducción libre"
             },
             "noticia": {
-                "titulo": "El motor del bienestar: la neurociencia de saborear la vida (ESdiario)",
-                "resumen": "Un artículo divulgativo que explica cómo pararse a disfrutar de pequeños momentos agradables puede ayudar a hacer de contrapeso al estrés del día a día.",
-                "url": "https://www.esdiario.com/sostenibilidad/260808/194969/motor-bienestar-neurociencia-saborear-vida.html"
+                "titulo": "El silencio que incomoda (revista Para el Aula, 2026)",
+                "resumen": "Un artículo de una revista para docentes que defiende que la pausa en clase no es tiempo perdido, sino lo que permite que el aprendizaje se asiente, aunque el silencio nos incomode porque estamos acostumbrados a responder al momento.",
+                "url": "https://www.usfq.edu.ec/sites/default/files/2026-06/pea-58-001.pdf"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Un tema de oficio muy de estas fechas: la última clase antes de las vacaciones de Navidad. Puedes compartir la idea de dedicar unos minutos a que cada alumna se pregunte qué se lleva de este trimestre: algo que ha notado en su cuerpo, algo que ha aprendido o un momento que recuerda. Mirar atrás juntas también es aprender.",
-            "tags": ["Contenido", "Lo que se llevan del trimestre"],
-            "guion": "GANCHO: \"¿Y si la última clase antes de Navidad no fuera solo una clase más?\"\n\nCUERPO: Al final de cada trimestre me gustaba reservar unos minutos para una pregunta sencilla: «¿qué te llevas de estos meses?». Sin presión, cada una para sí o en voz alta si le apetecía. Unas hablaban de dormir mejor, otras de una postura que antes les daba miedo, otras solo de haber tenido un rato para ellas cada semana. Ese momento hacía algo precioso: ellas mismas se daban cuenta de su camino, y no hacía falta que yo se lo contara. Además, a mí me daba pistas de oro para preparar el trimestre siguiente.\n\nCIERRE: ¿Cómo cierras tú el trimestre con tus grupos? Me encantará leerte.",
+            "idea": "Una idea para compartir con otras profesoras: en diciembre todo va lleno de luces, música, compras y ruido. Tu clase puede ser justo lo contrario, un rato con menos estímulos: luz más suave, menos indicaciones seguidas y algún momento sin música. A veces lo que más necesita el grupo no es algo nuevo, sino que le quitemos cosas.",
+            "tags": ["Contenido", "Una clase con menos ruido"],
+            "guion": "GANCHO: \"¿Y si en diciembre tu clase fuera el único sitio sin ruido de la semana?\"\n\nCUERPO: Piensa en cómo llegan tus alumnas estos días: de tiendas con villancicos, del trabajo con prisas, con el móvil vibrando sin parar. Si en clase también hay música alta, explicaciones constantes y cambios rápidos, el cuerpo no encuentra dónde aterrizar. Prueba a bajar un poco la luz, a dar una indicación y dejar que la practiquen sin hablar encima, y a regalar algún minuto en silencio. No es dar menos clase: es dejar espacio para que lo que haces llegue de verdad.\n\nCIERRE: ¿Qué quitarías tú de tu clase para que se respire mejor? Te leo.",
             "referente": {
-                "nombre": "Neus Sanmartí",
-                "porque": "Pedagoga catalana, autora de «10 ideas clave. Evaluar para aprender» (Graó). Defiende que evaluar no es poner nota, sino ayudar a que quien aprende se dé cuenta de su propio camino, con ideas como la autoevaluación. Muy aplicable a una clase de movimiento."
+                "nombre": "Catherine L'Ecuyer",
+                "porque": "Investigadora y divulgadora que vive en España y escribe en español, autora de «Educar en el asombro». Defiende respetar los ritmos de cada persona y advierte de que el exceso de estímulos apaga la capacidad de asombro. Lo plantea pensando en la infancia, pero da mucho que pensar sobre cómo diseñamos una clase de movimiento."
             },
-            "mensajeWhatsapp": "Una idea para la última clase antes de Navidad: regala a tu grupo unos minutos para preguntarse «¿qué me llevo de estos meses?». A veces se dan cuenta de todo lo que han avanzado sin que tengas que decírselo 🌿"
+            "mensajeWhatsapp": "Una idea para estos días tan llenos de ruido: prueba a quitar algo de tu clase en vez de añadir. Un poco menos de música, una indicación menos, un minuto de silencio. A veces es justo lo que el grupo necesita 🌿"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de escribir: intenta explicar Neuroalma en una sola frase con esta forma: «Ayudo a [quién] a [qué cambia en su vida o en sus clases] gracias a [lo que lo hace tuyo]». Escribe dos o tres versiones sin juzgarlas y quédate con la que te suene más a ti. No hace falta que sea la definitiva.",
-            "tags": ["Idea", "Neuroalma en una frase"],
-            "aprendizaje": "Cuando una academia es pequeña, la gente necesita entender en segundos qué ofreces y para quién. Una frase que hable del beneficio (lo que cambia para quien se apunta) y no solo de lo que incluye (sesiones, horas, materiales) se recuerda mucho mejor y te sirve para la bio, los mensajes y cuando alguien te pregunta en persona.",
+            "idea": "Tarea de 10 minutos, solo de pensar y escribir: apunta cinco palabras que te gustaría que alguien usara para describir cómo hablas en Neuroalma (por ejemplo: cercana, clara, con humor, rigurosa...). Luego, al lado de cada una, apunta una palabra que NO quieres que te describa. No hace falta que lo uses ya: es tu pequeña brújula para cuando escribas.",
+            "tags": ["Idea", "Cómo suena Neuroalma"],
+            "aprendizaje": "Cuando una academia es pequeña, la forma de hablar es casi tan importante como lo que ofreces: es lo que hace que alguien sienta que eres tú quien está detrás. Tenerlo apuntado te ahorra dudas cada vez que escribes un mensaje o una publicación, sobre todo en días de poca energía.",
             "recurso": {
-                "titulo": "Guía completa para crear una propuesta de valor única (blog de HubSpot, en español)",
-                "tipo": "artículo",
-                "porque": "Explica qué es una propuesta de valor y propone responder tres preguntas: qué haces, para quién y qué lo hace diferente. Puedes quedarte solo con esa parte, que es la que te sirve para esta tarea.",
-                "url": "https://blog.hubspot.es/marketing/crear-propuesta-de-valor"
+                "titulo": "Qué es la voz de marca y cómo crearla (clase de Platzi, en español)",
+                "tipo": "clase",
+                "porque": "Explica de forma sencilla la diferencia entre la voz (lo que dices, que se mantiene) y el tono (cómo lo dices según el momento), y propone apuntar ejemplos de qué sí escribirías y qué no. Justo lo que necesitas para esta tarea.",
+                "url": "https://platzi.com/cursos/analizar-disenos/que-es-la-voz-de-marca-y-como-crearla/"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 10 minutos, solo de pensar y apuntar: escribe los nombres de las mujeres a las que te gustaría avisar primero cuando Respira Mujer vuelva a abrirse (las que ya lo vieron, alguna amiga, alguien que te preguntó). No tienes que escribirles ni ponerles fecha: solo es tu pequeña «lista de primeras», para tenerla a mano cuando llegue el momento.",
-            "tags": ["Idea", "Tu lista de primeras"],
-            "aprendizaje": "En un lanzamiento pequeño, las primeras plazas casi siempre salen de gente que ya te conoce. Tener apuntado a quién avisar antes que a nadie te ahorra la sensación de empezar de cero y hace que el día de abrir sea mucho más tranquilo.",
+            "idea": "Tarea de 10-15 minutos, en papel: piensa en el PDF de apoyo de Respira Mujer y apunta qué cinco cosas te gustaría que tuviera (por ejemplo, el botón mágico explicado en una frase, el ritual exprés paso a paso, algún mantra...). Solo la lista, sin diseñar nada todavía.",
+            "tags": ["Idea", "Lo que llevará tu PDF"],
+            "aprendizaje": "En una formación pequeña, un PDF corto y bonito ayuda mucho: es lo que las alumnas guardan en el móvil o pegan en la nevera cuando ya no se acuerdan del vídeo. Mejor pocas cosas bien elegidas que un documento largo que nadie abre.",
             "recurso": {
-                "titulo": "Paso 4: crea una lista de espera (centro de ayuda de Kajabi, en español)",
-                "tipo": "guía",
-                "porque": "Muestra los pasos básicos de una lista de espera: un formulario sencillo y una página donde apuntarse. Es de otra plataforma, pero te sirve para ver cómo funciona la idea antes de decidir si la quieres usar.",
-                "url": "https://help.kajabi.com/es/articles/get-started/foundations/step-4-build-a-waitlist"
+                "titulo": "Crear PDF en línea (Canva, en español)",
+                "tipo": "herramienta",
+                "porque": "Cuando quieras darle forma a tu lista, Canva permite diseñar el documento con plantillas y descargarlo como PDF con un botón. Para hoy basta con saber que existe; el diseño puede esperar.",
+                "url": "https://www.canva.com/es_es/crear/crear-pdf/"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo para estos días de compras y colas: convertir la espera en la caja del súper en una micropausa. En vez de mirar el móvil o resoplar por la cola, aprovechar esos minutos para soltar los hombros, apoyar bien los pies en el suelo y hacer un par de respiraciones lentas. La cola no se va a mover más rápido, pero tú puedes llegar a la caja más tranquila.",
-            "tags": ["Contenido", "La cola como micropausa"],
-            "guion": "GANCHO: \"Si la cola del súper en diciembre te pone el botón rojo, esto es para ti.\"\n\nCUERPO: Amiga mía, ahí estás: el carro lleno, la lista en la cabeza y la de delante pagando con monedas, una a una. Tu cuerpo ya está en modo tigre moderno. Pues hoy te propongo un truco: esa cola es un regalo de dos minutos que nadie te va a pedir que aproveches para nada más. Suelta los hombros, nota los pies en el suelo y haz un par de respiraciones lentas, soltando el aire despacito. Nadie se va a dar cuenta, y tú vas a llegar a la caja con otra cara. No necesitas una hora de meditación: necesitas aprovechar los huecos que ya tienes.\n\nCIERRE: Frase para guardar: la cola no la elijo, cómo la espero sí. ¿En qué otra espera lo vas a probar? Un abrazo con oxígeno.",
+            "idea": "Un vídeo cortito sobre la respiración con la mano: abrir una mano y, con el dedo índice de la otra, recorrer el contorno de los dedos, tomando aire al subir y soltándolo al bajar. Cinco respiraciones, una por dedo. Es discreto, se puede hacer en cualquier sitio y a la cabeza le da algo concreto en lo que fijarse.",
+            "tags": ["Contenido", "Respirar con la mano"],
+            "guion": "GANCHO: \"Tienes una herramienta de calma pegada al brazo y seguramente no la estás usando.\"\n\nCUERPO: Amiga mía, abre una mano. Con el dedo índice de la otra, sube por el pulgar mientras tomas aire, y baja por el otro lado mientras lo sueltas despacito. Ahora el siguiente dedo. Y así hasta el meñique: cinco respiraciones, una por dedo. No necesitas apps, ni un cojín, ni media hora libre. Lo puedes hacer en la sala de espera, en el coche aparcado o debajo de la mesa en plena reunión familiar. La cabeza, que siempre quiere estar haciendo algo, tiene un camino que seguir, y mientras tanto tu respiración se va calmando.\n\nCIERRE: Frase para guardar: mi calma cabe en una mano. ¿Dónde lo vas a probar hoy? Un abrazo con oxígeno.",
             "referente": {
-                "nombre": "Bernabé Tierno",
-                "porque": "Psicólogo y pedagogo español (1940-2015), autor de más de sesenta libros de psicología práctica para la vida diaria, como «Optimismo vital» o «Aprendo a vivir». Escribía para todo el mundo, sin tecnicismos y con ejercicios sencillos, un estilo que encaja muy bien con tu forma de acercar el autocuidado."
+                "nombre": "Miriam Subirana",
+                "porque": "Doctora en Bellas Artes por la Universidad de Barcelona, maestra de meditación y autora de libros como «Meditación contemplativa» o «¿Quién manda en tu vida?» (con Ramón Ribalta), que incluyen meditaciones guiadas. Acerca la calma y la presencia a la vida diaria sin complicarla."
             },
-            "mensajeWhatsapp": "Una idea para estos días de colas y compras: la próxima vez que te toque esperar, suelta los hombros, apoya bien los pies y respira despacito un par de veces. Esa espera puede ser tu micropausa del día 💛"
+            "mensajeWhatsapp": "Un truco para estos días: abre una mano y recorre tus dedos con el índice de la otra, tomando aire al subir y soltándolo al bajar. Cinco respiraciones, una por dedo. Tu calma cabe en una mano 💛"
         }
     }
 }

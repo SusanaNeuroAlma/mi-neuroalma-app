@@ -6526,4 +6526,72 @@
         }
     }
 }
+,
+    {
+        "date": "2026-12-12",
+        "zones": {
+            "desarrollo": {
+                "title": "Desarrollo personal",
+                "idea": "Hoy un tema de tu oficio: el silencio que viene justo después de una pregunta. Cuando preguntas al grupo «¿cómo habéis notado la espalda?» y nadie contesta, lo natural es rellenar enseguida con otra pregunta o con la respuesta. Pero esos segundos de silencio no son un fallo de la clase: son el rato en el que cada alumna está mirando hacia dentro para encontrar qué siente.",
+                "tags": ["Oficio", "Esperar tras una pregunta"],
+                "aprendizaje": "La investigadora Mary Budd Rowe estudió en los años 70 cuánto esperaban los docentes después de preguntar y vio que solía ser alrededor de un segundo. Cuando se esperaba unos tres segundos o más, las respuestas eran más pensadas y participaba más gente. Contar mentalmente hasta tres antes de volver a hablar es un truco sencillo para tu próxima clase, cuando llegue.",
+                "frase": {
+                    "texto": "Ir más despacio puede ser una forma de ir más deprisa.",
+                    "autor": "Mary Budd Rowe, título de su artículo sobre el tiempo de espera en clase (1986), traducción libre"
+                },
+                "noticia": {
+                    "titulo": "El silencio que incomoda (revista Para el Aula, 2026)",
+                    "resumen": "Un artículo de una revista para docentes que defiende que la pausa en clase no es tiempo perdido, sino lo que permite que el aprendizaje se asiente, aunque el silencio nos incomode porque estamos acostumbrados a responder al momento.",
+                    "url": "https://www.usfq.edu.ec/sites/default/files/2026-06/pea-58-001.pdf"
+                }
+            },
+            "marca": {
+                "title": "Marca personal",
+                "idea": "Una idea para compartir con otras profesoras: en diciembre todo va lleno de luces, música, compras y ruido. Tu clase puede ser justo lo contrario, un rato con menos estímulos: luz más suave, menos indicaciones seguidas y algún momento sin música. A veces lo que más necesita el grupo no es algo nuevo, sino que le quitemos cosas.",
+                "tags": ["Contenido", "Una clase con menos ruido"],
+                "guion": "GANCHO: \"¿Y si en diciembre tu clase fuera el único sitio sin ruido de la semana?\"\n\nCUERPO: Piensa en cómo llegan tus alumnas estos días: de tiendas con villancicos, del trabajo con prisas, con el móvil vibrando sin parar. Si en clase también hay música alta, explicaciones constantes y cambios rápidos, el cuerpo no encuentra dónde aterrizar. Prueba a bajar un poco la luz, a dar una indicación y dejar que la practiquen sin hablar encima, y a regalar algún minuto en silencio. No es dar menos clase: es dejar espacio para que lo que haces llegue de verdad.\n\nCIERRE: ¿Qué quitarías tú de tu clase para que se respire mejor? Te leo.",
+                "referente": {
+                    "nombre": "Catherine L'Ecuyer",
+                    "porque": "Investigadora y divulgadora que vive en España y escribe en español, autora de «Educar en el asombro». Defiende respetar los ritmos de cada persona y advierte de que el exceso de estímulos apaga la capacidad de asombro. Lo plantea pensando en la infancia, pero da mucho que pensar sobre cómo diseñamos una clase de movimiento."
+                },
+                "mensajeWhatsapp": "Una idea para estos días tan llenos de ruido: prueba a quitar algo de tu clase en vez de añadir. Un poco menos de música, una indicación menos, un minuto de silencio. A veces es justo lo que el grupo necesita 🌿"
+            },
+            "neuroalma": {
+                "title": "Neuroalma",
+                "idea": "Tarea de 10 minutos, solo de pensar y escribir: apunta cinco palabras que te gustaría que alguien usara para describir cómo hablas en Neuroalma (por ejemplo: cercana, clara, con humor, rigurosa...). Luego, al lado de cada una, apunta una palabra que NO quieres que te describa. No hace falta que lo uses ya: es tu pequeña brújula para cuando escribas.",
+                "tags": ["Idea", "Cómo suena Neuroalma"],
+                "aprendizaje": "Cuando una academia es pequeña, la forma de hablar es casi tan importante como lo que ofreces: es lo que hace que alguien sienta que eres tú quien está detrás. Tenerlo apuntado te ahorra dudas cada vez que escribes un mensaje o una publicación, sobre todo en días de poca energía.",
+                "recurso": {
+                    "titulo": "Qué es la voz de marca y cómo crearla (clase de Platzi, en español)",
+                    "tipo": "clase",
+                    "porque": "Explica de forma sencilla la diferencia entre la voz (lo que dices, que se mantiene) y el tono (cómo lo dices según el momento), y propone apuntar ejemplos de qué sí escribirías y qué no. Justo lo que necesitas para esta tarea.",
+                    "url": "https://platzi.com/cursos/analizar-disenos/que-es-la-voz-de-marca-y-como-crearla/"
+                }
+            },
+            "respira": {
+                "title": "Respira Mujer",
+                "idea": "Tarea de 10-15 minutos, en papel: piensa en el PDF de apoyo de Respira Mujer y apunta qué cinco cosas te gustaría que tuviera (por ejemplo, el botón mágico explicado en una frase, el ritual exprés paso a paso, algún mantra...). Solo la lista, sin diseñar nada todavía.",
+                "tags": ["Idea", "Lo que llevará tu PDF"],
+                "aprendizaje": "En una formación pequeña, un PDF corto y bonito ayuda mucho: es lo que las alumnas guardan en el móvil o pegan en la nevera cuando ya no se acuerdan del vídeo. Mejor pocas cosas bien elegidas que un documento largo que nadie abre.",
+                "recurso": {
+                    "titulo": "Crear PDF en línea (Canva, en español)",
+                    "tipo": "herramienta",
+                    "porque": "Cuando quieras darle forma a tu lista, Canva permite diseñar el documento con plantillas y descargarlo como PDF con un botón. Para hoy basta con saber que existe; el diseño puede esperar.",
+                    "url": "https://www.canva.com/es_es/crear/crear-pdf/"
+                }
+            },
+            "respiramarca": {
+                "title": "Marca personal Respira Mujer",
+                "idea": "Un vídeo cortito sobre la respiración con la mano: abrir una mano y, con el dedo índice de la otra, recorrer el contorno de los dedos, tomando aire al subir y soltándolo al bajar. Cinco respiraciones, una por dedo. Es discreto, se puede hacer en cualquier sitio y a la cabeza le da algo concreto en lo que fijarse.",
+                "tags": ["Contenido", "Respirar con la mano"],
+                "guion": "GANCHO: \"Tienes una herramienta de calma pegada al brazo y seguramente no la estás usando.\"\n\nCUERPO: Amiga mía, abre una mano. Con el dedo índice de la otra, sube por el pulgar mientras tomas aire, y baja por el otro lado mientras lo sueltas despacito. Ahora el siguiente dedo. Y así hasta el meñique: cinco respiraciones, una por dedo. No necesitas apps, ni un cojín, ni media hora libre. Lo puedes hacer en la sala de espera, en el coche aparcado o debajo de la mesa en plena reunión familiar. La cabeza, que siempre quiere estar haciendo algo, tiene un camino que seguir, y mientras tanto tu respiración se va calmando.\n\nCIERRE: Frase para guardar: mi calma cabe en una mano. ¿Dónde lo vas a probar hoy? Un abrazo con oxígeno.",
+                "referente": {
+                    "nombre": "Miriam Subirana",
+                    "porque": "Doctora en Bellas Artes por la Universidad de Barcelona, maestra de meditación y autora de libros como «Meditación contemplativa» o «¿Quién manda en tu vida?» (con Ramón Ribalta), que incluyen meditaciones guiadas. Acerca la calma y la presencia a la vida diaria sin complicarla."
+                },
+                "mensajeWhatsapp": "Un truco para estos días: abre una mano y recorre tus dedos con el índice de la otra, tomando aire al subir y soltándolo al bajar. Cinco respiraciones, una por dedo. Tu calma cabe en una mano 💛"
+            }
+        }
+    }
+
 ]

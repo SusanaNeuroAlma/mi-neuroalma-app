@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Hoy una curiosidad para ti: en estas semanas de días cortos es normal que el ánimo vaya un poco más bajo, y no es que estés haciendo nada mal. Un gesto muy sencillo es buscar la luz de la mañana: tomarte el café o el desayuno junto a la ventana más luminosa de la casa, sin prisa y sin hacer nada más. No es un ejercicio ni una tarea, es solo dejar que la luz te encuentre.",
-            "tags": ["Bienestar", "La luz de la mañana"],
-            "aprendizaje": "Tu cerebro tiene un reloj interno que se pone en hora, sobre todo, con la luz que te llega por la mañana. Algunos expertos hablan de que 10 o 20 minutos de luz natural ya pueden ayudar, aunque la ciencia todavía no tiene del todo claro cuánto influye en el ánimo. Aun así, es un regalo pequeño, gratis y que no pide esfuerzo: perfecto para una etapa de recuperación.",
+            "idea": "Hoy algo de tu oficio: cuando das una clase, no solo enseñas posturas o respiraciones, también enseñas tu estado. Si llegas con prisa, el grupo lo nota; si llegas en calma, también. No se trata de llegar siempre perfecta, sino de darte cuenta de cómo llegas, y eso empieza ahora, en tu descanso: cuidarte estos meses también es preparar a la profesora que volverá.",
+            "tags": ["Oficio", "Tu estado también enseña"],
+            "aprendizaje": "Las emociones se contagian en un grupo casi sin palabras: por el tono de voz, el ritmo y la cara de quien guía. Por eso un minuto para ti antes de empezar, aunque solo sea notar cómo estás, no es tiempo perdido: es parte de la clase. Y si un día no llegas bien, decirlo con sencillez también enseña.",
             "frase": {
-                "texto": "La esperanza es esa cosa con plumas que se posa en el alma.",
-                "autor": "Emily Dickinson, poema «Hope is the thing with feathers» (n.º 254 en la numeración de Johnson), traducción libre"
+                "texto": "Si es verdaderamente sabio, no os invitará a entrar en la casa de su sabiduría, sino que os conducirá hasta el umbral de vuestra propia mente.",
+                "autor": "Khalil Gibran, «El profeta» (1923), capítulo «De la enseñanza», traducción libre"
             },
             "noticia": {
-                "titulo": "Por qué estamos más tristes en invierno (Consumer, en español)",
-                "resumen": "Un artículo divulgativo que explica por qué, con los días más cortos del invierno, mucha gente nota el ánimo más bajo.",
-                "url": "https://www.consumer.es/salud/depresion-invierno-por-que-estamos-mas-tristes"
+                "titulo": "Demuestran que las emociones del maestro actúan como un «efecto dominó» en el aula (Ara, junio de 2026)",
+                "resumen": "Una investigación con unos 17.500 estudiantes y más de 650 profesores relaciona el estado emocional del docente con lo que aprenden sus alumnos, sobre todo a través de la calidad de su forma de enseñar. La conclusión: cuidar el bienestar emocional de quien enseña es clave.",
+                "url": "https://es.ara.cat/sociedad/educacion/demuestren-emociones-maestro-actuan-efecto-domino-aula_1_5755016.html"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Una idea para compartir con otras profesoras: empezar la clase preguntando «¿qué tiempo hace hoy dentro de ti?». Sol, nublado, niebla, tormenta... Cada alumna lo piensa en silencio o lo dice en una palabra. Es una forma suave de que cada una se dé cuenta de cómo llega, sin tener que explicar nada, y a ti te da pistas para adaptar la clase.",
-            "tags": ["Contenido", "El tiempo de dentro"],
-            "guion": "GANCHO: \"¿Y si en vez de preguntar «¿qué tal estáis?» preguntaras «¿qué tiempo hace hoy dentro de ti?»?\"\n\nCUERPO: Al «¿qué tal?» casi todo el mundo contesta «bien» en automático. Pero si invitas a tus alumnas a elegir un tiempo, sol, nubes, niebla, lluvia o tormenta, de repente tienen que mirar un segundo hacia dentro. No hace falta que lo cuenten en voz alta: basta con que cada una lo sepa. Y si alguna quiere compartirlo con una palabra, mejor. A ti te ayuda a ver si el grupo viene con energía o necesita una clase más suave. Y al final de la clase puedes volver a preguntar: ¿ha cambiado algo el tiempo?\n\nCIERRE: ¿Qué tiempo hace hoy dentro de ti? Cuéntamelo en una palabra.",
+            "idea": "Una idea para compartir con otras profesoras: el «minuto de antes». Antes de que entre la primera alumna, un minuto solo para ti: sentarte, notar cómo llegas hoy y soltar el aire despacio un par de veces. No para estar perfecta, sino para no empezar la clase arrastrando lo de fuera. El grupo empieza a calmarse con la calma de quien guía.",
+            "tags": ["Contenido", "El minuto de antes"],
+            "guion": "GANCHO: \"¿Tus alumnas llegan aceleradas... o eres tú la que llega acelerada?\"\n\nCUERPO: Muchas veces corremos de un sitio a otro, montamos la sala a toda prisa y empezamos la clase todavía con el corazón en el aparcamiento. Y el grupo lo nota, aunque no digamos nada: las emociones se contagian por la voz, el ritmo y la cara. Por eso te propongo el minuto de antes. Antes de que entre nadie, siéntate, nota cómo estás hoy y suelta el aire despacio un par de veces. No tienes que llegar perfecta. Solo llegar. Porque la primera persona que necesita aterrizar en tu clase eres tú.\n\nCIERRE: ¿Tienes algún ritual antes de empezar a dar clase? Cuéntamelo, que me encanta coleccionarlos.",
             "referente": {
-                "nombre": "Cristina Gutiérrez Lestón",
-                "porque": "Educadora emocional de Barcelona, creadora del método de La Granja y autora de libros como «Entrénalo para la vida». Lleva décadas acompañando a niños y jóvenes a reconocer y gestionar sus emociones con propuestas muy sencillas y prácticas, que inspiran mucho para traer las emociones a una clase de movimiento."
+                "nombre": "Rafael Bisquerra",
+                "porque": "Catedrático emérito de la Universidad de Barcelona y uno de los grandes impulsores de la educación emocional en España, fundador del GROP (Grupo de Investigación en Orientación Psicopedagógica). Su trabajo insiste en que quien enseña necesita cuidar primero sus propias competencias emocionales, algo que encaja de lleno con Neuroalma."
             },
-            "mensajeWhatsapp": "Una pregunta para empezar la semana: ¿qué tiempo hace hoy dentro de ti? Sol, nubes, niebla... No hace falta que lo cuentes, solo que te lo preguntes un momento. A veces darse cuenta ya es un pequeño cambio ☁️"
+            "mensajeWhatsapp": "Una idea pequeñita para quienes guiáis grupos: antes de que entre la primera persona, regálate un minuto solo para ti. Sentarte, notar cómo llegas, soltar el aire despacio. El grupo empieza a calmarse con tu calma 🌿"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de escribir: redacta un mensaje corto de fin de año para tu comunidad de Neuroalma, de tres o cuatro líneas. Dales las gracias por estar ahí, cuéntales en una frase algo que has aprendido este año y deséales un buen descanso. Guárdalo en notas: no hace falta enviarlo hoy, lo mandas cuando te apetezca antes de fin de año.",
-            "tags": ["Idea", "Un gracias de fin de año"],
-            "aprendizaje": "En una comunidad pequeña, un gracias sincero vale más que cualquier promoción. Cerrar el año agradeciendo, sin pedir nada, hace que la gente sienta que importa y que hay una persona real detrás del proyecto. Y dejarlo escrito con calma te evita tener que hacerlo deprisa en plenas fiestas.",
+            "idea": "Tarea de 10 minutos, solo de pensar y escribir: completa esta frase en dos líneas, «Esta comunidad existe para...». Piensa en qué quieres que encuentren ahí las personas que la forman ahora mismo, sin pensar en vender nada. Guárdala en notas: más adelante te servirá como descripción del grupo o como mensaje de bienvenida para quien llegue nuevo.",
+            "tags": ["Idea", "Para qué existe tu comunidad"],
+            "aprendizaje": "Una comunidad pequeña se sostiene mejor cuando todo el mundo sabe para qué está ahí. Tener claro el propósito te ayuda a decidir qué compartir y qué no, y también quita presión: no hace falta publicar mucho, sino publicar cosas que encajen con ese para qué. Y recuerda que hay personas que nunca escriben pero lo leen todo: también forman parte.",
             "recurso": {
-                "titulo": "Frases de Navidad para clientes (blog de Brevo, en español)",
-                "tipo": "artículo",
-                "porque": "Recoge ideas y ejemplos de mensajes de fin de año y propone algo muy útil: combinar un agradecimiento sincero con algo real que haya pasado durante el año. Te puede inspirar el tono, aunque luego lo escribas a tu manera.",
-                "url": "https://www.brevo.com/es/blog/frases-navidad-para-clientes/"
+                "titulo": "Centro de aprendizaje de Comunidades de WhatsApp (página oficial de WhatsApp, en español)",
+                "tipo": "guía",
+                "porque": "Son guías cortas y gratuitas de la propia WhatsApp para quien gestiona un grupo o comunidad: hablan de definir el propósito, poner unas normas sencillas, cómo fomentar la participación y cómo ser una buena administradora.",
+                "url": "https://www.whatsapp.com/communities/learning?lang=es-es"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 10-15 minutos, en papel: elige una sola herramienta de Respira Mujer (por ejemplo, el ritual exprés o el botón mágico) y escribe cómo se la explicarías a una mujer muy cansada en solo tres líneas, con palabras de andar por casa. Si te sobran palabras, quítalas. Te servirá luego para el PDF, para un mensaje o para una sesión en directo.",
-            "tags": ["Idea", "Explicarlo en tres líneas"],
-            "aprendizaje": "Cuando tu público va saturado, la claridad es una forma de cuidado: unas instrucciones sencillas le quitan carga mental en vez de sumarle otra tarea. Si una herramienta se puede explicar en tres líneas, es mucho más probable que la usen de verdad en mitad del caos.",
+            "idea": "Tarea de 10-15 minutos, en papel: imagina la primera sesión en directo del programa y escribe solo dos cosas. Una frase de bienvenida para cuando se conecten y tres preguntas abiertas que te gustaría hacerles (por ejemplo, «¿en qué momento del día notas más el botón rojo?»). Nada de horarios ni de fechas: es solo para ir viendo cómo te gustaría que sonara ese primer encuentro.",
+            "tags": ["Idea", "Las preguntas del primer directo"],
+            "aprendizaje": "En un grupo pequeño en directo, las buenas preguntas valen más que las explicaciones largas. Las preguntas abiertas, de esas que no se contestan con un sí o un no, invitan a cada mujer a mirar su propia vida, y eso hace que lo aprendido en la masterclass grabada se convierta en algo suyo. Tú no tienes que tener todas las respuestas: basta con abrir buenas puertas.",
             "recurso": {
-                "titulo": "3 consejos para organizar un reto con éxito (centro de ayuda de Kajabi, en español)",
-                "tipo": "artículo",
-                "porque": "Aunque habla de retos online, recuerda algo que encaja perfecto con esta tarea: que las instrucciones fáciles de entender reducen la carga mental de quien participa. También te servirá cuando retomes la idea del reto.",
-                "url": "https://help.kajabi.com/es/articles/resources/business-guides/3-tips-for-running-a-successful-challenge-to-grow-your-business"
+                "titulo": "Guía para educadores sobre el uso de Zoom en el aula (Zoom, en español)",
+                "tipo": "guía",
+                "porque": "Es la guía oficial de Zoom en español pensada para quien enseña. Te puede servir para ir familiarizándote con las herramientas que usarás en las sesiones en directo del programa, a tu ritmo y sin prisas.",
+                "url": "https://www.zoom.com/es/industry/education/resources/educator-guide/"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo cortito sobre el «sí» automático de diciembre: la comida de empresa, el amigo invisible, la cena con la familia política, el festival del cole... Antes de decir que sí a otro plan, una respiración con el botón mágico para preguntarte si de verdad quieres o si te sale solo. No se trata de decir que no a todo, sino de elegir.",
-            "tags": ["Contenido", "El sí automático"],
-            "guion": "GANCHO: \"¿Cuántas veces has dicho «sí, claro» este mes antes de pensarlo?\"\n\nCUERPO: Diciembre es el mes del sí automático. Sí a la cena, sí a organizar el amigo invisible, sí a llevar el postre, sí a quedar el sábado aunque estés reventada. Y luego llega el 7 de enero y no sabes ni cómo te llamas. Te propongo algo pequeñito: la próxima vez que te pidan algo, antes de contestar, pulsa tu botón mágico. Toma aire contando cuatro, sostén dos, suéltalo en seis. Y en ese ratito pregúntate: ¿quiero o me sale solo? A veces la respuesta seguirá siendo sí, y está genial. Pero será un sí elegido, no un sí en modo botón rojo.\n\nCIERRE: Frase para guardar: un sí elegido pesa menos. Un abrazo con oxígeno.",
+            "idea": "Un vídeo cortito sobre los hombros pegados a las orejas: esa postura que se nos pone sin darnos cuenta cuando vamos cargadas con el saco invisible. La propuesta es solo darse cuenta varias veces al día y, al soltar el aire despacio con el botón mágico, dejar que los hombros bajen solos, sin forzar nada.",
+            "tags": ["Contenido", "Los hombros en las orejas"],
+            "guion": "GANCHO: \"Ahora mismo, sin moverte: ¿dónde están tus hombros? Spoiler: probablemente cerca de las orejas.\"\n\nCUERPO: Cuando vamos cargadas con mil cosas, el cuerpo se pone en modo escudo sin pedirnos permiso. Los hombros suben, el cuello se tensa y nos pasamos el día así, como si lleváramos el saco invisible colgado de las orejas. No te propongo una tabla de ejercicios ni nada raro. Solo esto: cada vez que te pilles, pulsa tu botón mágico. Toma aire contando cuatro, sostén dos y, al soltarlo despacio en seis, deja que los hombros bajen solos, lo que buenamente quieran bajar. Sin forzar. Es tu cuerpo diciéndote: oye, que esto también lo cargo yo.\n\nCIERRE: Frase para guardar: lo que no sueltas en la cabeza, lo cargas en los hombros. Un abrazo con oxígeno.",
             "referente": {
-                "nombre": "Laura Baena (Club de Malasmadres)",
-                "porque": "Creadora del Club de Malasmadres, una comunidad que habla con mucho humor y sin postureo del agotamiento, la culpa y la falta de tiempo de las mujeres que lo sostienen todo. Su tono cercano y canalla, con mensaje de fondo, conecta mucho con el estilo de Respira Mujer."
+                "nombre": "Samanta Villar",
+                "porque": "Periodista y comunicadora, autora de «La carga mental femenina» (Planeta). Pone palabras, con mucha cercanía y sin dramas, a todo eso que las mujeres llevan en la cabeza y nadie ve, justo el saco invisible del que habla Respira Mujer."
             },
-            "mensajeWhatsapp": "Un pequeño truco para estas semanas de mil planes: antes de decir que sí a algo, una respiración lenta y una pregunta: ¿quiero o me sale solo? Un sí elegido pesa mucho menos 💛"
+            "mensajeWhatsapp": "Una pregunta rápida: ¿dónde están ahora tus hombros? Si andan cerca de las orejas, suelta el aire despacio y déjalos bajar un poquito, sin forzar. Lo que no sueltas en la cabeza, a veces lo cargan los hombros 💛"
         }
     }
 }

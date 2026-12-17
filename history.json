@@ -6658,6 +6658,72 @@
                 "mensajeWhatsapp": "Un pequeño truco para estas semanas de mil planes: antes de decir que sí a algo, una respiración lenta y una pregunta: ¿quiero o me sale solo? Un sí elegido pesa mucho menos 💛"
             }
         }
+    },
+    {
+        "date": "2026-12-16",
+        "zones": {
+            "desarrollo": {
+                "title": "Desarrollo personal",
+                "idea": "Hoy algo de tu oficio: cuando das una clase, no solo enseñas posturas o respiraciones, también enseñas tu estado. Si llegas con prisa, el grupo lo nota; si llegas en calma, también. No se trata de llegar siempre perfecta, sino de darte cuenta de cómo llegas, y eso empieza ahora, en tu descanso: cuidarte estos meses también es preparar a la profesora que volverá.",
+                "tags": ["Oficio", "Tu estado también enseña"],
+                "aprendizaje": "Las emociones se contagian en un grupo casi sin palabras: por el tono de voz, el ritmo y la cara de quien guía. Por eso un minuto para ti antes de empezar, aunque solo sea notar cómo estás, no es tiempo perdido: es parte de la clase. Y si un día no llegas bien, decirlo con sencillez también enseña.",
+                "frase": {
+                    "texto": "Si es verdaderamente sabio, no os invitará a entrar en la casa de su sabiduría, sino que os conducirá hasta el umbral de vuestra propia mente.",
+                    "autor": "Khalil Gibran, «El profeta» (1923), capítulo «De la enseñanza», traducción libre"
+                },
+                "noticia": {
+                    "titulo": "Demuestran que las emociones del maestro actúan como un «efecto dominó» en el aula (Ara, junio de 2026)",
+                    "resumen": "Una investigación con unos 17.500 estudiantes y más de 650 profesores relaciona el estado emocional del docente con lo que aprenden sus alumnos, sobre todo a través de la calidad de su forma de enseñar. La conclusión: cuidar el bienestar emocional de quien enseña es clave.",
+                    "url": "https://es.ara.cat/sociedad/educacion/demuestren-emociones-maestro-actuan-efecto-domino-aula_1_5755016.html"
+                }
+            },
+            "marca": {
+                "title": "Marca personal",
+                "idea": "Una idea para compartir con otras profesoras: el «minuto de antes». Antes de que entre la primera alumna, un minuto solo para ti: sentarte, notar cómo llegas hoy y soltar el aire despacio un par de veces. No para estar perfecta, sino para no empezar la clase arrastrando lo de fuera. El grupo empieza a calmarse con la calma de quien guía.",
+                "tags": ["Contenido", "El minuto de antes"],
+                "guion": "GANCHO: \"¿Tus alumnas llegan aceleradas... o eres tú la que llega acelerada?\"\n\nCUERPO: Muchas veces corremos de un sitio a otro, montamos la sala a toda prisa y empezamos la clase todavía con el corazón en el aparcamiento. Y el grupo lo nota, aunque no digamos nada: las emociones se contagian por la voz, el ritmo y la cara. Por eso te propongo el minuto de antes. Antes de que entre nadie, siéntate, nota cómo estás hoy y suelta el aire despacio un par de veces. No tienes que llegar perfecta. Solo llegar. Porque la primera persona que necesita aterrizar en tu clase eres tú.\n\nCIERRE: ¿Tienes algún ritual antes de empezar a dar clase? Cuéntamelo, que me encanta coleccionarlos.",
+                "referente": {
+                    "nombre": "Rafael Bisquerra",
+                    "porque": "Catedrático emérito de la Universidad de Barcelona y uno de los grandes impulsores de la educación emocional en España, fundador del GROP (Grupo de Investigación en Orientación Psicopedagógica). Su trabajo insiste en que quien enseña necesita cuidar primero sus propias competencias emocionales, algo que encaja de lleno con Neuroalma."
+                },
+                "mensajeWhatsapp": "Una idea pequeñita para quienes guiáis grupos: antes de que entre la primera persona, regálate un minuto solo para ti. Sentarte, notar cómo llegas, soltar el aire despacio. El grupo empieza a calmarse con tu calma 🌿"
+            },
+            "neuroalma": {
+                "title": "Neuroalma",
+                "idea": "Tarea de 10 minutos, solo de pensar y escribir: completa esta frase en dos líneas, «Esta comunidad existe para...». Piensa en qué quieres que encuentren ahí las personas que la forman ahora mismo, sin pensar en vender nada. Guárdala en notas: más adelante te servirá como descripción del grupo o como mensaje de bienvenida para quien llegue nuevo.",
+                "tags": ["Idea", "Para qué existe tu comunidad"],
+                "aprendizaje": "Una comunidad pequeña se sostiene mejor cuando todo el mundo sabe para qué está ahí. Tener claro el propósito te ayuda a decidir qué compartir y qué no, y también quita presión: no hace falta publicar mucho, sino publicar cosas que encajen con ese para qué. Y recuerda que hay personas que nunca escriben pero lo leen todo: también forman parte.",
+                "recurso": {
+                    "titulo": "Centro de aprendizaje de Comunidades de WhatsApp (página oficial de WhatsApp, en español)",
+                    "tipo": "guía",
+                    "porque": "Son guías cortas y gratuitas de la propia WhatsApp para quien gestiona un grupo o comunidad: hablan de definir el propósito, poner unas normas sencillas, cómo fomentar la participación y cómo ser una buena administradora.",
+                    "url": "https://www.whatsapp.com/communities/learning?lang=es-es"
+                }
+            },
+            "respira": {
+                "title": "Respira Mujer",
+                "idea": "Tarea de 10-15 minutos, en papel: imagina la primera sesión en directo del programa y escribe solo dos cosas. Una frase de bienvenida para cuando se conecten y tres preguntas abiertas que te gustaría hacerles (por ejemplo, «¿en qué momento del día notas más el botón rojo?»). Nada de horarios ni de fechas: es solo para ir viendo cómo te gustaría que sonara ese primer encuentro.",
+                "tags": ["Idea", "Las preguntas del primer directo"],
+                "aprendizaje": "En un grupo pequeño en directo, las buenas preguntas valen más que las explicaciones largas. Las preguntas abiertas, de esas que no se contestan con un sí o un no, invitan a cada mujer a mirar su propia vida, y eso hace que lo aprendido en la masterclass grabada se convierta en algo suyo. Tú no tienes que tener todas las respuestas: basta con abrir buenas puertas.",
+                "recurso": {
+                    "titulo": "Guía para educadores sobre el uso de Zoom en el aula (Zoom, en español)",
+                    "tipo": "guía",
+                    "porque": "Es la guía oficial de Zoom en español pensada para quien enseña. Te puede servir para ir familiarizándote con las herramientas que usarás en las sesiones en directo del programa, a tu ritmo y sin prisas.",
+                    "url": "https://www.zoom.com/es/industry/education/resources/educator-guide/"
+                }
+            },
+            "respiramarca": {
+                "title": "Marca personal Respira Mujer",
+                "idea": "Un vídeo cortito sobre los hombros pegados a las orejas: esa postura que se nos pone sin darnos cuenta cuando vamos cargadas con el saco invisible. La propuesta es solo darse cuenta varias veces al día y, al soltar el aire despacio con el botón mágico, dejar que los hombros bajen solos, sin forzar nada.",
+                "tags": ["Contenido", "Los hombros en las orejas"],
+                "guion": "GANCHO: \"Ahora mismo, sin moverte: ¿dónde están tus hombros? Spoiler: probablemente cerca de las orejas.\"\n\nCUERPO: Cuando vamos cargadas con mil cosas, el cuerpo se pone en modo escudo sin pedirnos permiso. Los hombros suben, el cuello se tensa y nos pasamos el día así, como si lleváramos el saco invisible colgado de las orejas. No te propongo una tabla de ejercicios ni nada raro. Solo esto: cada vez que te pilles, pulsa tu botón mágico. Toma aire contando cuatro, sostén dos y, al soltarlo despacio en seis, deja que los hombros bajen solos, lo que buenamente quieran bajar. Sin forzar. Es tu cuerpo diciéndote: oye, que esto también lo cargo yo.\n\nCIERRE: Frase para guardar: lo que no sueltas en la cabeza, lo cargas en los hombros. Un abrazo con oxígeno.",
+                "referente": {
+                    "nombre": "Samanta Villar",
+                    "porque": "Periodista y comunicadora, autora de «La carga mental femenina» (Planeta). Pone palabras, con mucha cercanía y sin dramas, a todo eso que las mujeres llevan en la cabeza y nadie ve, justo el saco invisible del que habla Respira Mujer."
+                },
+                "mensajeWhatsapp": "Una pregunta rápida: ¿dónde están ahora tus hombros? Si andan cerca de las orejas, suelta el aire despacio y déjalos bajar un poquito, sin forzar. Lo que no sueltas en la cabeza, a veces lo cargan los hombros 💛"
+            }
+        }
     }
 
 ]

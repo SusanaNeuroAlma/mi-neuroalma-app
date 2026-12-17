@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Hoy algo de tu oficio: cuando das una clase, no solo enseñas posturas o respiraciones, también enseñas tu estado. Si llegas con prisa, el grupo lo nota; si llegas en calma, también. No se trata de llegar siempre perfecta, sino de darte cuenta de cómo llegas, y eso empieza ahora, en tu descanso: cuidarte estos meses también es preparar a la profesora que volverá.",
-            "tags": ["Oficio", "Tu estado también enseña"],
-            "aprendizaje": "Las emociones se contagian en un grupo casi sin palabras: por el tono de voz, el ritmo y la cara de quien guía. Por eso un minuto para ti antes de empezar, aunque solo sea notar cómo estás, no es tiempo perdido: es parte de la clase. Y si un día no llegas bien, decirlo con sencillez también enseña.",
+            "idea": "Hoy algo para ti: tu cerebro no solo disfruta de lo bueno cuando llega, también mientras lo espera. Tener algo pequeño que te haga ilusión, como una llamada, un libro o un paseo tranquilo cuando te encuentres mejor, ya te da un poco de bienestar ahora. En días de recuperación y paciencia, apuntar dos o tres pequeñas ilusiones puede ser una forma suave de cuidarte.",
+            "tags": ["Bienestar", "La ilusión de esperar"],
+            "aprendizaje": "Los sistemas de recompensa del cerebro se activan ya con la expectativa de algo agradable, no solo con el momento en sí. Por eso esperar con ilusión puede ser casi tan bonito como vivirlo. El matiz importante: que la ilusión te acompañe sin sacarte del presente; sirve como lucecita, no como sala de espera.",
             "frase": {
-                "texto": "Si es verdaderamente sabio, no os invitará a entrar en la casa de su sabiduría, sino que os conducirá hasta el umbral de vuestra propia mente.",
-                "autor": "Khalil Gibran, «El profeta» (1923), capítulo «De la enseñanza», traducción libre"
+                "texto": "Se disfruta menos de lo que se obtiene que de lo que se espera.",
+                "autor": "Jean-Jacques Rousseau, «Julia, o la nueva Eloísa» (parte VI, carta VIII), traducción libre"
             },
             "noticia": {
-                "titulo": "Demuestran que las emociones del maestro actúan como un «efecto dominó» en el aula (Ara, junio de 2026)",
-                "resumen": "Una investigación con unos 17.500 estudiantes y más de 650 profesores relaciona el estado emocional del docente con lo que aprenden sus alumnos, sobre todo a través de la calidad de su forma de enseñar. La conclusión: cuidar el bienestar emocional de quien enseña es clave.",
-                "url": "https://es.ara.cat/sociedad/educacion/demuestren-emociones-maestro-actuan-efecto-domino-aula_1_5755016.html"
+                "titulo": "¿Planificar te hace feliz? La ciencia lo confirma (KCH Comunicación)",
+                "resumen": "El artículo explica que prever eventos agradables activa zonas del cerebro relacionadas con el bienestar, y que esa espera podría ser casi tan gratificante como el propio evento. También advierte que conviene distinguir entre ilusionarse con planes y quedarse atrapada en el futuro.",
+                "url": "https://kchcomunicacion.com/?p=449294"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Una idea para compartir con otras profesoras: el «minuto de antes». Antes de que entre la primera alumna, un minuto solo para ti: sentarte, notar cómo llegas hoy y soltar el aire despacio un par de veces. No para estar perfecta, sino para no empezar la clase arrastrando lo de fuera. El grupo empieza a calmarse con la calma de quien guía.",
-            "tags": ["Contenido", "El minuto de antes"],
-            "guion": "GANCHO: \"¿Tus alumnas llegan aceleradas... o eres tú la que llega acelerada?\"\n\nCUERPO: Muchas veces corremos de un sitio a otro, montamos la sala a toda prisa y empezamos la clase todavía con el corazón en el aparcamiento. Y el grupo lo nota, aunque no digamos nada: las emociones se contagian por la voz, el ritmo y la cara. Por eso te propongo el minuto de antes. Antes de que entre nadie, siéntate, nota cómo estás hoy y suelta el aire despacio un par de veces. No tienes que llegar perfecta. Solo llegar. Porque la primera persona que necesita aterrizar en tu clase eres tú.\n\nCIERRE: ¿Tienes algún ritual antes de empezar a dar clase? Cuéntamelo, que me encanta coleccionarlos.",
+            "idea": "Una idea de oficio para compartir con otras profesoras: terminar la clase dejando algo que esperar. Al despedir al grupo, adelantar en una frase lo que haréis la próxima vez («el próximo día jugaremos con el equilibrio»). Esa pequeña expectativa despierta curiosidad, ayuda a que vuelvan con ganas y hace que la clase se sienta como un camino, no como sesiones sueltas.",
+            "tags": ["Contenido", "Dejar algo que esperar"],
+            "guion": "GANCHO: \"¿Cómo terminas tus clases? Porque los últimos treinta segundos pueden hacer que tus alumnas vuelvan con ganas.\"\n\nCUERPO: Al cerebro le encanta esperar algo bueno: la ilusión de lo que viene ya despierta curiosidad y ganas. Y eso en clase lo podemos usar a nuestro favor. Te propongo una cosa muy sencilla: antes de despedirte, adelanta en una sola frase lo que haréis el próximo día. Sin destripar nada, solo una pista: «la semana que viene vamos a descubrir qué pasa cuando respiramos más despacio». Así tu grupo se va con una pequeña pregunta en la cabeza, y la clase deja de ser una sesión suelta para convertirse en un camino que recorréis juntas.\n\nCIERRE: ¿Tú cómo cierras tus clases? Cuéntamelo, que me encanta aprender de otras profes.",
             "referente": {
-                "nombre": "Rafael Bisquerra",
-                "porque": "Catedrático emérito de la Universidad de Barcelona y uno de los grandes impulsores de la educación emocional en España, fundador del GROP (Grupo de Investigación en Orientación Psicopedagógica). Su trabajo insiste en que quien enseña necesita cuidar primero sus propias competencias emocionales, algo que encaja de lleno con Neuroalma."
+                "nombre": "Ana Ibáñez",
+                "porque": "Divulgadora española de neurociencia aplicada, autora de «Neurociencia para la vida real» (Planeta) y de «Sorprende a tu mente». Explica de forma práctica y cercana cómo funciona el cerebro en el día a día, una buena fuente de ideas sencillas para llevar la neurociencia a tus clases."
             },
-            "mensajeWhatsapp": "Una idea pequeñita para quienes guiáis grupos: antes de que entre la primera persona, regálate un minuto solo para ti. Sentarte, notar cómo llegas, soltar el aire despacio. El grupo empieza a calmarse con tu calma 🌿"
+            "mensajeWhatsapp": "Una idea pequeñita para vuestras clases: antes de despedir al grupo, dadles una pista de lo que haréis el próximo día. Al cerebro le encanta esperar algo bueno, y es una forma bonita de que vuelvan con curiosidad 🌱"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de pensar y escribir: completa esta frase en dos líneas, «Esta comunidad existe para...». Piensa en qué quieres que encuentren ahí las personas que la forman ahora mismo, sin pensar en vender nada. Guárdala en notas: más adelante te servirá como descripción del grupo o como mensaje de bienvenida para quien llegue nuevo.",
-            "tags": ["Idea", "Para qué existe tu comunidad"],
-            "aprendizaje": "Una comunidad pequeña se sostiene mejor cuando todo el mundo sabe para qué está ahí. Tener claro el propósito te ayuda a decidir qué compartir y qué no, y también quita presión: no hace falta publicar mucho, sino publicar cosas que encajen con ese para qué. Y recuerda que hay personas que nunca escriben pero lo leen todo: también forman parte.",
+            "idea": "Tarea de 10 minutos, solo de pensar y escribir: empieza tu «banco de historias». Anota en tus notas tres momentos de tus clases que te enseñaron algo sobre el cerebro, las emociones o el grupo. Solo un título corto para cada uno, sin desarrollarlos. Más adelante, esas historias serán oro para tus sesiones en directo y para tus publicaciones.",
+            "tags": ["Idea", "Tu banco de historias"],
+            "aprendizaje": "En una academia online, las historias reales de quien enseña conectan mucho más que las explicaciones teóricas: ayudan a que la gente recuerde la idea y a que confíe en ti. No hace falta que sean historias espectaculares; las pequeñas, con alguna duda o algún tropiezo incluido, suelen ser las que más llegan.",
             "recurso": {
-                "titulo": "Centro de aprendizaje de Comunidades de WhatsApp (página oficial de WhatsApp, en español)",
-                "tipo": "guía",
-                "porque": "Son guías cortas y gratuitas de la propia WhatsApp para quien gestiona un grupo o comunidad: hablan de definir el propósito, poner unas normas sencillas, cómo fomentar la participación y cómo ser una buena administradora.",
-                "url": "https://www.whatsapp.com/communities/learning?lang=es-es"
+                "titulo": "Cómo conectar con tu audiencia y volverte inolvidable con tu marca personal (blog de Platzi, en español)",
+                "tipo": "artículo",
+                "porque": "Presenta el storytelling como una forma de conectar emocionalmente con tu audiencia y recomienda que tus historias tengan relación con tu actividad profesional, justo lo que buscas con tu banco de historias.",
+                "url": "https://platzi.com/blog/storytelling-conectar-con-audiencia/"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 10-15 minutos, en papel: imagina la primera sesión en directo del programa y escribe solo dos cosas. Una frase de bienvenida para cuando se conecten y tres preguntas abiertas que te gustaría hacerles (por ejemplo, «¿en qué momento del día notas más el botón rojo?»). Nada de horarios ni de fechas: es solo para ir viendo cómo te gustaría que sonara ese primer encuentro.",
-            "tags": ["Idea", "Las preguntas del primer directo"],
-            "aprendizaje": "En un grupo pequeño en directo, las buenas preguntas valen más que las explicaciones largas. Las preguntas abiertas, de esas que no se contestan con un sí o un no, invitan a cada mujer a mirar su propia vida, y eso hace que lo aprendido en la masterclass grabada se convierta en algo suyo. Tú no tienes que tener todas las respuestas: basta con abrir buenas puertas.",
+            "idea": "Tarea de 10-15 minutos, en papel: imagina la víspera de la primera sesión en directo del programa y escribe el mensaje que te gustaría que recibieran esas mujeres. Algo corto y cálido que les haga ilusión conectarse, con una pista de lo que vivirán juntas. Sin fechas ni horarios: es solo para ir encontrando el tono de ese primer «mañana nos vemos».",
+            "tags": ["Idea", "El mensaje de la víspera"],
+            "aprendizaje": "Un buen recordatorio no es solo un aviso para que nadie se olvide: también es la primera experiencia del programa. Si llega con calidez y despierta un poquito de ilusión, las mujeres llegan a la sesión con más ganas y menos sensación de «una tarea más». Con los datos justos y un toque tuyo, basta.",
             "recurso": {
-                "titulo": "Guía para educadores sobre el uso de Zoom en el aula (Zoom, en español)",
+                "titulo": "Cómo escribir un correo de recordatorio de evento (Mailchimp, en español)",
                 "tipo": "guía",
-                "porque": "Es la guía oficial de Zoom en español pensada para quien enseña. Te puede servir para ir familiarizándote con las herramientas que usarás en las sesiones en directo del programa, a tu ritmo y sin prisas.",
-                "url": "https://www.zoom.com/es/industry/education/resources/educator-guide/"
+                "porque": "Explica cuándo conviene enviar los recordatorios de un evento, por ejemplo uno con antelación y otro poco antes de empezar, y qué datos esenciales incluir para no abrumar. Te servirá como base para adaptarlo a tu estilo.",
+                "url": "https://mailchimp.com/es/resources/event-reminder-email/"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo cortito sobre los hombros pegados a las orejas: esa postura que se nos pone sin darnos cuenta cuando vamos cargadas con el saco invisible. La propuesta es solo darse cuenta varias veces al día y, al soltar el aire despacio con el botón mágico, dejar que los hombros bajen solos, sin forzar nada.",
-            "tags": ["Contenido", "Los hombros en las orejas"],
-            "guion": "GANCHO: \"Ahora mismo, sin moverte: ¿dónde están tus hombros? Spoiler: probablemente cerca de las orejas.\"\n\nCUERPO: Cuando vamos cargadas con mil cosas, el cuerpo se pone en modo escudo sin pedirnos permiso. Los hombros suben, el cuello se tensa y nos pasamos el día así, como si lleváramos el saco invisible colgado de las orejas. No te propongo una tabla de ejercicios ni nada raro. Solo esto: cada vez que te pilles, pulsa tu botón mágico. Toma aire contando cuatro, sostén dos y, al soltarlo despacio en seis, deja que los hombros bajen solos, lo que buenamente quieran bajar. Sin forzar. Es tu cuerpo diciéndote: oye, que esto también lo cargo yo.\n\nCIERRE: Frase para guardar: lo que no sueltas en la cabeza, lo cargas en los hombros. Un abrazo con oxígeno.",
+            "idea": "Un vídeo cortito sobre las pequeñas ilusiones: cuando vamos a mil, solo miramos la lista de pendientes y se nos olvida tener algo bonito que esperar. La propuesta es apuntar una pequeña ilusión para esta semana, algo que solo sea para ti, aunque sean diez minutos con un café caliente. Esperarla ya es un respiro.",
+            "tags": ["Contenido", "Una pequeña ilusión"],
+            "guion": "GANCHO: \"¿Qué estás esperando esta semana con ilusión? Y no vale decir «que se acabe».\"\n\nCUERPO: Amiga mía, cuando vas en modo botón rojo constante, tu semana es una lista de cosas que hacer, recoger y recordar. Y se nos olvida algo muy sencillo: al cerebro le sienta genial tener algo bonito que esperar. No hablo de un viaje a Bali. Hablo de diez minutos con tu café caliente, de esa serie que te gusta, de una llamada con tu amiga. Algo pequeño y solo para ti. Apúntalo, ponle día y defiéndelo como si fuera una cita importante. Porque lo es. Y lo mejor: no solo lo disfrutas cuando llega, también mientras lo esperas.\n\nCIERRE: Frase para guardar: entre tanta lista de pendientes, apúntate también una ilusión. Un abrazo con oxígeno.",
             "referente": {
-                "nombre": "Samanta Villar",
-                "porque": "Periodista y comunicadora, autora de «La carga mental femenina» (Planeta). Pone palabras, con mucha cercanía y sin dramas, a todo eso que las mujeres llevan en la cabeza y nadie ve, justo el saco invisible del que habla Respira Mujer."
+                "nombre": "Elizabeth Clapés (@esmipsicologa)",
+                "porque": "Psicóloga y divulgadora española de salud mental, autora de libros como «Querida yo: tenemos que hablar» y «Hasta que te caigas bien». Habla con mucha cercanía de autoestima y de aprender a tratarse mejor, algo muy en sintonía con el «volver a ti» de Respira Mujer."
             },
-            "mensajeWhatsapp": "Una pregunta rápida: ¿dónde están ahora tus hombros? Si andan cerca de las orejas, suelta el aire despacio y déjalos bajar un poquito, sin forzar. Lo que no sueltas en la cabeza, a veces lo cargan los hombros 💛"
+            "mensajeWhatsapp": "Una pregunta para hoy: ¿qué pequeña cosa te hace ilusión esta semana? Si no tienes ninguna, regálate una: diez minutos con un café caliente, una llamada, un paseo. Esperarla ya es un respiro 💛"
         }
     }
 }

@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Hoy algo para ti: tu cerebro no solo disfruta de lo bueno cuando llega, también mientras lo espera. Tener algo pequeño que te haga ilusión, como una llamada, un libro o un paseo tranquilo cuando te encuentres mejor, ya te da un poco de bienestar ahora. En días de recuperación y paciencia, apuntar dos o tres pequeñas ilusiones puede ser una forma suave de cuidarte.",
-            "tags": ["Bienestar", "La ilusión de esperar"],
-            "aprendizaje": "Los sistemas de recompensa del cerebro se activan ya con la expectativa de algo agradable, no solo con el momento en sí. Por eso esperar con ilusión puede ser casi tan bonito como vivirlo. El matiz importante: que la ilusión te acompañe sin sacarte del presente; sirve como lucecita, no como sala de espera.",
+            "idea": "Una idea de tu oficio para pensar con calma: cuando una alumna se queda dormida en la relajación final, no es que la clase haya fallado. Muchas veces es la primera vez en todo el día que su cuerpo se siente lo bastante seguro como para soltar. Lo bonito es acompañar ese momento sin prisa, y por ahora basta con pensarlo, sin más.",
+            "tags": ["Oficio", "Cuando alguien se duerme en la relajación"],
+            "aprendizaje": "Despertar de golpe de un sueño profundo deja la cabeza más lenta durante un rato. Por eso ayuda avisar un par de minutos antes de terminar, subir la voz poco a poco y proponer movimientos muy pequeños, como mover los dedos o respirar más hondo, antes de incorporarse. Y si alguien se ha dormido, se le puede llamar suavemente por su nombre, sin bromas delante del grupo.",
             "frase": {
-                "texto": "Se disfruta menos de lo que se obtiene que de lo que se espera.",
-                "autor": "Jean-Jacques Rousseau, «Julia, o la nueva Eloísa» (parte VI, carta VIII), traducción libre"
+                "texto": "Bien haya el que inventó el sueño, capa que cubre todos los humanos pensamientos.",
+                "autor": "Miguel de Cervantes, «Don Quijote de la Mancha» (segunda parte, capítulo 68), palabras de Sancho Panza"
             },
             "noticia": {
-                "titulo": "¿Planificar te hace feliz? La ciencia lo confirma (KCH Comunicación)",
-                "resumen": "El artículo explica que prever eventos agradables activa zonas del cerebro relacionadas con el bienestar, y que esa espera podría ser casi tan gratificante como el propio evento. También advierte que conviene distinguir entre ilusionarse con planes y quedarse atrapada en el futuro.",
-                "url": "https://kchcomunicacion.com/?p=449294"
+                "titulo": "Inercia del sueño revela que el cerebro recupera sus funciones a diferentes velocidades después de despertar (ConsultorSalud)",
+                "resumen": "Un estudio de la Universidad Tecnológica de Kochi (Japón), publicado en Communications Biology, encontró que despertar desde el sueño profundo hace más lenta la recuperación de la memoria de trabajo, y que algunas señales del cerebro siguen alteradas un rato después.",
+                "url": "https://consultorsalud.com/inercia-del-sueno-recuperacion-cerebral/"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Una idea de oficio para compartir con otras profesoras: terminar la clase dejando algo que esperar. Al despedir al grupo, adelantar en una frase lo que haréis la próxima vez («el próximo día jugaremos con el equilibrio»). Esa pequeña expectativa despierta curiosidad, ayuda a que vuelvan con ganas y hace que la clase se sienta como un camino, no como sesiones sueltas.",
-            "tags": ["Contenido", "Dejar algo que esperar"],
-            "guion": "GANCHO: \"¿Cómo terminas tus clases? Porque los últimos treinta segundos pueden hacer que tus alumnas vuelvan con ganas.\"\n\nCUERPO: Al cerebro le encanta esperar algo bueno: la ilusión de lo que viene ya despierta curiosidad y ganas. Y eso en clase lo podemos usar a nuestro favor. Te propongo una cosa muy sencilla: antes de despedirte, adelanta en una sola frase lo que haréis el próximo día. Sin destripar nada, solo una pista: «la semana que viene vamos a descubrir qué pasa cuando respiramos más despacio». Así tu grupo se va con una pequeña pregunta en la cabeza, y la clase deja de ser una sesión suelta para convertirse en un camino que recorréis juntas.\n\nCIERRE: ¿Tú cómo cierras tus clases? Cuéntamelo, que me encanta aprender de otras profes.",
+            "idea": "Una idea de oficio para compartir con otras profesoras: qué hacer cuando alguien se duerme en la relajación final. En vez de verlo como un problema, se puede leer como una señal de que el grupo se siente seguro, y cuidar mucho la forma de volver: avisar antes, subir la voz poco a poco y dejar que cada una se incorpore a su ritmo.",
+            "tags": ["Contenido", "Volver despacio de la relajación"],
+            "guion": "GANCHO: \"Si alguien se duerme en tu relajación final, enhorabuena: has hecho algo bien.\"\n\nCUERPO: Muchas de nuestras alumnas llegan a clase sin haber parado ni un minuto en todo el día. Cuando por fin se tumban y se sienten a salvo, el cuerpo aprovecha. Lo importante no es que se duerman, es cómo las despertamos. Si alguien sale de un sueño profundo de golpe, su cabeza tarda un rato en volver. Así que avisa un par de minutos antes de terminar, sube la voz poco a poco y propón movimientos pequeñitos, como mover los dedos o estirarse, antes de incorporarse. Y si hace falta, llama a esa persona suavemente por su nombre, sin bromas delante del grupo.\n\nCIERRE: ¿A ti también se te duerme alguien en la relajación? Cuéntame cómo lo vives.",
             "referente": {
-                "nombre": "Ana Ibáñez",
-                "porque": "Divulgadora española de neurociencia aplicada, autora de «Neurociencia para la vida real» (Planeta) y de «Sorprende a tu mente». Explica de forma práctica y cercana cómo funciona el cerebro en el día a día, una buena fuente de ideas sencillas para llevar la neurociencia a tus clases."
+                "nombre": "M. Ángeles Bonmatí",
+                "porque": "Investigadora española especializada en el sueño y autora de «Que nada te quite el sueño». Explica en español cómo funciona el descanso, una buena fuente para entender qué pasa en el cuerpo de tus alumnas cuando por fin se relajan."
             },
-            "mensajeWhatsapp": "Una idea pequeñita para vuestras clases: antes de despedir al grupo, dadles una pista de lo que haréis el próximo día. Al cerebro le encanta esperar algo bueno, y es una forma bonita de que vuelvan con curiosidad 🌱"
+            "mensajeWhatsapp": "Una reflexión para vuestras clases: si alguien se duerme en la relajación final, no os preocupéis. A veces es el único momento del día en que su cuerpo se siente seguro para soltar. Lo que sí podemos cuidar es la vuelta: avisar antes y despertar despacito 🌙"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10 minutos, solo de pensar y escribir: empieza tu «banco de historias». Anota en tus notas tres momentos de tus clases que te enseñaron algo sobre el cerebro, las emociones o el grupo. Solo un título corto para cada uno, sin desarrollarlos. Más adelante, esas historias serán oro para tus sesiones en directo y para tus publicaciones.",
-            "tags": ["Idea", "Tu banco de historias"],
-            "aprendizaje": "En una academia online, las historias reales de quien enseña conectan mucho más que las explicaciones teóricas: ayudan a que la gente recuerde la idea y a que confíe en ti. No hace falta que sean historias espectaculares; las pequeñas, con alguna duda o algún tropiezo incluido, suelen ser las que más llegan.",
+            "idea": "Tarea de 10 minutos, solo de pensar y escribir: apunta tres posibles preguntas para abrir la primera sesión en directo de Neuroalma, de esas que rompen el hielo y ayudan a que cada profesional se presente sin sentirse examinada. Por ejemplo: «¿qué te trajo a enseñar movimiento?». No hace falta elegir ninguna todavía.",
+            "tags": ["Idea", "Preguntas para romper el hielo"],
+            "aprendizaje": "En una formación online, los primeros minutos marcan el clima de todo el grupo. Una pregunta sencilla y abierta, que todas puedan contestar sin preparar nada, ayuda a que la gente se escuche, se ponga cara y se sienta parte de algo. Con grupos pequeños funcionan mejor las preguntas abiertas que los juegos rápidos.",
             "recurso": {
-                "titulo": "Cómo conectar con tu audiencia y volverte inolvidable con tu marca personal (blog de Platzi, en español)",
+                "titulo": "Icebreakers: 110+ preguntas y dinámicas para equipos (Asana, en español)",
                 "tipo": "artículo",
-                "porque": "Presenta el storytelling como una forma de conectar emocionalmente con tu audiencia y recomienda que tus historias tengan relación con tu actividad profesional, justo lo que buscas con tu banco de historias.",
-                "url": "https://platzi.com/blog/storytelling-conectar-con-audiencia/"
+                "porque": "Recoge muchas preguntas para romper el hielo y comenta que las preguntas abiertas van mejor con grupos pequeños y que el chat funciona bien en videollamadas. Está pensado para equipos de trabajo, así que quédate con las preguntas que encajen con tu estilo.",
+                "url": "https://asana.com/es/resources/icebreaker-questions-team-building"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 10-15 minutos, en papel: imagina la víspera de la primera sesión en directo del programa y escribe el mensaje que te gustaría que recibieran esas mujeres. Algo corto y cálido que les haga ilusión conectarse, con una pista de lo que vivirán juntas. Sin fechas ni horarios: es solo para ir encontrando el tono de ese primer «mañana nos vemos».",
-            "tags": ["Idea", "El mensaje de la víspera"],
-            "aprendizaje": "Un buen recordatorio no es solo un aviso para que nadie se olvide: también es la primera experiencia del programa. Si llega con calidez y despierta un poquito de ilusión, las mujeres llegan a la sesión con más ganas y menos sensación de «una tarea más». Con los datos justos y un toque tuyo, basta.",
+            "idea": "Tarea de 10-15 minutos, sin pantalla larga: haz una lista con las meditaciones y audios que ya tienes y, al lado de cada uno, escribe en una línea qué sentiría una mujer agotada al recibirlo como regalo. Te servirá para elegir más adelante el bonus de acción rápida, sin decidir nada hoy.",
+            "tags": ["Idea", "Elegir el regalo"],
+            "aprendizaje": "Un buen bonus no es el que más cosas añade, sino el que ayuda a conseguir antes lo que promete el programa. Si Respira Mujer promete volver a ti, el regalo ideal es algo que se pueda usar desde el primer día, corto y fácil, no un material más que se quede pendiente.",
             "recurso": {
-                "titulo": "Cómo escribir un correo de recordatorio de evento (Mailchimp, en español)",
+                "titulo": "Cómo crear un curso online (blog de Shopify, en español)",
                 "tipo": "guía",
-                "porque": "Explica cuándo conviene enviar los recordatorios de un evento, por ejemplo uno con antelación y otro poco antes de empezar, y qué datos esenciales incluir para no abrumar. Te servirá como base para adaptarlo a tu estilo.",
-                "url": "https://mailchimp.com/es/resources/event-reminder-email/"
+                "porque": "Guía general en español sobre crear y vender un curso online. No va solo de bonus, pero te ayuda a ver tu programa completo y a pensar qué extras tienen sentido para tu alumna.",
+                "url": "https://www.shopify.com/es/blog/crear-curso-online"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo cortito sobre las pequeñas ilusiones: cuando vamos a mil, solo miramos la lista de pendientes y se nos olvida tener algo bonito que esperar. La propuesta es apuntar una pequeña ilusión para esta semana, algo que solo sea para ti, aunque sean diez minutos con un café caliente. Esperarla ya es un respiro.",
-            "tags": ["Contenido", "Una pequeña ilusión"],
-            "guion": "GANCHO: \"¿Qué estás esperando esta semana con ilusión? Y no vale decir «que se acabe».\"\n\nCUERPO: Amiga mía, cuando vas en modo botón rojo constante, tu semana es una lista de cosas que hacer, recoger y recordar. Y se nos olvida algo muy sencillo: al cerebro le sienta genial tener algo bonito que esperar. No hablo de un viaje a Bali. Hablo de diez minutos con tu café caliente, de esa serie que te gusta, de una llamada con tu amiga. Algo pequeño y solo para ti. Apúntalo, ponle día y defiéndelo como si fuera una cita importante. Porque lo es. Y lo mejor: no solo lo disfrutas cuando llega, también mientras lo esperas.\n\nCIERRE: Frase para guardar: entre tanta lista de pendientes, apúntate también una ilusión. Un abrazo con oxígeno.",
+            "idea": "Un vídeo cortito sobre la lista de lo que ya has hecho: las mujeres que van a mil se acuestan repasando lo que les falta y nunca lo que han conseguido. La propuesta es, por la noche, apuntar tres cosas que sí has hecho hoy, aunque sean pequeñas. Es una forma suave de bajar del modo botón rojo antes de dormir.",
+            "tags": ["Contenido", "La lista de lo que ya has hecho"],
+            "guion": "GANCHO: \"¿Te vas a la cama repasando todo lo que te ha quedado por hacer? Pues hoy vamos a darle la vuelta a esa lista.\"\n\nCUERPO: Amiga mía, tu cabeza es una experta en pendientes: el correo sin contestar, la compra, la llamada que se te pasó. Pero de todo lo que sí has hecho, ni una palabra. Y así es imposible sentir que llegas a algo. Te propongo un gesto de un minuto: esta noche, antes de dormir, apunta tres cosas que sí has hecho hoy. Vale todo: has preparado la cena, has escuchado a tu hija, has respirado antes de contestar. No es para ponerte medallas, es para que tu sistema nervioso se entere de que el día ya ha terminado.\n\nCIERRE: Frase para guardar: no estás llegando tarde a todo, estás haciendo muchísimo. Un abrazo con oxígeno.",
             "referente": {
-                "nombre": "Elizabeth Clapés (@esmipsicologa)",
-                "porque": "Psicóloga y divulgadora española de salud mental, autora de libros como «Querida yo: tenemos que hablar» y «Hasta que te caigas bien». Habla con mucha cercanía de autoestima y de aprender a tratarse mejor, algo muy en sintonía con el «volver a ti» de Respira Mujer."
+                "nombre": "Raquel Marín",
+                "porque": "Neurocientífica española que divulga sobre el cerebro y el sueño, con atención especial a cómo afectan a las mujeres. Te puede inspirar para hablar con base científica, y a la vez cercana, de descanso y bienestar femenino."
             },
-            "mensajeWhatsapp": "Una pregunta para hoy: ¿qué pequeña cosa te hace ilusión esta semana? Si no tienes ninguna, regálate una: diez minutos con un café caliente, una llamada, un paseo. Esperarla ya es un respiro 💛"
+            "mensajeWhatsapp": "Un pequeño gesto para esta noche: antes de dormir, apunta tres cosas que sí has hecho hoy. Aunque sean pequeñas. No estás llegando tarde a todo, estás haciendo muchísimo 💛"
         }
     }
 }

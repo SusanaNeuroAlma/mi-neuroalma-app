@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Una curiosidad sobre ti para estos días de fiestas: a muchas personas que siempre cuidan les cuesta muchísimo dejarse cuidar. Recibir ayuda también es una forma de descansar, y en plena recuperación es casi parte del tratamiento del alma. Hoy solo date permiso para decir que sí a un pequeño ofrecimiento, sin dar explicaciones.",
-            "tags": ["Bienestar", "Dejarse ayudar"],
-            "aprendizaje": "Un estudio de Xuan Zhao y Nicholas Epley, publicado en la revista Psychological Science, vio que quienes piden ayuda suelen pensar que los demás estarán menos dispuestos a echar una mano de lo que realmente están. Además, quien ayuda muchas veces se siente bien después. Pedir no es molestar tanto como imaginamos.",
+            "idea": "Una idea de tu oficio para cuando vuelvas: en invierno el grupo llega distinto, con el cuerpo frío, menos luz en el día y más cansancio acumulado. Una clase de invierno puede empezar más despacio y con más acogida, como quien enciende la chimenea antes de sentarse. Hoy solo piensa, sin prisa, cómo te gustaría recibir a tus alumnas en una tarde fría.",
+            "tags": ["Oficio", "Las clases de invierno"],
+            "aprendizaje": "En la medicina tradicional china, de donde bebe el taichí, el invierno se asocia al agua y al recogimiento: es la estación de guardar energía, no de gastarla. Puedes usar esa imagen en tus clases para dar permiso a bajar el ritmo sin que nadie lo viva como hacer menos.",
             "frase": {
-                "texto": "Ningún hombre es una isla, completo en sí mismo.",
-                "autor": "John Donne, «Devociones para circunstancias emergentes» (1624), meditación XVII, escrita mientras se recuperaba de una enfermedad grave, traducción libre"
+                "texto": "Si llega el invierno, ¿puede estar lejos la primavera?",
+                "autor": "Percy Bysshe Shelley, «Oda al viento del oeste» (1819), último verso, traducción libre"
             },
             "noticia": {
-                "titulo": "«Necesitar apoyo no nos hace menos capaces»: cómo pedir ayuda sin sentirnos culpables, según un psicólogo (elDiario.es)",
-                "resumen": "Un psicólogo explica en elDiario.es cómo pedir ayuda sin sentir culpa, partiendo de la idea de que necesitar apoyo no nos hace menos capaces.",
-                "url": "https://www.eldiario.es/1_cfa8ac"
+                "titulo": "Solsticio de invierno 2026: hora exacta y qué significa (Artículo14)",
+                "resumen": "Mañana, lunes 21 de diciembre, llega el solsticio de invierno: según el Observatorio Astronómico Nacional será a las 21:50 en horario peninsular, y nos trae el día más corto y la noche más larga del año. A partir de ahí, la luz empieza a crecer poquito a poco.",
+                "url": "https://www.articulo14.es/sociedad/solsticio-de-invierno-2026-hora-exacta-y-que-significa-20261214.html"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Una idea de oficio para compartir con otras profesoras: no tienes que poder con todo en tu clase. Pedir pequeños favores al grupo, como que alguien reparta las mantas o avise si la música está alta, no te resta autoridad. Al contrario, ayuda a que el grupo sienta la clase como algo suyo.",
-            "tags": ["Contenido", "Dejar que el grupo ayude"],
-            "guion": "GANCHO: \"¿Llegas a clase cargando la esterilla, los bloques, la música y además el ánimo de todo el grupo?\"\n\nCUERPO: Muchas profes sentimos que tenemos que tenerlo todo bajo control para que la clase salga bien. Pero un grupo no es un público, es una pequeña comunidad. Prueba a pedir ayudas sencillas: que alguien reparta las mantas, que otra persona baje un poco la persiana, que te avisen si no se oye bien la música. Verás que a la gente le gusta sentirse útil y que el ambiente se vuelve más cercano. Y tú llegas al final de la clase con un poco más de energía.\n\nCIERRE: ¿Qué pequeña tarea podrías compartir con tu grupo la próxima vez? Cuéntamelo.",
+            "idea": "Una idea para compartir con otras profesionales del movimiento: en movimiento consciente, más no siempre es mejor. Tres repeticiones bien sentidas enseñan más al cuerpo y al cerebro que diez hechas en piloto automático. Es un mensaje sencillo que muchas profes necesitan oír para dejar de llenar la clase.",
+            "tags": ["Contenido", "Menos repeticiones, más presencia"],
+            "guion": "GANCHO: \"¿Y si tu clase mejorara quitando cosas en vez de añadirlas?\"\n\nCUERPO: Muchas profes sentimos que una buena clase es una clase llena: muchos ejercicios, muchas repeticiones, ni un segundo vacío. Pero el cerebro aprende cuando hay atención, no cuando hay cantidad. Prueba a proponer menos repeticiones y a pedir que cada una se sienta de verdad: dónde apoyan los pies, cómo va la respiración, qué cambia de la primera a la tercera. Y deja un pequeño silencio entre una y otra. Verás que el grupo sale más tranquilo y con la sensación de haber estado ahí.\n\nCIERRE: ¿Qué ejercicio de tu clase podrías hacer con menos repeticiones y más presencia? Te leo.",
             "referente": {
-                "nombre": "Andrés Martín Asuero",
-                "porque": "Introdujo el programa de mindfulness MBSR en España en 2004, lo sigue impartiendo en su instituto esMindfulness y preside la Asociación Profesional de Instructores Mindfulness-MBSR. Es una buena referencia en español para ver cómo se acompaña a grupos de práctica con calma. Su libro más conocido es «Plena mente»."
+                "nombre": "Valentín Fuster",
+                "porque": "Cardiólogo español de prestigio internacional y gran divulgador sobre hábitos de vida saludables. Insiste mucho en la constancia y la moderación frente a los excesos, una idea que encaja muy bien con la forma de moverse que defiendes."
             },
-            "mensajeWhatsapp": "Una pequeña idea para vuestras clases: no hace falta poder con todo. Pedir al grupo un favor sencillo, como repartir las mantas o avisar si la música está alta, hace que la clase se sienta de todas. Y a vosotras os deja un poquito más de aire 🤍"
+            "mensajeWhatsapp": "Una idea pequeñita para vuestras clases: a veces quitar es mejor que añadir. Menos repeticiones, pero bien sentidas, con un silencio entre una y otra. El cuerpo aprende más cuando la atención está presente 🌿"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10-15 minutos, con papel y boli: escribe un título provisional, de pocas palabras, para las tres primeras sesiones en directo de Neuroalma. No tienen que ser bonitos ni definitivos, solo te ayudan a ver el camino que harán tus alumnas. Las otras cuatro pueden esperar a otro día.",
-            "tags": ["Idea", "Títulos provisionales de las sesiones"],
-            "aprendizaje": "En una formación, cada sesión funciona mejor cuando tiene un objetivo claro que encaja con lo que promete el programa completo. Si una idea bonita no ayuda a llegar a ese objetivo, se puede aparcar para otro momento. Así cada directo se siente útil y nadie se pierde.",
+            "idea": "Tarea de 10-15 minutos, con papel y boli: piensa en una sola práctica pequeña que tus alumnas podrían llevar a sus clases entre una sesión y la siguiente de Neuroalma. Algo que quepa en cinco minutos de su clase, como un cambio en la forma de dar una indicación. Apunta solo la de la primera semana; las demás pueden esperar.",
+            "tags": ["Idea", "Una práctica para llevar a clase"],
+            "aprendizaje": "En una formación online, lo que más se recuerda es lo que se aplica. Si entre sesión y sesión tus alumnas prueban algo pequeño en sus clases, el directo siguiente se llena de experiencias reales que comentar. Es mejor una práctica sencilla que todos hacen que una tarea larga que nadie termina.",
             "recurso": {
-                "titulo": "Cursos en línea: modelo para armar (curso de la UNAM en Coursera, en español)",
-                "tipo": "curso online",
-                "porque": "Curso de la Universidad Nacional Autónoma de México organizado en cuatro bloques: cómo hacer un curso online, cómo estructurarlo, cómo llevar cada sesión y cómo pulirlo al final. Tiene una lección dedicada a las transmisiones en vivo. Guárdalo para cuando tengas más energía y mira solo las partes que te interesen.",
-                "url": "https://www.coursera.org/learn/enlinea"
+                "titulo": "Buenas prácticas para aumentar la participación y el compromiso de los estudiantes en cursos virtuales (Universidad Galileo, en español)",
+                "tipo": "guía en PDF",
+                "porque": "Documento de la Universidad Galileo de Guatemala con ideas para fomentar el aprendizaje activo en las videoconferencias y para repartir el trabajo semanal del alumnado. Está pensado para la universidad, así que quédate solo con las ideas que encajen con tus directos.",
+                "url": "https://www.galileo.edu/page/wp-content/uploads/2024/01/Mod2-14-2022-Buenas-practicas-aumentar-part-compro-estudiantes-cursos-virtuales.pdf"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 10-15 minutos, solo escribir: prepara un borrador de mensaje cariñoso para las mujeres que ya compraron la masterclass, preguntándoles qué herramienta les ha acompañado más estos meses. Sin vender nada y sin enviarlo todavía: basta con tenerlo escrito para cuando te apetezca.",
-            "tags": ["Idea", "Un mensaje para quien ya confió"],
-            "aprendizaje": "Las personas que ya te compraron son tu tesoro más valioso: confiaron en ti cuando nadie te conocía. Un mensaje natural y personal pesa mucho más que uno genérico, y si alguien no contesta, lo mejor es no insistir y dejar la puerta abierta. Lo que te cuenten te dará pistas para el programa completo.",
+            "idea": "Tarea de 10-15 minutos, solo escribir: si el programa de acompañamiento dura unas ocho semanas, ¿qué mantra o frase corta acompañaría a cada semana? Apunta las que te salgan, aunque solo sean dos o tres. No tienen que ser definitivas: es una forma de ver el hilo dorado del programa de un vistazo.",
+            "tags": ["Idea", "Un mantra por semana"],
+            "aprendizaje": "En un programa de acompañamiento, ayuda mucho que cada semana tenga un pequeño hito y un hábito sencillo que practicar. Así las participantes saben dónde están, notan que avanzan y les cuesta menos mantener la constancia hasta el final.",
             "recurso": {
-                "titulo": "Cómo hacer seguimiento de clientes por WhatsApp sin ser invasivo (blog de Mercately, en español)",
+                "titulo": "Cómo crear un programa de coaching grupal (blog de MemberPress, en español)",
                 "tipo": "artículo",
-                "porque": "Habla de cómo hacer seguimiento por WhatsApp sin agobiar. Está pensado para negocios en general, así que quédate con la idea de cuidar el tono y no insistir, y adáptalo a tu forma cálida de escribir.",
-                "url": "https://blog.mercately.com/como-hacer-seguimiento-de-clientes-por-whatsapp-sin-ser-invasivo/"
+                "porque": "Explica qué es el acompañamiento grupal online y cómo organizarlo en grupos, hitos y hábitos. Está escrito para quien usa WordPress, así que no te hace falta la parte técnica: quédate con la idea de marcar un pequeño hito por semana.",
+                "url": "https://memberpress.com/es/blog/create-a-group-coaching-program-on-wordpress/"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo cortito para estas fiestas sobre pedir ayuda sin culpa: la mujer que sostiene a todos suele acabar haciendo la cena, los regalos y la logística familiar ella sola, y luego se siente mal si se queja. La propuesta es soltar una sola tarea del saco invisible y pedirla en voz alta, sin justificarse.",
-            "tags": ["Contenido", "Soltar una tarea del saco"],
-            "guion": "GANCHO: \"Si estas fiestas vuelves a ser la organizadora oficial de todo, este vídeo es para ti.\"\n\nCUERPO: Amiga mía, ya sé cómo va: tú te acuerdas de los regalos, de quién no come qué, de comprar el pan y de que nadie se quede sin silla. Y como lo haces tan bien, nadie se da cuenta de lo que pesa. Ese saco invisible no se vacía solo. Así que hoy te propongo algo muy pequeño: elige una sola tarea y pídela en voz alta. Sin pedir perdón y sin dar tres explicaciones. «¿Te encargas tú del postre?» y punto. No es egoísmo, es repartir el peso para poder disfrutar tú también de la mesa.\n\nCIERRE: Frase para guardar: pedir ayuda no es fallar, es dejar de cargar sola. Un abrazo con oxígeno.",
+            "idea": "Un vídeo cortito para mañana, el día más corto del año: la naturaleza se recoge en invierno y nadie le pide que florezca en diciembre. La propuesta es usar el solsticio como permiso para bajar el ritmo un poquito, por ejemplo con una micropausa al anochecer, cuando se encienden las luces de casa.",
+            "tags": ["Contenido", "El día más corto"],
+            "guion": "GANCHO: \"Mañana es el día más corto del año. Y tú, ¿sigues funcionando como si fuera pleno verano?\"\n\nCUERPO: Amiga mía, fíjate en los árboles: en invierno no se esfuerzan por dar flores, se recogen y guardan energía. Y a nadie se le ocurre llamarlos vagos. Tú, en cambio, llegas a diciembre con la lista más larga del año y el cuerpo pidiendo sofá. Así que te propongo una micropausa muy sencilla: cuando enciendas la primera luz de la tarde, quédate quieta unos segundos, suelta el aire despacio y pregúntate qué puede esperar a mañana. No es pereza, es estación.\n\nCIERRE: Frase para guardar: no tienes que florecer en diciembre. Un abrazo con oxígeno.",
             "referente": {
-                "nombre": "Iria Marañón",
-                "porque": "Autora española del libro «Libérate de la carga mental», donde explica la carga mental como un esfuerzo invisible y constante. Te puede dar ideas y palabras para hablar de ese saco que cargan tantas mujeres de tu público."
+                "nombre": "Tamara Arroyo",
+                "porque": "Psicóloga que trabaja con futbolistas y que en noviembre de 2026 presentó en Madrid su primer libro, una guía práctica sobre la ansiedad silenciosa y la culpa al descansar. Puede darte ideas para hablar de esa culpa por parar que tanto conoce tu público."
             },
-            "mensajeWhatsapp": "Una idea para estas fiestas: elige una sola tarea y pídela en voz alta, sin dar explicaciones. Pedir ayuda no es fallar, es dejar de cargar sola. Tú también mereces disfrutar de la mesa 💛"
+            "mensajeWhatsapp": "Mañana es el día más corto del año. Una idea: cuando enciendas la primera luz de la tarde, para unos segundos, suelta el aire despacio y pregúntate qué puede esperar a mañana. No tienes que florecer en diciembre ✨"
         }
     }
 }

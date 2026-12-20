@@ -7256,5 +7256,71 @@
                                            "mensajeWhatsapp":  "Un pequeño gesto para esta noche: antes de dormir, apunta tres cosas que sí has hecho hoy. Aunque sean pequeñas. No estás llegando tarde a todo, estás haciendo muchísimo 💛"
                                        }
                   }
+    },
+{
+    "date": "2026-12-19",
+    "zones": {
+        "desarrollo": {
+            "title": "Desarrollo personal",
+            "idea": "Una curiosidad sobre ti para estos días de fiestas: a muchas personas que siempre cuidan les cuesta muchísimo dejarse cuidar. Recibir ayuda también es una forma de descansar, y en plena recuperación es casi parte del tratamiento del alma. Hoy solo date permiso para decir que sí a un pequeño ofrecimiento, sin dar explicaciones.",
+            "tags": ["Bienestar", "Dejarse ayudar"],
+            "aprendizaje": "Un estudio de Xuan Zhao y Nicholas Epley, publicado en la revista Psychological Science, vio que quienes piden ayuda suelen pensar que los demás estarán menos dispuestos a echar una mano de lo que realmente están. Además, quien ayuda muchas veces se siente bien después. Pedir no es molestar tanto como imaginamos.",
+            "frase": {
+                "texto": "Ningún hombre es una isla, completo en sí mismo.",
+                "autor": "John Donne, «Devociones para circunstancias emergentes» (1624), meditación XVII, escrita mientras se recuperaba de una enfermedad grave, traducción libre"
+            },
+            "noticia": {
+                "titulo": "«Necesitar apoyo no nos hace menos capaces»: cómo pedir ayuda sin sentirnos culpables, según un psicólogo (elDiario.es)",
+                "resumen": "Un psicólogo explica en elDiario.es cómo pedir ayuda sin sentir culpa, partiendo de la idea de que necesitar apoyo no nos hace menos capaces.",
+                "url": "https://www.eldiario.es/1_cfa8ac"
+            }
+        },
+        "marca": {
+            "title": "Marca personal",
+            "idea": "Una idea de oficio para compartir con otras profesoras: no tienes que poder con todo en tu clase. Pedir pequeños favores al grupo, como que alguien reparta las mantas o avise si la música está alta, no te resta autoridad. Al contrario, ayuda a que el grupo sienta la clase como algo suyo.",
+            "tags": ["Contenido", "Dejar que el grupo ayude"],
+            "guion": "GANCHO: \"¿Llegas a clase cargando la esterilla, los bloques, la música y además el ánimo de todo el grupo?\"\n\nCUERPO: Muchas profes sentimos que tenemos que tenerlo todo bajo control para que la clase salga bien. Pero un grupo no es un público, es una pequeña comunidad. Prueba a pedir ayudas sencillas: que alguien reparta las mantas, que otra persona baje un poco la persiana, que te avisen si no se oye bien la música. Verás que a la gente le gusta sentirse útil y que el ambiente se vuelve más cercano. Y tú llegas al final de la clase con un poco más de energía.\n\nCIERRE: ¿Qué pequeña tarea podrías compartir con tu grupo la próxima vez? Cuéntamelo.",
+            "referente": {
+                "nombre": "Andrés Martín Asuero",
+                "porque": "Introdujo el programa de mindfulness MBSR en España en 2004, lo sigue impartiendo en su instituto esMindfulness y preside la Asociación Profesional de Instructores Mindfulness-MBSR. Es una buena referencia en español para ver cómo se acompaña a grupos de práctica con calma. Su libro más conocido es «Plena mente»."
+            },
+            "mensajeWhatsapp": "Una pequeña idea para vuestras clases: no hace falta poder con todo. Pedir al grupo un favor sencillo, como repartir las mantas o avisar si la música está alta, hace que la clase se sienta de todas. Y a vosotras os deja un poquito más de aire 🤍"
+        },
+        "neuroalma": {
+            "title": "Neuroalma",
+            "idea": "Tarea de 10-15 minutos, con papel y boli: escribe un título provisional, de pocas palabras, para las tres primeras sesiones en directo de Neuroalma. No tienen que ser bonitos ni definitivos, solo te ayudan a ver el camino que harán tus alumnas. Las otras cuatro pueden esperar a otro día.",
+            "tags": ["Idea", "Títulos provisionales de las sesiones"],
+            "aprendizaje": "En una formación, cada sesión funciona mejor cuando tiene un objetivo claro que encaja con lo que promete el programa completo. Si una idea bonita no ayuda a llegar a ese objetivo, se puede aparcar para otro momento. Así cada directo se siente útil y nadie se pierde.",
+            "recurso": {
+                "titulo": "Cursos en línea: modelo para armar (curso de la UNAM en Coursera, en español)",
+                "tipo": "curso online",
+                "porque": "Curso de la Universidad Nacional Autónoma de México organizado en cuatro bloques: cómo hacer un curso online, cómo estructurarlo, cómo llevar cada sesión y cómo pulirlo al final. Tiene una lección dedicada a las transmisiones en vivo. Guárdalo para cuando tengas más energía y mira solo las partes que te interesen.",
+                "url": "https://www.coursera.org/learn/enlinea"
+            }
+        },
+        "respira": {
+            "title": "Respira Mujer",
+            "idea": "Tarea de 10-15 minutos, solo escribir: prepara un borrador de mensaje cariñoso para las mujeres que ya compraron la masterclass, preguntándoles qué herramienta les ha acompañado más estos meses. Sin vender nada y sin enviarlo todavía: basta con tenerlo escrito para cuando te apetezca.",
+            "tags": ["Idea", "Un mensaje para quien ya confió"],
+            "aprendizaje": "Las personas que ya te compraron son tu tesoro más valioso: confiaron en ti cuando nadie te conocía. Un mensaje natural y personal pesa mucho más que uno genérico, y si alguien no contesta, lo mejor es no insistir y dejar la puerta abierta. Lo que te cuenten te dará pistas para el programa completo.",
+            "recurso": {
+                "titulo": "Cómo hacer seguimiento de clientes por WhatsApp sin ser invasivo (blog de Mercately, en español)",
+                "tipo": "artículo",
+                "porque": "Habla de cómo hacer seguimiento por WhatsApp sin agobiar. Está pensado para negocios en general, así que quédate con la idea de cuidar el tono y no insistir, y adáptalo a tu forma cálida de escribir.",
+                "url": "https://blog.mercately.com/como-hacer-seguimiento-de-clientes-por-whatsapp-sin-ser-invasivo/"
+            }
+        },
+        "respiramarca": {
+            "title": "Marca personal Respira Mujer",
+            "idea": "Un vídeo cortito para estas fiestas sobre pedir ayuda sin culpa: la mujer que sostiene a todos suele acabar haciendo la cena, los regalos y la logística familiar ella sola, y luego se siente mal si se queja. La propuesta es soltar una sola tarea del saco invisible y pedirla en voz alta, sin justificarse.",
+            "tags": ["Contenido", "Soltar una tarea del saco"],
+            "guion": "GANCHO: \"Si estas fiestas vuelves a ser la organizadora oficial de todo, este vídeo es para ti.\"\n\nCUERPO: Amiga mía, ya sé cómo va: tú te acuerdas de los regalos, de quién no come qué, de comprar el pan y de que nadie se quede sin silla. Y como lo haces tan bien, nadie se da cuenta de lo que pesa. Ese saco invisible no se vacía solo. Así que hoy te propongo algo muy pequeño: elige una sola tarea y pídela en voz alta. Sin pedir perdón y sin dar tres explicaciones. «¿Te encargas tú del postre?» y punto. No es egoísmo, es repartir el peso para poder disfrutar tú también de la mesa.\n\nCIERRE: Frase para guardar: pedir ayuda no es fallar, es dejar de cargar sola. Un abrazo con oxígeno.",
+            "referente": {
+                "nombre": "Iria Marañón",
+                "porque": "Autora española del libro «Libérate de la carga mental», donde explica la carga mental como un esfuerzo invisible y constante. Te puede dar ideas y palabras para hablar de ese saco que cargan tantas mujeres de tu público."
+            },
+            "mensajeWhatsapp": "Una idea para estas fiestas: elige una sola tarea y pídela en voz alta, sin dar explicaciones. Pedir ayuda no es fallar, es dejar de cargar sola. Tú también mereces disfrutar de la mesa 💛"
+        }
     }
+}
 ]

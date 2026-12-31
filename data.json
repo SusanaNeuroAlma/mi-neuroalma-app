@@ -1,66 +1,66 @@
 {
-    "date": "2026-12-20",
+    "date": "2026-12-31",
     "zones": {
         "desarrollo": {
             "title": "Desarrollo personal",
-            "idea": "Una idea de tu oficio para cuando vuelvas: en invierno el grupo llega distinto, con el cuerpo frío, menos luz en el día y más cansancio acumulado. Una clase de invierno puede empezar más despacio y con más acogida, como quien enciende la chimenea antes de sentarse. Hoy solo piensa, sin prisa, cómo te gustaría recibir a tus alumnas en una tarde fría.",
-            "tags": ["Oficio", "Las clases de invierno"],
-            "aprendizaje": "En la medicina tradicional china, de donde bebe el taichí, el invierno se asocia al agua y al recogimiento: es la estación de guardar energía, no de gastarla. Puedes usar esa imagen en tus clases para dar permiso a bajar el ritmo sin que nadie lo viva como hacer menos.",
+            "idea": "Una curiosidad sobre ti para el último día del año: no hace falta despedir 2026 con una lista de propósitos, y menos en plena recuperación. Hoy te propongo algo más amable: elegir una sola palabra que te acompañe en enero, como «paciencia», «suave» o «despacito». Apúntala donde la veas y deja que haga su trabajo sin pedirle nada más.",
+            "tags": ["Bienestar", "Una palabra para enero"],
+            "aprendizaje": "Las investigadoras Hengchen Dai y Katherine Milkman, con Jason Riis, llamaron «efecto nuevo comienzo» a algo curioso: fechas como el año nuevo, un cumpleaños o un lunes nos animan a empezar cosas porque sentimos que dejamos atrás a nuestra versión anterior. La buena noticia es que no se acaba el 1 de enero: cualquier lunes te sirve para empezar de nuevo, cuando tu cuerpo esté listo.",
             "frase": {
-                "texto": "Si llega el invierno, ¿puede estar lejos la primavera?",
-                "autor": "Percy Bysshe Shelley, «Oda al viento del oeste» (1819), último verso, traducción libre"
+                "texto": "Las palabras del año pasado pertenecen al lenguaje del año pasado, y las palabras del año próximo esperan otra voz.",
+                "autor": "T. S. Eliot, «Little Gidding», en «Cuatro cuartetos» (1942), traducción libre"
             },
             "noticia": {
-                "titulo": "Solsticio de invierno 2026: hora exacta y qué significa (Artículo14)",
-                "resumen": "Mañana, lunes 21 de diciembre, llega el solsticio de invierno: según el Observatorio Astronómico Nacional será a las 21:50 en horario peninsular, y nos trae el día más corto y la noche más larga del año. A partir de ahí, la luz empieza a crecer poquito a poco.",
-                "url": "https://www.articulo14.es/sociedad/solsticio-de-invierno-2026-hora-exacta-y-que-significa-20261214.html"
+                "titulo": "«Humano» fue la palabra del año: por qué conviene fijarse solo tres propósitos para 2027, según una psicóloga de la UNAM (ADN40)",
+                "resumen": "Una psicóloga de la UNAM recomienda fijarse como máximo tres propósitos para que sean realistas y, si algo no sale como esperábamos, no castigarnos y ser amables con nosotras mismas.",
+                "url": "https://www.adn40.mx/ciencia-y-salud/2026-12-28/humano-fue-la-palabra-del-ano-por-que-conviene-fijarse-solo-tres-propositos-para-2027-segun-una-psicologa-de-la-unam/?outputType=amp"
             }
         },
         "marca": {
             "title": "Marca personal",
-            "idea": "Una idea para compartir con otras profesionales del movimiento: en movimiento consciente, más no siempre es mejor. Tres repeticiones bien sentidas enseñan más al cuerpo y al cerebro que diez hechas en piloto automático. Es un mensaje sencillo que muchas profes necesitan oír para dejar de llenar la clase.",
-            "tags": ["Contenido", "Menos repeticiones, más presencia"],
-            "guion": "GANCHO: \"¿Y si tu clase mejorara quitando cosas en vez de añadirlas?\"\n\nCUERPO: Muchas profes sentimos que una buena clase es una clase llena: muchos ejercicios, muchas repeticiones, ni un segundo vacío. Pero el cerebro aprende cuando hay atención, no cuando hay cantidad. Prueba a proponer menos repeticiones y a pedir que cada una se sienta de verdad: dónde apoyan los pies, cómo va la respiración, qué cambia de la primera a la tercera. Y deja un pequeño silencio entre una y otra. Verás que el grupo sale más tranquilo y con la sensación de haber estado ahí.\n\nCIERRE: ¿Qué ejercicio de tu clase podrías hacer con menos repeticiones y más presencia? Te leo.",
+            "idea": "Una idea para compartir con otras profesionales del movimiento: en enero las alumnas llegan cargadas de propósitos enormes, y es fácil que la primera clase del año se convierta en otra exigencia más. La propuesta es empezar el año con una clase de «volver a casa»: menos reto y más escucha, para que el cuerpo asocie el nuevo año con cuidado y no con examen.",
+            "tags": ["Contenido", "La primera clase del año"],
+            "guion": "GANCHO: \"¿Tu primera clase de enero suena a gimnasio el día 2 o a volver a casa?\"\n\nCUERPO: En enero muchas alumnas llegan con prisa por cumplir: este año sí, este año más. Y nosotras, sin querer, a veces nos contagiamos y preparamos la clase más intensa del curso. Pero el cerebro aprende mejor cuando se siente seguro, no cuando se siente evaluado. Prueba a abrir el año con una práctica sencilla, con pausas para notar cómo llega cada una y con una pregunta al final: ¿qué te gustaría cuidar este año en tu cuerpo? Les estarás enseñando que el movimiento también puede ser un lugar donde descansar.\n\nCIERRE: ¿Cómo te gustaría que fuera tu primera clase de 2027? Te leo.",
             "referente": {
-                "nombre": "Valentín Fuster",
-                "porque": "Cardiólogo español de prestigio internacional y gran divulgador sobre hábitos de vida saludables. Insiste mucho en la constancia y la moderación frente a los excesos, una idea que encaja muy bien con la forma de moverse que defiendes."
+                "nombre": "Mario Alonso Puig",
+                "porque": "Médico cirujano español y conferenciante, autor de «Reinventarse». Habla de forma muy cercana sobre cómo el cerebro y la actitud influyen en nuestra capacidad de cambiar, un buen punto de partida para pensar cómo acompañar los comienzos de año de tus alumnas."
             },
-            "mensajeWhatsapp": "Una idea pequeñita para vuestras clases: a veces quitar es mejor que añadir. Menos repeticiones, pero bien sentidas, con un silencio entre una y otra. El cuerpo aprende más cuando la atención está presente 🌿"
+            "mensajeWhatsapp": "Último día del año. Una idea para vuestras primeras clases de enero: en vez de empezar fuerte, empezad suave. Una práctica sencilla, pausas para escuchar y una pregunta: ¿qué te gustaría cuidar este año? Feliz año nuevo y gracias por estar aquí 🌿"
         },
         "neuroalma": {
             "title": "Neuroalma",
-            "idea": "Tarea de 10-15 minutos, con papel y boli: piensa en una sola práctica pequeña que tus alumnas podrían llevar a sus clases entre una sesión y la siguiente de Neuroalma. Algo que quepa en cinco minutos de su clase, como un cambio en la forma de dar una indicación. Apunta solo la de la primera semana; las demás pueden esperar.",
-            "tags": ["Idea", "Una práctica para llevar a clase"],
-            "aprendizaje": "En una formación online, lo que más se recuerda es lo que se aplica. Si entre sesión y sesión tus alumnas prueban algo pequeño en sus clases, el directo siguiente se llena de experiencias reales que comentar. Es mejor una práctica sencilla que todos hacen que una tarea larga que nadie termina.",
+            "idea": "Tarea de 10 minutos, con papel y boli: escribe tres cosas que Neuroalma ya tiene hoy, por ejemplo el método, la idea de las 7 sesiones o tu pequeña comunidad de WhatsApp. Debajo, apunta una sola intención suave para 2027, sin fecha ni cifras. Es una forma de cerrar el año viendo lo que ya está, no lo que falta.",
+            "tags": ["Idea", "Lo que ya tiene Neuroalma"],
+            "aprendizaje": "Cuando gestionas una academia online tú sola, revisar cómo va todo cada día suele generar frustración, porque los avances pequeños no se ven. Mirarlo una vez por semana, o incluso una vez al mes en temporadas de poca energía, te deja ver el camino recorrido sin presión.",
             "recurso": {
-                "titulo": "Buenas prácticas para aumentar la participación y el compromiso de los estudiantes en cursos virtuales (Universidad Galileo, en español)",
-                "tipo": "guía en PDF",
-                "porque": "Documento de la Universidad Galileo de Guatemala con ideas para fomentar el aprendizaje activo en las videoconferencias y para repartir el trabajo semanal del alumnado. Está pensado para la universidad, así que quédate solo con las ideas que encajen con tus directos.",
-                "url": "https://www.galileo.edu/page/wp-content/uploads/2024/01/Mod2-14-2022-Buenas-practicas-aumentar-part-compro-estudiantes-cursos-virtuales.pdf"
+                "titulo": "Trello para principiantes (proyecto guiado en Coursera, en español)",
+                "tipo": "curso corto",
+                "porque": "Es una práctica guiada de alrededor de hora y media, en español, para aprender a usar Trello, una herramienta de tableros y tarjetas para organizar tareas. Guárdalo para cuando tengas más energía y pantalla; consulta antes si en ese momento es gratuito o de pago.",
+                "url": "https://www.coursera.org/projects/trello-para-principiantes-kykmi"
             }
         },
         "respira": {
             "title": "Respira Mujer",
-            "idea": "Tarea de 10-15 minutos, solo escribir: si el programa de acompañamiento dura unas ocho semanas, ¿qué mantra o frase corta acompañaría a cada semana? Apunta las que te salgan, aunque solo sean dos o tres. No tienen que ser definitivas: es una forma de ver el hilo dorado del programa de un vistazo.",
-            "tags": ["Idea", "Un mantra por semana"],
-            "aprendizaje": "En un programa de acompañamiento, ayuda mucho que cada semana tenga un pequeño hito y un hábito sencillo que practicar. Así las participantes saben dónde están, notan que avanzan y les cuesta menos mantener la constancia hasta el final.",
+            "idea": "Tarea de 10-15 minutos, solo escribir: redacta el mensaje con el que pedirías una opinión breve a las mujeres que ya compraron la masterclass. Que sea corto, con una o dos preguntas fáciles, como qué herramienta usan más o qué les cambió. No hace falta enviarlo todavía: con dejarlo escrito para enero es suficiente.",
+            "tags": ["Idea", "Pedir una opinión"],
+            "aprendizaje": "Las opiniones se piden mejor cuando la persona ya ha notado algún resultado, y conviene ponérselo fácil: pocas preguntas y en tono de conversación. Y antes de usar su nombre o sus palabras para dar a conocer el programa, pide siempre permiso de forma clara.",
             "recurso": {
-                "titulo": "Cómo crear un programa de coaching grupal (blog de MemberPress, en español)",
+                "titulo": "El poder de la influencia: cómo solicitar testimonios de clientes que le ayuden a crecer (blog de ClickUp, en español)",
                 "tipo": "artículo",
-                "porque": "Explica qué es el acompañamiento grupal online y cómo organizarlo en grupos, hitos y hábitos. Está escrito para quien usa WordPress, así que no te hace falta la parte técnica: quédate con la idea de marcar un pequeño hito por semana.",
-                "url": "https://memberpress.com/es/blog/create-a-group-coaching-program-on-wordpress/"
+                "porque": "Da ideas sobre cuándo y cómo pedir testimonios a quien ya ha confiado en ti, por ejemplo hacerlo después de que haya notado un buen resultado y que sea fácil de responder. Está pensado para empresas, así que quédate solo con lo que encaje con tu estilo cercano.",
+                "url": "https://clickup.com/es-ES/blog/162913/como-solicitar-testimonios-de-clientes/"
             }
         },
         "respiramarca": {
             "title": "Marca personal Respira Mujer",
-            "idea": "Un vídeo cortito para mañana, el día más corto del año: la naturaleza se recoge en invierno y nadie le pide que florezca en diciembre. La propuesta es usar el solsticio como permiso para bajar el ritmo un poquito, por ejemplo con una micropausa al anochecer, cuando se encienden las luces de casa.",
-            "tags": ["Contenido", "El día más corto"],
-            "guion": "GANCHO: \"Mañana es el día más corto del año. Y tú, ¿sigues funcionando como si fuera pleno verano?\"\n\nCUERPO: Amiga mía, fíjate en los árboles: en invierno no se esfuerzan por dar flores, se recogen y guardan energía. Y a nadie se le ocurre llamarlos vagos. Tú, en cambio, llegas a diciembre con la lista más larga del año y el cuerpo pidiendo sofá. Así que te propongo una micropausa muy sencilla: cuando enciendas la primera luz de la tarde, quédate quieta unos segundos, suelta el aire despacio y pregúntate qué puede esperar a mañana. No es pereza, es estación.\n\nCIERRE: Frase para guardar: no tienes que florecer en diciembre. Un abrazo con oxígeno.",
+            "idea": "Un vídeo cortito para Nochevieja: entre las uvas, las cenas y los mensajes de «año nuevo, vida nueva», muchas mujeres sienten que tienen que convertirse en otra persona el 1 de enero. La propuesta es darle la vuelta: no necesitas una versión nueva de ti, necesitas volver a ti. Y una micropausa sencilla para esta noche: una respiración lenta antes de la primera campanada.",
+            "tags": ["Contenido", "Año nuevo, la misma tú"],
+            "guion": "GANCHO: \"Año nuevo, vida nueva. ¿Y si este año no quieres otra vida, sino un poco más de aire en la que ya tienes?\"\n\nCUERPO: Amiga mía, esta noche te van a llover propósitos: apuntarte al gimnasio, leer cincuenta libros, ser la mejor versión de ti. Y tú, que llevas todo el año sosteniendo a medio mundo, igual lo que necesitas no es otra lista, sino un respiro. Así que te propongo algo pequeñito: antes de la primera campanada, mientras todos buscan las uvas, suelta el aire despacio, como si apagaras una vela sin prisa. Solo una vez. Que tu año empiece con tu cuerpo diciendo «aquí estoy», no con el botón rojo encendido.\n\nCIERRE: Frase para guardar: no necesitas una nueva tú, necesitas volver a ti. Un abrazo con oxígeno y feliz año.",
             "referente": {
-                "nombre": "Tamara Arroyo",
-                "porque": "Psicóloga que trabaja con futbolistas y que en noviembre de 2026 presentó en Madrid su primer libro, una guía práctica sobre la ansiedad silenciosa y la culpa al descansar. Puede darte ideas para hablar de esa culpa por parar que tanto conoce tu público."
+                "nombre": "Elisenda Pascual",
+                "porque": "Psicóloga y psicoterapeuta española, autora de «Amor de piel adentro», un libro sobre revisar los patrones que aprendimos para aprender a querernos bien. Encaja con esas mujeres que cuidan de todos y se dejan para el final, y puede darte ideas para hablar de autocuidado sin culpa."
             },
-            "mensajeWhatsapp": "Mañana es el día más corto del año. Una idea: cuando enciendas la primera luz de la tarde, para unos segundos, suelta el aire despacio y pregúntate qué puede esperar a mañana. No tienes que florecer en diciembre ✨"
+            "mensajeWhatsapp": "Esta noche, antes de la primera campanada, prueba algo: suelta el aire despacio, como si apagaras una vela sin prisa. Solo una vez. Que tu año empiece con un respiro. No necesitas una nueva tú, solo volver a ti ✨"
         }
     }
 }
